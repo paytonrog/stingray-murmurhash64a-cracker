@@ -9449,6 +9449,7 @@ f2c1f8a9	l_upper_fang_tip	bones file (name stored next to its hash) (confirmed)
 dc5f935e	l_wheel_01_powertrain_01	bones file (name stored next to its hash) (confirmed)
 7a7a2bc9	l_wheel_01_powertrain_02	bones file (name stored next to its hash) (confirmed)
 40470c7d	l_wheel_01_rotate	bones file (name stored next to its hash) (confirmed)
+ec149f03	l_wheel_01_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 b3e9dd26	l_wheel_01_steering	bones file (name stored next to its hash) (confirmed)
 04fed5a0	l_wheel_01_suspension	game-file string
 ece6ccbe	l_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -9460,6 +9461,7 @@ ea4824b1	l_wheel_02_coil_bot	bones file (name stored next to its hash) (confirme
 5aa89370	l_wheel_02_powertrain_01	bones file (name stored next to its hash) (confirmed)
 de566eb7	l_wheel_02_powertrain_02	bones file (name stored next to its hash) (confirmed)
 314c2204	l_wheel_02_rotate	bones file (name stored next to its hash) (confirmed)
+13693333	l_wheel_02_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 ccf333a3	l_wheel_02_steering	bones file (name stored next to its hash) (confirmed)
 f43cdaf8	l_wheel_02_suspension	game-file string
 2899a830	l_wheel_02_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -9471,6 +9473,7 @@ eb6f614b	l_wheel_03_coil_top	bones file (name stored next to its hash) (confirme
 16d9c121	l_wheel_03_powertrain_01	bones file (name stored next to its hash) (confirmed)
 d8af5bb8	l_wheel_03_powertrain_02	bones file (name stored next to its hash) (confirmed)
 503c2c9b	l_wheel_03_rotate	bones file (name stored next to its hash) (confirmed)
+73d886e9	l_wheel_03_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 25b6b011	l_wheel_03_steering	bones file (name stored next to its hash) (confirmed)
 1136938d	l_wheel_03_suspension	game-file string
 2302f29d	l_wheel_03_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -9482,6 +9485,7 @@ ffb7f559	l_wheel_04_coil_bot	bones file (name stored next to its hash) (confirme
 e3bd899f	l_wheel_04_powertrain_01	bones file (name stored next to its hash) (confirmed)
 d18daf7c	l_wheel_04_powertrain_02	bones file (name stored next to its hash) (confirmed)
 ce1f1859	l_wheel_04_rotate	bones file (name stored next to its hash) (confirmed)
+aee79ae1	l_wheel_04_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 f9c4ae4c	l_wheel_04_steering	bones file (name stored next to its hash) (confirmed)
 dc66fbfe	l_wheel_04_suspension	game-file string
 56130125	l_wheel_04_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -9493,6 +9497,7 @@ ab8aef3c	l_wheel_05	bones file (name stored next to its hash) (confirmed)
 7b235a0a	l_wheel_05_powertrain_01	bones file (name stored next to its hash) (confirmed)
 13f3ff8b	l_wheel_05_powertrain_02	bones file (name stored next to its hash) (confirmed)
 ab429514	l_wheel_05_rotate	bones file (name stored next to its hash) (confirmed)
+7390025e	l_wheel_05_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 7abe51d9	l_wheel_05_steering	bones file (name stored next to its hash) (confirmed)
 66e87ce8	l_wheel_05_suspension	game-file string
 61c477f2	l_wheel_05_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -11616,6 +11621,7 @@ af45a25d	r_weapon_bay	game-file string
 9adc8656	r_wheel_01_powertrain_01	bones file (name stored next to its hash) (confirmed)
 c08bf2d0	r_wheel_01_powertrain_02	bones file (name stored next to its hash) (confirmed)
 d0ce28ac	r_wheel_01_rotate	bones file (name stored next to its hash) (confirmed)
+ea5695c5	r_wheel_01_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 ce9bb9e8	r_wheel_01_steering	bones file (name stored next to its hash) (confirmed)
 20bbd19f	r_wheel_01_suspension	game-file string
 ff79c961	r_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -11627,6 +11633,7 @@ ff79c961	r_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (c
 f7482963	r_wheel_02_powertrain_01	bones file (name stored next to its hash) (confirmed)
 e58e44a6	r_wheel_02_powertrain_02	bones file (name stored next to its hash) (confirmed)
 70c8e6f9	r_wheel_02_rotate	bones file (name stored next to its hash) (confirmed)
+fb53a411	r_wheel_02_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 70e509a9	r_wheel_02_steering	bones file (name stored next to its hash) (confirmed)
 150bd919	r_wheel_02_suspension	game-file string
 23a95259	r_wheel_02_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -11638,6 +11645,7 @@ a0e5f207	r_wheel_03_coil_bot	bones file (name stored next to its hash) (confirme
 3177b21f	r_wheel_03_powertrain_01	bones file (name stored next to its hash) (confirmed)
 3641833b	r_wheel_03_powertrain_02	bones file (name stored next to its hash) (confirmed)
 3b3642ad	r_wheel_03_rotate	bones file (name stored next to its hash) (confirmed)
+e7fc9b4d	r_wheel_03_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 f256e43c	r_wheel_03_steering	bones file (name stored next to its hash) (confirmed)
 e9c07ba2	r_wheel_03_suspension	game-file string
 c63cb242	r_wheel_03_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -11649,6 +11657,7 @@ eb5d8ecb	r_wheel_04_coil_top	bones file (name stored next to its hash) (confirme
 56f5b65e	r_wheel_04_powertrain_01	bones file (name stored next to its hash) (confirmed)
 e1ed43d4	r_wheel_04_powertrain_02	bones file (name stored next to its hash) (confirmed)
 de43c9fb	r_wheel_04_rotate	bones file (name stored next to its hash) (confirmed)
+3558ed8a	r_wheel_04_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 1182bb19	r_wheel_04_steering	bones file (name stored next to its hash) (confirmed)
 57e1408b	r_wheel_04_suspension	game-file string
 683c427c	r_wheel_04_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
@@ -11660,6 +11669,7 @@ bc26dcee	r_wheel_05_coil_bot	bones file (name stored next to its hash) (confirme
 06c3b1e4	r_wheel_05_powertrain_01	bones file (name stored next to its hash) (confirmed)
 9e6c64b6	r_wheel_05_powertrain_02	bones file (name stored next to its hash) (confirmed)
 5de74b4f	r_wheel_05_rotate	bones file (name stored next to its hash) (confirmed)
+1b0b969e	r_wheel_05_rotate_vfx	bones rule: per-unit sibling series (l/r x 01-05 in one unit, accepted as a series) (confirmed)
 737a4ba2	r_wheel_05_steering	bones file (name stored next to its hash) (confirmed)
 6f3b9952	r_wheel_05_suspension	game-file string
 2628abcc	r_wheel_05_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)

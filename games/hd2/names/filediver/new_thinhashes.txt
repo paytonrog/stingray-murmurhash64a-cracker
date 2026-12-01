@@ -5306,6 +5306,7 @@ l_wheel_01_coil_top
 l_wheel_01_powertrain_01
 l_wheel_01_powertrain_02
 l_wheel_01_rotate
+l_wheel_01_rotate_vfx
 l_wheel_01_steering
 l_wheel_01_wishbone_bot_01
 l_wheel_01_wishbone_top_01
@@ -5316,6 +5317,7 @@ l_wheel_02_coil_top
 l_wheel_02_powertrain_01
 l_wheel_02_powertrain_02
 l_wheel_02_rotate
+l_wheel_02_rotate_vfx
 l_wheel_02_steering
 l_wheel_02_wishbone_bot_01
 l_wheel_02_wishbone_top_01
@@ -5326,6 +5328,7 @@ l_wheel_03_coil_top
 l_wheel_03_powertrain_01
 l_wheel_03_powertrain_02
 l_wheel_03_rotate
+l_wheel_03_rotate_vfx
 l_wheel_03_steering
 l_wheel_03_wishbone_bot_01
 l_wheel_03_wishbone_top_01
@@ -5336,6 +5339,7 @@ l_wheel_04_coil_top
 l_wheel_04_powertrain_01
 l_wheel_04_powertrain_02
 l_wheel_04_rotate
+l_wheel_04_rotate_vfx
 l_wheel_04_steering
 l_wheel_04_wishbone_bot_01
 l_wheel_04_wishbone_top_01
@@ -5346,6 +5350,7 @@ l_wheel_05_coil_top
 l_wheel_05_powertrain_01
 l_wheel_05_powertrain_02
 l_wheel_05_rotate
+l_wheel_05_rotate_vfx
 l_wheel_05_steering
 l_wheel_05_wishbone_bot_01
 l_wheel_05_wishbone_top_01
@@ -5856,6 +5861,7 @@ r_wheel_01_coil_top
 r_wheel_01_powertrain_01
 r_wheel_01_powertrain_02
 r_wheel_01_rotate
+r_wheel_01_rotate_vfx
 r_wheel_01_steering
 r_wheel_01_wishbone_bot_01
 r_wheel_01_wishbone_top_01
@@ -5866,6 +5872,7 @@ r_wheel_02_coil_top
 r_wheel_02_powertrain_01
 r_wheel_02_powertrain_02
 r_wheel_02_rotate
+r_wheel_02_rotate_vfx
 r_wheel_02_steering
 r_wheel_02_wishbone_bot_01
 r_wheel_02_wishbone_top_01
@@ -5876,6 +5883,7 @@ r_wheel_03_coil_top
 r_wheel_03_powertrain_01
 r_wheel_03_powertrain_02
 r_wheel_03_rotate
+r_wheel_03_rotate_vfx
 r_wheel_03_steering
 r_wheel_03_wishbone_bot_01
 r_wheel_03_wishbone_top_01
@@ -5886,6 +5894,7 @@ r_wheel_04_coil_top
 r_wheel_04_powertrain_01
 r_wheel_04_powertrain_02
 r_wheel_04_rotate
+r_wheel_04_rotate_vfx
 r_wheel_04_steering
 r_wheel_04_wishbone_bot_01
 r_wheel_04_wishbone_top_01
@@ -5896,6 +5905,7 @@ r_wheel_05_coil_top
 r_wheel_05_powertrain_01
 r_wheel_05_powertrain_02
 r_wheel_05_rotate
+r_wheel_05_rotate_vfx
 r_wheel_05_steering
 r_wheel_05_wishbone_bot_01
 r_wheel_05_wishbone_top_01
