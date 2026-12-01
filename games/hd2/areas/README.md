@@ -9,6 +9,7 @@ One file per area. A coordinator assigns areas; a name agent reads its file firs
 | Packages | open | 215 of 3,632 | [packages.md](packages.md) |
 | Remaining armor-set textures | open | 63 textures, 21 materials | [set-textures.md](set-textures.md) |
 | Wwise names | open | 14,985 of 21,024 ids | [wwise.md](wwise.md) |
+| Unit bone/node names (thin32) | open | 15,080 of 40,548 hashes | [bones.md](bones.md) |
 | Data-library type names | open | 140 of 167 | [datalib-types.md](datalib-types.md) |
 | Particles and effects | exhausted (needs a folder seed) | 1,465 of 3,062 particles | [particles.md](particles.md) |
 | Stamps and levels | exhausted | 70 of 1,917 levels | [stamps-levels.md](stamps-levels.md) |

@@ -101,7 +101,7 @@ Next to `games/hd2/extract.py`:
 | `neighbor.py` | adjacent-field edits over the data-library tables: thin32 names next to known ones (merge with `merge-thin`) |
 | `delta_leaves.py` | names entity deltas from their generated package names; run by hand |
 | `vocab/` | word lists for searches (`wwise_tokens.txt`: tokens of Wwise names) |
-| `tools/` | Go sources of `reslist` and `resdump`, the archive readers built by `build.sh` |
+| `tools/` | Go sources of `reslist`, `resdump` and `unitbones`, the archive readers built by `build.sh` |
 
 ## What works on each game today
 

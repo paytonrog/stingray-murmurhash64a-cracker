@@ -57,14 +57,20 @@ Windows only; run the tools and scripts from Git Bash.
 ### Targets files
 
 Most tools read targets as `kind<TAB>bits<TAB>hash` lines, for example `work/<game>/targets.tsv`, which
-`loop/mine_strings.py targets` writes. `kind` is where the hash comes from (`resource`, `sm_state`, `zone`,
-`field:<name>`, `entity`), not the resource type: to keep one resource type, join the hashes with the game snapshot's
+`loop/mine_strings.py targets` writes. `kind` is where the hash comes from (`resource`, `sm_state`, `entity`,
+`field:<name>` for 64-bit; `zone`, `bone` for 32-bit), not the resource type: to keep one resource type, join the hashes with the game snapshot's
 `resources.tsv.gz`, whose type column is the hash of the type name (`python loop/hashlookup.py hash texture`).
 `bits` is `64` or `32`, and `hash` is 16 or 8 hex digits. The 64-bit tools take the `64` lines and also accept bare 16-hex-digit lines. `namehash` and
 `hashprobe` read both bit sizes; they skip blank lines and `#` lines, take a bare 16-hex line as a 64-bit target of
 kind `resource`, and stop with an error (and the line number) on any other line with fewer than three columns or
 with a hash that is not hex. gpuprod, cpuprod and gpusolve skip hash 0 as a target (it is the hash of the empty
 name); gputhin searches thin32 target `00000000` like any other.
+
+`bone` targets (hd2) are the unnamed bone/node name hashes of every unit, from `work/hd2/unit_bone_hashes.txt` (one
+8-hex hash per line, all of them, named or not; written by `python games/hd2/extract.py --only bones` with
+`bin/unitbones.exe`). There are tens of thousands of them, so a 32-bit hit on one is often chance: namehash hits on
+`bone` targets go to the probable file (`work/<game>/context/thin32-probable.tsv`), never straight into the index,
+and every other search on them needs the chance check of `merge-thin --tried N` (see games/hd2/areas/bones.md).
 
 **Fewer targets is faster for every tool**, and for gpusolve and gpumitm it is the main cost. Cut the targets file
 down to the family you are after (one folder's textures, one armor set's materials).
@@ -74,7 +80,7 @@ down to the family you are after (one folder's textures, one armor set's materia
 From Git Bash, in the repository root:
 
 ```
-./build.sh                    # the 14 tools plus hd2's archive readers (reslist, resdump) into bin/
+./build.sh                    # the 14 tools plus hd2's archive readers (reslist, resdump, unitbones) into bin/
 ./build.sh gpuprod gpuq       # only these
 ./build.sh --no-cgo           # all but the cgo tools (cpuprod), for a machine without gcc (or STINGRAY_NO_CGO=1)
 ./build.sh kernels            # recompile the GPU kernels: tools/<tool>/kernel.cu -> kernel.ptx (needs NVRTC)
@@ -82,7 +88,7 @@ From Git Bash, in the repository root:
 
 - Go 1.25 or newer builds everything. Only `cpuprod` uses cgo and needs gcc on PATH (for example
   `scoop install gcc`; as a convenience, build.sh adds scoop's gcc folder to PATH when it exists).
-- `games/<game>/tools/` holds a game's own archive readers (hd2: `reslist`, `resdump`); build.sh builds them too.
+- `games/<game>/tools/` holds a game's own archive readers (hd2: `reslist`, `resdump`, `unitbones`); build.sh builds them too.
 - The `.ptx` files are committed, so `./build.sh kernels` is needed only after editing a `kernel.cu` or a
   `kernel.h`. It runs `python tools/cuda/mkptx.py [tool ...]`, which looks for NVRTC in `NVRTC_DIR`, then in
   `work/_cuda/nvrtc` (install it there with

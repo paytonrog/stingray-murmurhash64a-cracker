@@ -24,7 +24,7 @@ Windows programs.
 |---|---|---|
 | Build measured | 26568081 | 26101089 |
 | Files named | 69,819 of 81,683 (85.5%) | 240,910 of 297,942 (80.9%) |
-| Recovered here | 37,999 names + 9,581 thin32 | 106 names (the generic rules) |
+| Recovered here | 37,999 names + 10,719 thin32 | 106 names (the generic rules) |
 | File list from | the archives, read directly (`reslist`, built from `games/hd2/tools/`) | a hash dump made with [limn](https://github.com/manshanko/limn) |
 | Public lists | filediver, HD2SDK, Helldivers2-Hashlist | qasikfwn's Bitsquid Blender Tools dictionaries |
 | Rules | 11 modules (`games/hd2/rules/`) | the generic rules (`games/darktide/rules/generic.py`) |
@@ -87,6 +87,7 @@ readers at the end.
 | `mitm` | MurmurHash64A | CPU reference for gpumitm |
 | `reslist` | | (hd2) lists the resources of given types from the game's archives (sources in `games/hd2/tools/reslist/`) |
 | `resdump` | | (hd2) writes the raw data of listed resources to a folder (sources in `games/hd2/tools/resdump/`) |
+| `unitbones` | | (hd2) prints every unit's bone/node name hashes (thin32; sources in `games/hd2/tools/unitbones/`) |
 
 Build from Git Bash with Go 1.25+. The GPU tools are pure Go and use CUDA through the NVIDIA driver, so they need
 an NVIDIA GPU and nothing else installed; only `cpuprod` needs gcc on PATH (e.g. `scoop install gcc`):
@@ -184,7 +185,7 @@ loop/                  the engine: gpuloop, mine_strings (targets, incremental s
 scripts/               verify, export, fetch lists, review queue, small helpers
 games/<id>/            game.json, sources.json, extract.py, rules/, names/, areas/
 games/hd2/             also: helper modules, data/ (the data-library tables in data/datalib/<build>/), tools/
-                       (reslist, resdump), vocab/
+                       (reslist, resdump, unitbones), vocab/
 docs/                  TOOLS.md, GAMES.md, READING.md, agents/
 work/<id>/             everything generated (gitignored)
 ```

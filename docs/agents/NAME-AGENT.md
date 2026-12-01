@@ -11,7 +11,7 @@ well.
 3. Build your target file: the unnamed hashes of your area only, as `kind<TAB>bits<TAB>hash` lines (format:
    [Targets files](../TOOLS.md#targets-files)). Start from `work/<game>/targets.tsv`, which holds every unnamed
    hash. Its `kind` column says where a hash comes from (`resource` for a file of the build, `sm_state`, `zone`,
-   `field:<name>` ...); it is not the `kind` of `index.tsv`, which is the hash kind (`murmur64` or `thin32`). To
+   `bone` (hd2: a unit's bone/node thin32), `field:<name>` ...); it is not the `kind` of `index.tsv`, which is the hash kind (`murmur64` or `thin32`). To
    keep one resource type, take the `resource` lines whose hash has that type in
    `work/<game>/snapshot/resources.tsv.gz` (columns `type` and `name`, both hashes; the type hash is
    `python loop/hashlookup.py hash <type name>`, e.g. `texture`). Small target files make every tool faster, and

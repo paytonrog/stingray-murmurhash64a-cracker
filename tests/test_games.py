@@ -178,6 +178,114 @@ class Hd2WwiseIds(unittest.TestCase):
         self.assertEqual('%016x' % S.ref_murmur64(b'hash_lookup'), 'e3f2851035957af5')
 
 
+def bones_blob(names, hashes=None, nl=3):
+    """A synthetic bones resource: u32 nn, u32 nl, 4*nl bytes, nn thin32, 4*nl bytes, nn NUL-terminated names."""
+    import struct
+    hashes = [S.ref_thin32(n) for n in names] if hashes is None else hashes
+    return (struct.pack('<II', len(hashes), nl) + b'\xab' * 4 * nl + struct.pack('<%dI' % len(hashes), *hashes)
+            + b'\xcd' * 4 * nl + b''.join(n.encode() + b'\0' for n in names))
+
+
+def load_hd2_extract():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('hd2_extract_under_test',
+                                                  os.path.join(S.ROOT, 'games', 'hd2', 'extract.py'))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+class Hd2Bones(unittest.TestCase):
+    """games/hd2/extract.py bones step: the bones parser on synthetic blobs, the merge into the index (confirmed
+    thin32, idempotent), and the unit bone/node hashes as `bone` targets in loop/mine_strings.py targets."""
+    NAMES = ['antenna_extend_1', 'arm_1_end_damage_broad_1', 'aim_pilot_head']
+
+    def test_parser_good_file(self):
+        good, bad = load_hd2_extract().bones_names(bones_blob(self.NAMES))
+        self.assertEqual(good, [(S.ref_thin32(n), n) for n in self.NAMES])
+        self.assertEqual(bad, [])
+
+    def test_parser_slot_mismatch(self):
+        hs = [S.ref_thin32(n) for n in self.NAMES]
+        hs[1] ^= 1
+        good, bad = load_hd2_extract().bones_names(bones_blob(self.NAMES, hs))
+        self.assertEqual([n for _, n in good], [self.NAMES[0], self.NAMES[2]])
+        self.assertEqual(bad, [(hs[1], self.NAMES[1].encode())])
+
+    def test_parser_malformed(self):
+        ex = load_hd2_extract()
+        blob = bones_blob(self.NAMES)
+        for bad in (blob[:5],                                   # no header
+                    blob[:8 + 12 + 6],                          # hashes cut off
+                    bones_blob(self.NAMES[:2], [S.ref_thin32(n) for n in self.NAMES]),   # 3 hashes, 2 names
+                    blob[:-1]):                                 # last name not NUL-terminated
+            with self.assertRaises(ValueError):
+                ex.bones_names(bad)
+
+    def test_bones_type(self):
+        self.assertEqual('%016x' % S.ref_murmur64(b'bones'), load_hd2_extract().BONES_TYPE)
+
+    def test_extract_bones_merges_once(self):
+        import gzip
+        import hashlib
+        g = S.TempGame(['content/fx/known_01'])
+        self.addCleanup(g.close)
+        hs = [S.ref_thin32(n) for n in self.NAMES] + [S.ref_thin32('wrong_name') ^ 1]
+        snap = os.path.join(g.work, 'snapshot')
+        rows = []
+        for i, blob in enumerate((bones_blob(self.NAMES + ['wrong_name'], hs), b'\x01\x00')):   # good + malformed
+            sha = hashlib.sha1(blob).hexdigest()
+            os.makedirs(os.path.join(snap, 'content', sha[:2]), exist_ok=True)
+            with gzip.open(os.path.join(snap, 'content', sha[:2], sha + '.gz'), 'wb') as f:
+                f.write(blob)
+            rows.append('18dead01056b72e9\t%016x\t%s\t-\t-\t%d\t0\t0\t-\n' % (i + 1, sha, len(blob)))
+        with gzip.open(os.path.join(snap, 'resources.tsv.gz'), 'wt', encoding='utf-8', newline='\n') as f:
+            f.write('type\tname\tsha1_main\tsha1_stream\tsha1_gpu\tsize_main\tsize_stream\tsize_gpu\tarchives\n')
+            f.writelines(rows)
+        ex = os.path.join(S.ROOT, 'games', 'hd2', 'extract.py')
+        r = g.py([ex, '--only', 'bones'])
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        out = r.stdout.decode('utf-8', 'replace') if isinstance(r.stdout, bytes) else r.stdout
+        self.assertIn('1 malformed', out)
+        self.assertIn('1 names that do not hash', out)
+        with open(g.index, encoding='utf-8') as f:
+            thin = {p[1]: (p[2], p[3]) for p in (l.rstrip('\n').split('\t') for l in f) if p[0] == 'thin32'}
+        self.assertEqual({h: n for h, (n, _) in thin.items()}, {'%08x' % S.ref_thin32(n): n for n in self.NAMES})
+        self.assertTrue(all('bones file' in s and 'confirmed' in s for _, s in thin.values()), thin)
+        with open(g.index, 'rb') as f:
+            before = f.read()
+        r = g.py([ex, '--only', 'bones'])
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        with open(g.index, 'rb') as f:
+            self.assertEqual(f.read(), before)
+
+    def test_targets_include_unnamed_unit_bones(self):
+        g = S.TempGame(['content/fx/known_01'])
+        self.addCleanup(g.close)
+        named, unnamed = self.NAMES[0], self.NAMES[1]
+        with open(g.index, 'a', encoding='utf-8', newline='\n') as f:
+            f.write('thin32\t%08x\t%s\ttest\n' % (S.ref_thin32(named), named))
+        with open(os.path.join(g.work, 'unit_bone_hashes.txt'), 'w', encoding='utf-8', newline='\n') as f:
+            f.write('%08x\n%08x\n' % (S.ref_thin32(named), S.ref_thin32(unnamed)))
+        r = g.py([os.path.join(S.ROOT, 'loop', 'mine_strings.py'), 'targets'])
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        with open(os.path.join(g.work, 'targets.tsv'), encoding='utf-8') as f:
+            bone = [l.rstrip('\n') for l in f if l.startswith('bone\t')]
+        self.assertEqual(bone, ['bone\t32\t%08x' % S.ref_thin32(unnamed)])
+
+    def test_namehash_bone_hits_stay_probable(self):
+        g = S.TempGame(['content/fx/known_01'])
+        self.addCleanup(g.close)
+        n = self.NAMES[2]
+        with open(os.path.join(g.work, 'hits.tsv'), 'w', encoding='utf-8', newline='\n') as f:
+            f.write('bone\t32\t%08x\t1\t%s\n' % (S.ref_thin32(n), n))
+        r = g.py([os.path.join(S.ROOT, 'loop', 'mine_strings.py'), 'write'])
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertNotIn(('thin32', '%08x' % S.ref_thin32(n)), S.read_index(g.index))
+        with open(os.path.join(g.work, 'context', 'thin32-probable.tsv'), encoding='utf-8') as f:
+            self.assertIn('%08x\t%s\t' % (S.ref_thin32(n), n), f.read())
+
+
 _QUEUE_WRITER = r'''
 import sys
 sys.path.insert(0, "loop")

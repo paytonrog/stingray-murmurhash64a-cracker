@@ -39,7 +39,7 @@ fi
 
 # Every tool, in build order; `:cgo` marks a tool built with cgo (needs gcc).
 TOOLS=(gpuq hashprobe namehash gpuprod cpuprod:cgo gpumitm gputhin gpusolve gpulen gpupeel gpukey lockey fnvmitm mitm
-       reslist resdump)
+       reslist resdump unitbones)
 declare -A CGO=()
 ALL=()
 for e in "${TOOLS[@]}"; do

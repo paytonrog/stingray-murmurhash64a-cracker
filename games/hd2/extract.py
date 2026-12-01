@@ -10,6 +10,10 @@ Steps (each one is skipped with a note if its input is missing):
                                                                                    -> work/hd2/snapshot/
   wwise      the Wwise ids paired with their Stingray thin32, from the snapshot's hash_lookup resource
              (games/hd2/areas/wwise.md)                                            -> work/hd2/wwise_ids.tsv
+  bones      the node names that the snapshot's bones resources store next to their thin32, merged into the index
+             as confirmed thin32 names; and every unit's bone/node hashes (bin/unitbones.exe on the install), which
+             the targets step lists as kind `bone` (games/hd2/areas/bones.md)
+                                                    -> games/hd2/names/index.tsv, work/hd2/unit_bone_hashes.txt
   datalib    the data-library tables in games/hd2/data/datalib/<build>/*.gz, unpacked
                                                         -> work/hd2/datalib/
   decode     the data-library tables decoded to named JSON (games/hd2/datalib_decode.py)
@@ -42,7 +46,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'loop'))
 import paths  # noqa: E402
 
-STEPS = ['snapshot', 'wwise', 'datalib', 'decode', 'records', 'strings', 'targets', 'resources', 'rules']
+STEPS = ['snapshot', 'wwise', 'bones', 'datalib', 'decode', 'records', 'strings', 'targets', 'resources', 'rules']
 
 
 def run(args, what):
@@ -105,6 +109,143 @@ def step_wwise():
         pairs = wwise_pairs(f.read())
     write_wwise_ids(pairs, WWISE_IDS)
     print('  wwise: %d ids -> %s' % (len(pairs), os.path.relpath(WWISE_IDS, paths.ROOT)))
+    return True
+
+
+# A bones resource (one per skinned unit, same name hash) lists the scene's node names next to their thin32. Layout
+# (HD2SDK; checked on every bones file of build 26568081): u32 count nn, u32 nl; 4*nl bytes; nn x u32 thin32;
+# 4*nl bytes; then nn NUL-terminated names in the order of the hashes. Every name hashes to its own slot.
+BONES_TYPE = '18dead01056b72e9'           # murmur64('bones')
+BONES_SOURCE = 'bones file (name stored next to its hash)'
+BONES_HITS = os.path.join(paths.CONTEXT, 'bones_names.tsv')
+
+
+def bones_names(blob):
+    """-> (good, bad) for one bones blob: good = [(thin32, name)] of the names that hash to their own slot, bad =
+    [(thin32, raw name bytes)] of those that don't (or aren't UTF-8). ValueError if the blob doesn't have the layout."""
+    import struct
+    from hashlookup import murmur64
+    if len(blob) < 8:
+        raise ValueError('bones: %d bytes, no header' % len(blob))
+    nn, nl = struct.unpack_from('<II', blob, 0)
+    o = 8 + 4 * nl
+    if o + 4 * nn + 4 * nl > len(blob):
+        raise ValueError('bones: %d hashes / %d entries do not fit %d bytes' % (nn, nl, len(blob)))
+    hashes = struct.unpack_from('<%dI' % nn, blob, o)
+    parts = blob[o + 4 * nn + 4 * nl:].split(b'\0')
+    if len(parts) < nn + 1 or any(parts[nn + 1:]) or parts[nn]:
+        raise ValueError('bones: %d hashes but %d NUL-terminated names' % (nn, len(parts) - 1))
+    good, bad = [], []
+    for h, raw in zip(hashes, parts):
+        try:
+            name = raw.decode('utf-8')
+        except UnicodeDecodeError:
+            bad.append((h, raw))
+            continue
+        if murmur64(name) >> 32 == h:
+            good.append((h, name))
+        else:
+            bad.append((h, raw))
+    return good, bad
+
+
+def _bones_blobs():
+    """(resource name hex, blob or None) for every bones resource of the snapshot: the snapshot's content copy, else
+    the embedded rule's dump (work/hd2/context/embedded/dump)."""
+    dump = os.path.join(paths.CONTEXT, 'embedded', 'dump')
+    with gzip.open(paths.RESOURCES, 'rt', encoding='utf-8') as f:
+        next(f)
+        for line in f:
+            p = line.split('\t')
+            if p[0] != BONES_TYPE:
+                continue
+            for q in (os.path.join(paths.SNAPSHOT, 'content', p[2][:2], p[2] + '.gz'),
+                      os.path.join(dump, '%s.%s' % (p[1], BONES_TYPE))):
+                if len(p[2]) == 40 and os.path.exists(q):
+                    with (gzip.open if q.endswith('.gz') else open)(q, 'rb') as fh:
+                        yield p[1], fh.read()
+                    break
+            else:
+                yield p[1], None
+
+
+def _thin_names(path):
+    """{thin32 int: name} of a names file (kind, hash, name, ...)."""
+    out = {}
+    for line in open(path, encoding='utf-8', errors='replace') if os.path.exists(path) else []:
+        p = line.rstrip('\n').split('\t')
+        if len(p) >= 3 and p[0] == 'thin32':
+            out.setdefault(int(p[1], 16), p[2])
+    return out
+
+
+def step_bones():
+    if not paths.need(paths.RESOURCES, 'bones (run the snapshot step first)'):
+        return False
+    import mine_strings
+    names, conflicts, files, missing, malformed, bad, unusable = {}, [], 0, 0, [], [], 0
+    for res, blob in _bones_blobs():
+        if blob is None:
+            missing += 1
+            continue
+        files += 1
+        try:
+            good, b = bones_names(blob)
+        except ValueError as e:
+            malformed.append('%s: %s' % (res, e))
+            continue
+        bad += [(res, h, raw) for h, raw in b]
+        for h, n in good:
+            if any(c in n for c in '\t\r\n'):
+                unusable += 1               # can't be a line of index.tsv
+            elif names.setdefault(h, n) != n:
+                conflicts.append((h, names[h], n))
+    print('  bones: %d files (%d not in the snapshot content or the dump), %d malformed, %d names that do not hash to '
+          'their slot, %d with tabs/newlines left out' % (files, missing, len(malformed), len(bad), unusable))
+    for m in malformed[:5]:
+        print('    malformed %s' % m)
+    for res, h, raw in bad[:5]:
+        print('    mismatch in %s: %08x %r' % (res, h, raw))
+    for h, a, b in conflicts[:5]:
+        print('    two names for %08x: %s / %s' % (h, a, b))
+    idx, pub = _thin_names(paths.CRACKED), _thin_names(paths.PUBLIC_NAMES)
+    other = sorted((h, idx[h], n) for h, n in names.items() if h in idx and idx[h] != n)
+    longn = sum(1 for n in names.values() if len(n.encode('utf-8')) > 63)
+    print('  bones: %d distinct names (%d longer than 63 bytes); already in the index %d (%d of them under another name), '
+          'new to the index %d (in no public list: %d)'
+          % (len(names), longn, sum(1 for h in names if h in idx), len(other), sum(1 for h in names if h not in idx),
+             sum(1 for h in names if h not in idx and h not in pub)))
+    for h, a, b in other[:10]:
+        print('    index has %08x = %s, the bones file says %s (check the index name: a chance match?)' % (h, a, b))
+    # the index holds the names this repo recovered: a name the public lists already have is not merged (the loop
+    # already treats it as known), so only the bones-file names missing from the public lists go in
+    os.makedirs(os.path.dirname(BONES_HITS), exist_ok=True)
+    with open(BONES_HITS, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(''.join('bone\t%08x\t%s\n' % hn for hn in sorted(names.items()) if hn[0] not in pub))
+    mine_strings.merge_thin(['--tried', '1', '--confirmed', '--source', BONES_SOURCE, BONES_HITS])
+    return step_unit_bones() and files > 0
+
+
+UNITBONES = os.path.join(paths.BIN, 'unitbones.exe')
+
+
+def step_unit_bones():
+    """work/hd2/unit_bone_hashes.txt: the distinct bone/node thin32 of every unit (bin/unitbones.exe, filediver's
+    unit.LoadInfo), one 8-hex hash per line; the targets step lists the unnamed ones as kind `bone`."""
+    data = os.path.join(paths.INSTALL, paths.INFO['data_subdir'])
+    if not (paths.need(UNITBONES, 'unit bone hashes (./build.sh unitbones)')
+            and paths.need(data, 'unit bone hashes (set "install" in config.local.json)')):
+        return True     # optional: the targets step keeps the hash list it has, if any
+    r = subprocess.run([UNITBONES, data], capture_output=True, text=True)
+    if r.returncode != 0:
+        print('  unit bones: unitbones failed (exit %d): %s' % (r.returncode, r.stderr.strip()[-300:]))
+        return False
+    import mine_strings
+    hs = {int(line.split('\t')[1], 16) for line in r.stdout.splitlines() if '\t' in line}
+    mine_strings.atomic_write(paths.UNIT_BONE_HASHES, ''.join('%08x\n' % h for h in sorted(hs)))
+    known = set(_thin_names(paths.CRACKED)) | set(_thin_names(paths.PUBLIC_NAMES))
+    print('  unit bones: %s; %d distinct hashes, %d named, %d unnamed -> %s'
+          % (r.stderr.strip(), len(hs), len(hs & known), len(hs - known), os.path.relpath(paths.UNIT_BONE_HASHES, paths.ROOT)))
     return True
 
 

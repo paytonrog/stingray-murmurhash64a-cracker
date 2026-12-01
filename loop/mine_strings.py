@@ -180,7 +180,7 @@ def snapshot_facts():
 
 def targets():
     """64-bit: unresolved entity paths and hash-valued fields (record caches), snapshot resource names, state
-    machine states/animations. 32-bit: damageable zone names, state machine events/variables."""
+    machine states/animations. 32-bit: damageable zone names, state machine events/variables, unit bone/node names."""
     os.makedirs(WORK, exist_ok=True)
     known = known_names()
     t64, t32 = {}, {}
@@ -217,6 +217,11 @@ def targets():
             p = line.rstrip('\n').split('\t')
             if len(p) == 3 and p[1] == '64':
                 t64.setdefault(int(p[2], 16), 'sm_state')
+    # every unit's bone/node name hashes (hd2: games/hd2/extract.py bones step, bin/unitbones.exe)
+    if os.path.exists(paths.UNIT_BONE_HASHES):
+        for line in open(paths.UNIT_BONE_HASHES):
+            if re.fullmatch(r'[0-9a-f]{8}', line.strip()):
+                t32.setdefault(int(line, 16), 'bone')
     t64 = {h: k for h, k in t64.items() if ('murmur64', h) not in known}
     t32 = {h: k for h, k in t32.items() if ('thin32', h) not in known}
     with open(paths.TARGETS, 'w') as f:
@@ -421,6 +426,7 @@ def _write():
             del out[key]
     rows = [l.rstrip('\n').split('\t', 4) for l in open(os.path.join(WORK, 'hits.tsv'), encoding='utf-8', errors='replace')]
     rejected = collections.Counter()
+    bone = []
     for kind, bits, h, ph, s in sorted(rows, key=lambda r: r[3]):
         key = ('murmur64' if bits == '64' else 'thin32', int(h, 16))
         if key in out:
@@ -431,11 +437,29 @@ def _write():
         if bits == '32' and not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{2,60}', s):
             rejected[kind] += 1
             continue
+        if bits == '32' and kind == 'bone':
+            # ~40k unit bone/node targets x every game-file string: a fair share of these hits is chance, so they
+            # are only probable (vocabulary), never index names; confirm them another way and use merge-thin
+            bone.append((int(h, 16), s))
+            continue
         out[key] = (s, SOURCE[ph])
     drop_rejected(out)
     write_index(out)
-    print(len(out), 'names;', 'rejected 32-bit:', dict(rejected))
+    if bone:
+        tried = max(1, _count_lines(os.path.join(WORK, 'strings.txt')))   # phase 1's size, about
+        _add_probable(bone, tried / 2.0 ** 32, tried, 'namehash (bone target)')
+    print(len(out), 'names;', 'rejected 32-bit:', dict(rejected), '; bone hits -> probable file:', len(bone))
     return out
+
+
+def _count_lines(path):
+    if not os.path.exists(path):
+        return 0
+    n = 0
+    with open(path, 'rb') as f:
+        for blk in iter(lambda: f.read(1 << 24), b''):
+            n += blk.count(b'\n')
+    return n
 
 
 STATE = os.path.join(WORK, 'state')
@@ -571,22 +595,28 @@ def merge_thin(argv):
                 export_lists()
         print('merge-thin: %d hits, chance %.3g per target -> index: %d added' % (len(hits), chance, added))
         return
-    os.makedirs(os.path.dirname(PROBABLE), exist_ok=True)
     with cracked_lock():
-        cur = {}
-        if os.path.exists(PROBABLE):
-            for line in open(PROBABLE, encoding='utf-8'):
-                p = line.rstrip('\n').split('\t')
-                if len(p) >= 5 and not line.startswith('#'):
-                    cur[(int(p[0], 16), p[1])] = (float(p[2]), p[3], p[4])
-        for h, n in hits:
-            if (h, n) not in cur or cur[(h, n)][0] > chance:
-                cur[(h, n)] = (chance, '%.3g' % a.tried, a.source)
-        rows = ['# hash\tname\tchance (expected random matches for that target)\ttried\tsource  -- PROBABLE thin32 '
-                'names: vocabulary only, never merge into the index without a confirming hash (merge-thin)']
-        rows += ['%08x\t%s\t%.3g\t%s\t%s' % (h, n, c, t, s) for (h, n), (c, t, s) in sorted(cur.items(), key=lambda kv: kv[1][0])]
-        atomic_write(PROBABLE, '\n'.join(rows) + '\n')
-    print('merge-thin: %d hits, chance %.3g per target -> probable file (%d entries)' % (len(hits), chance, len(cur)))
+        total = _add_probable(hits, chance, a.tried, a.source)
+    print('merge-thin: %d hits, chance %.3g per target -> probable file (%d entries)' % (len(hits), chance, total))
+
+
+def _add_probable(hits, chance, tried, source):
+    """[(thin32, name)] -> the probable file (callers hold cracked_lock); -> its number of entries."""
+    os.makedirs(os.path.dirname(PROBABLE), exist_ok=True)
+    cur = {}
+    if os.path.exists(PROBABLE):
+        for line in open(PROBABLE, encoding='utf-8'):
+            p = line.rstrip('\n').split('\t')
+            if len(p) >= 5 and not line.startswith('#'):
+                cur[(int(p[0], 16), p[1])] = (float(p[2]), p[3], p[4])
+    for h, n in hits:
+        if (h, n) not in cur or cur[(h, n)][0] > chance:
+            cur[(h, n)] = (chance, '%.3g' % tried, source)
+    rows = ['# hash\tname\tchance (expected random matches for that target)\ttried\tsource  -- PROBABLE thin32 '
+            'names: vocabulary only, never merge into the index without a confirming hash (merge-thin)']
+    rows += ['%08x\t%s\t%.3g\t%s\t%s' % (h, n, c, t, s) for (h, n), (c, t, s) in sorted(cur.items(), key=lambda kv: kv[1][0])]
+    atomic_write(PROBABLE, '\n'.join(rows) + '\n')
+    return len(cur)
 
 
 def _merge_hits_cli(args):

@@ -265,6 +265,8 @@ ff805c0e	admiral_marker_standing	pattern rule
 11bd252f	aid_leap	pattern rule
 9e2aee96	aim_active	word pair from game-file strings
 e274b496	aim_add_done	thin32 rule (p<2e-04, 8e+05 tried)
+032fac4d	aim_arm_left	bones file (name stored next to its hash) (confirmed)
+fcb63da8	aim_arm_right	bones file (name stored next to its hash) (confirmed)
 d9623810	aim_block_done	thin32 rule (p<2e-04, 8e+05 tried)
 6e408b3a	aim_clear	word pair from game-file strings
 3c7929cc	aim_done	word pair from game-file strings
@@ -274,6 +276,7 @@ afcf718f	aim_heavy_weapon_loop	pattern rule
 4f5fb830	aim_high	word pair from game-file strings
 4a1f9ee9	aim_left	word pair from game-file strings
 31dd96cb	aim_mg_done	thin32 rule (p<4e-04, 1.6e+06 tried)
+65296e3a	aim_pilot_head	bones file (name stored next to its hash) (confirmed)
 6d543dd7	aim_right	word pair from game-file strings
 61a164a8	aim_vertical	word pair from game-file strings
 3ec20814	air_explosion	pattern rule
@@ -319,6 +322,14 @@ b7b1b039	amb_fire_intense_play	pattern rule
 51086eb4	ammo_support_heavy_set	pattern rule
 f12e89ba	angry_enter_done	thin32 rule (p<2e-04, 1e+06 tried)
 ecd09cbc	antenna	game-file string
+4fa03677	antenna_extend_1	bones file (name stored next to its hash) (confirmed)
+7e4cfae2	antenna_extend_2	bones file (name stored next to its hash) (confirmed)
+8ae69d8d	antenna_extend_3	bones file (name stored next to its hash) (confirmed)
+c3c39e96	antenna_extend_4	bones file (name stored next to its hash) (confirmed)
+0a2f38d7	antenna_rot_1	bones file (name stored next to its hash) (confirmed)
+c3e3be4d	antenna_rot_2	bones file (name stored next to its hash) (confirmed)
+8319e88d	antenna_rot_3	bones file (name stored next to its hash) (confirmed)
+974646ae	antenna_rot_4	bones file (name stored next to its hash) (confirmed)
 573a5404	aoe_effect	pattern rule
 6d1130ce	arctic	pattern rule
 d1203bd4	arctic_mechanic_medium_set	pattern rule
@@ -326,11 +337,67 @@ b8fb45a2	arctic_ranger_light_set	pattern rule
 0410637e	arctic_vista_generic_01	pattern rule
 4116ec99	arctic_vista_peak_01	pattern rule
 612ee2a5	arctic_warrior_heavy_set	pattern rule
+c5207999	arm_1_end	bones file (name stored next to its hash) (confirmed)
+77dfab6d	arm_1_end_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+45e07e84	arm_1_end_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+1fac5a93	arm_1_mid	bones file (name stored next to its hash) (confirmed)
+079c32d2	arm_1_mid_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+bb8ea397	arm_1_mid_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+60fa4676	arm_1_mid_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+8ddda61c	arm_1_mid_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+d31778f4	arm_1_start	bones file (name stored next to its hash) (confirmed)
+1b62102b	arm_1_start_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+bdf7e652	arm_1_start_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+60d44bde	arm_1_start_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+ef2f145a	arm_1_start_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+01d54dbe	arm_1_start_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+5396ef11	arm_2_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+ad705e47	arm_2_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+a22a56c9	arm_2_end	bones file (name stored next to its hash) (confirmed)
+6d8ced56	arm_2_end_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+c26473b8	arm_2_end_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+33fcfc60	arm_2_mid	bones file (name stored next to its hash) (confirmed)
+636f2b93	arm_2_mid_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+8a25f64a	arm_2_mid_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+6030cdfc	arm_2_mid_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+c325c919	arm_2_mid_damage_broad_4	bones file (name stored next to its hash) (confirmed)
+c2d04cec	arm_2_mid_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+0e9444d4	arm_2_mid_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+0d720d1c	arm_2_mid_damage_sharp_3	bones file (name stored next to its hash) (confirmed)
+3ac92613	arm_2_start	bones file (name stored next to its hash) (confirmed)
+dc3d777a	arm_2_start_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+78fd24e3	arm_2_start_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+7de1fb90	arm_2_start_damage_sharp_3	bones file (name stored next to its hash) (confirmed)
+f1db7c4c	arm_3_end	bones file (name stored next to its hash) (confirmed)
+261581be	arm_3_end_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+23d5c06b	arm_3_mid	bones file (name stored next to its hash) (confirmed)
+2694fad3	arm_3_mid_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+6a853208	arm_3_mid_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+7f197a49	arm_3_mid_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+3d7bcde3	arm_3_mid_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+556febe4	arm_3_mid_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+5449f3a1	arm_3_start	bones file (name stored next to its hash) (confirmed)
+d56e1d7f	arm_3_start_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+7a4e3349	arm_3_start_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+45a7aeea	arm_3_start_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+46b634c5	arm_3_start_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+1c7b7a2b	arm_3_start_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+cf8c8dbd	arm_base_rotator	bones file (name stored next to its hash) (confirmed)
+f278490d	arm_base_translator	bones file (name stored next to its hash) (confirmed)
+f5aa4cc0	arm_extention_1	bones file (name stored next to its hash) (confirmed)
+6b1207e7	arm_extention_2	bones file (name stored next to its hash) (confirmed)
+f5807bc1	arm_extention_2_squish	bones file (name stored next to its hash) (confirmed)
+f4ebce84	arm_extention_3	bones file (name stored next to its hash) (confirmed)
+b313b029	arm_extention_4	bones file (name stored next to its hash) (confirmed)
+1eb27bd9	arm_extention_5	bones file (name stored next to its hash) (confirmed)
 2fd99085	arm_grenade	word pair from game-file strings
 edcc9243	arm_l	body-part vocabulary guess
 1880288e	arm_left	word pair from game-file strings
 b5801bf7	arm_r	body-part vocabulary guess
 b6f2baf5	arm_right	word pair from game-file strings
+1c58df98	arm_support_1	bones file (name stored next to its hash) (confirmed)
+67675a21	arm_support_2	bones file (name stored next to its hash) (confirmed)
+7d93db16	arm_support_base	bones file (name stored next to its hash) (confirmed)
 1f9bfa78	armor_ammo_support_drone_light_hd_pristine	kit codename = thin32, armor+helmet pair both hit: (armor|helmet)_<folder>_hd_<pristine|veteran> (confirmed)
 d3461392	armor_ammo_support_heavy_hd_pristine	kit codename = thin32, armor+helmet pair both hit: (armor|helmet)_<folder>_hd_<pristine|veteran> (confirmed)
 dae4a744	armor_battle_hardened_medium_hd_pristine	kit codename = thin32, armor+helmet pair both hit: (armor|helmet)_<folder>_hd_<pristine|veteran> (confirmed)
@@ -462,6 +529,12 @@ ee2aacec	assisted_reload_airburst_wielder	game-file string
 e6bc6fc7	assisted_reload_recoilless_loader	game-file string
 2bb30ac9	assisted_reload_recoilless_wielder	game-file string
 bcca4d5d	attach_backpack	game-file string
+c7bba4ea	attach_cobweb	bones file (name stored next to its hash) (confirmed)
+096a43ed	attach_gun_left_muzzle	bones file (name stored next to its hash) (confirmed)
+a87c4b25	attach_gun_right_muzzle	bones file (name stored next to its hash) (confirmed)
+64a7d75d	attach_mag_01	bones file (name stored next to its hash) (confirmed)
+8cfba8a8	attach_mag_02	bones file (name stored next to its hash) (confirmed)
+8a4e83ad	attach_mag_03	bones file (name stored next to its hash) (confirmed)
 b28e596c	attack	game-file string
 1d33e0e3	attack_breakoff	game-file string
 ad009ea3	attack_left_windup	game-file string
@@ -488,6 +561,13 @@ fe3a3705	auto_cannon_reload_bolt_release	pattern rule
 a7383f69	auto_cannon_reload_mag_in_assist	pattern rule
 8962d09c	auto_cannon_reload_mag_in_empty	pattern rule
 715a9717	autocannon	game-file string
+2e33c6e7	aux_system_box	bones file (name stored next to its hash) (confirmed)
+3c53ef53	aux_tank_1	bones file (name stored next to its hash) (confirmed)
+64b38028	aux_tank_1_translate	bones file (name stored next to its hash) (confirmed)
+e5c2c47d	aux_tank_2	bones file (name stored next to its hash) (confirmed)
+d589fcde	aux_tank_2_translate	bones file (name stored next to its hash) (confirmed)
+7db5f9cf	aux_tank_3	bones file (name stored next to its hash) (confirmed)
+984134d7	aux_tank_3_translate	bones file (name stored next to its hash) (confirmed)
 5116f6ad	avatar_acc_no	pattern rule
 4de5fc2f	avatar_acc_yes	pattern rule
 6fb535ae	avatar_acceleration	pattern rule
@@ -592,7 +672,9 @@ c815b857	banner_warbond_tank_1	pattern rule
 b84034ef	banner_warbond_tank_2	pattern rule
 b24c362e	banner_warbond_trench_1	pattern rule
 0669be82	banner_warbond_trench_2	pattern rule
+560a2b4a	barrel_01_pitch	bones file (name stored next to its hash) (confirmed)
 21b3f3ea	base_buffer_done	thin32 rule (p<2e-04, 8e+05 tried)
+399549f9	base_collision_adj	bones file (name stored next to its hash) (confirmed)
 b1f633c5	base_done	word pair from game-file strings
 f0e0660a	base_end	word pair from game-file strings
 93a25cb6	base_gas	pattern rule
@@ -610,6 +692,14 @@ e30b389e	beam_dead	pattern rule
 86556b44	beam_dead_vfx	pattern rule
 892d0ac1	beam_impact_distance	pattern rule
 890c997c	beamer	body-part vocabulary guess
+0fd0ea34	beamer_champion_pack_LOD1	bones file (name stored next to its hash) (confirmed)
+41e7bd7b	beamer_champion_pack_LOD2	bones file (name stored next to its hash) (confirmed)
+ff6c20f0	beamer_champion_pack_LOD3	bones file (name stored next to its hash) (confirmed)
+7222777e	beamer_champion_pack_LOD4	bones file (name stored next to its hash) (confirmed)
+1f8c2f3a	beamer_champion_pack_shadow	bones file (name stored next to its hash) (confirmed)
+b49a81e7	beamer_champion_pack_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+71d9a3ac	beamer_champion_pack_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+9827a7bc	beamer_champion_pack_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
 c41a5a75	beat_l_foot	thin32 rule (confirmed)
 4df6a50f	beat_r_foot	thin32 rule (confirmed)
 f31d7e35	beer_bottle_01	pattern rule
@@ -617,7 +707,28 @@ dca5961d	belly_light	pattern rule
 e916924a	big_boom	pattern rule
 481cfa7d	big_building	pattern rule
 403f5ca0	big_exhaust	pattern rule
+5fbcd8ff	bipod_leg_l_01	bones file (name stored next to its hash) (confirmed)
+c4a8c9d0	bipod_leg_r_01	bones file (name stored next to its hash) (confirmed)
+6f2c148b	bl_knee_01	bones file (name stored next to its hash) (confirmed)
+fc573edc	bl_knee_02	bones file (name stored next to its hash) (confirmed)
 b2c92ae0	black_hole	pattern rule
+2ae51642	blade_curve_01	bones file (name stored next to its hash) (confirmed)
+961503ec	blade_curve_02	bones file (name stored next to its hash) (confirmed)
+85317738	blade_curve_03	bones file (name stored next to its hash) (confirmed)
+048b4eff	blade_curve_04	bones file (name stored next to its hash) (confirmed)
+611f4d8b	blade_curve_05	bones file (name stored next to its hash) (confirmed)
+ea86d210	blade_curve_06	bones file (name stored next to its hash) (confirmed)
+9df0ebc5	blade_curve_07	bones file (name stored next to its hash) (confirmed)
+f9ab8c11	blade_curve_08	bones file (name stored next to its hash) (confirmed)
+50522101	blade_curve_09	bones file (name stored next to its hash) (confirmed)
+2a54a1d5	blade_curve_10	bones file (name stored next to its hash) (confirmed)
+cd0ab50e	blade_curve_11	bones file (name stored next to its hash) (confirmed)
+84a102cc	blade_curve_12	bones file (name stored next to its hash) (confirmed)
+e1350157	blade_curve_13	bones file (name stored next to its hash) (confirmed)
+9fc1c277	blade_curve_14	bones file (name stored next to its hash) (confirmed)
+065c25b2	blade_curve_15	bones file (name stored next to its hash) (confirmed)
+f4369281	blade_curve_16	bones file (name stored next to its hash) (confirmed)
+432dc3ec	blade_curve_17	bones file (name stored next to its hash) (confirmed)
 71eda9c1	bleed	game-file string
 f92f06d6	bleeding	pattern rule
 57d7d4bb	bleeding_major_01	pattern rule
@@ -658,8 +769,18 @@ dd495e5e	bolt_action_rifle_simo_reload	game-file string
 924d58a6	bonnet	body-part vocabulary guess
 9b115563	boss	game-file string
 8a474214	boss_back	game-file string
+a6df7441	boss_extra	bones file (name stored next to its hash) (confirmed)
 73757f26	boss_head	zone word + side/part affix
+d5208d66	bottom_extend_01	bones file (name stored next to its hash) (confirmed)
+db247005	bottom_extend_02	bones file (name stored next to its hash) (confirmed)
+4e727318	bottom_prong	bones file (name stored next to its hash) (confirmed)
+74225ee6	bottom_prong_back	bones file (name stored next to its hash) (confirmed)
+2e02ee4f	bottom_prong_front	bones file (name stored next to its hash) (confirmed)
 1410f16f	bottom_wing	body-part vocabulary guess
+5459bbdf	bounding_box_proxy	bones file (name stored next to its hash) (confirmed)
+71a96497	br_knee_01	bones file (name stored next to its hash) (confirmed)
+541fae0e	br_knee_02	bones file (name stored next to its hash) (confirmed)
+6891a026	br_thigh	bones file (name stored next to its hash) (confirmed)
 45fa1230	brace	game-file string
 116f0582	brace_enter_done	thin32 rule (p<2e-04, 8e+05 tried)
 1dc25fbd	brace_exit_done	thin32 rule (p<2e-04, 8e+05 tried)
@@ -715,7 +836,25 @@ b0c35334	bullet_04_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 dbe17cf4	bullet_11_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 b852c74e	bullet_12_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 374499a7	bullet_13_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+ed9137f1	bullet_1_projectile_scale	bones file (name stored next to its hash) (confirmed)
+451f2b0d	bullet_1_scale	bones file (name stored next to its hash) (confirmed)
+5628e504	bullet_2_projectile_scale	bones file (name stored next to its hash) (confirmed)
+2398aee7	bullet_2_scale	bones file (name stored next to its hash) (confirmed)
+5e40b756	bullet_3_projectile_scale	bones file (name stored next to its hash) (confirmed)
+e16b79a2	bullet_3_scale	bones file (name stored next to its hash) (confirmed)
+c1380151	bullet_4_projectile_scale	bones file (name stored next to its hash) (confirmed)
+da9057f5	bullet_4_scale	bones file (name stored next to its hash) (confirmed)
+d92790fd	bullet_5_projectile_scale	bones file (name stored next to its hash) (confirmed)
+7dce0876	bullet_5_scale	bones file (name stored next to its hash) (confirmed)
+2a55b8fa	bullet_6_projectile_scale	bones file (name stored next to its hash) (confirmed)
+3fb40b75	bullet_6_scale	bones file (name stored next to its hash) (confirmed)
 3dbafbf2	bullet_crack_attenuator	pattern rule
+99971250	bullet_scale_1	bones file (name stored next to its hash) (confirmed)
+3417ea15	bullet_scale_2	bones file (name stored next to its hash) (confirmed)
+61973ece	bullet_scale_3	bones file (name stored next to its hash) (confirmed)
+0dc35982	bullet_scale_4	bones file (name stored next to its hash) (confirmed)
+fc63429a	bullet_scale_5	bones file (name stored next to its hash) (confirmed)
+dd72e985	bullet_scale_6	bones file (name stored next to its hash) (confirmed)
 5df2bdc8	bureau_terminal_logo_sign	pattern rule
 243df9bb	burning_tanks	pattern rule
 cb31560f	burrow_attack	pattern rule
@@ -723,7 +862,88 @@ cb31560f	burrow_attack	pattern rule
 41d84381	burrowed	pattern rule
 e0d1a7e6	burrowed_idle	pattern rule
 ef52f199	butt_lower	body-part vocabulary guess
+79510eeb	c4_charge_scale	bones file (name stored next to its hash) (confirmed)
+97db7779	c4_charges	bones file (name stored next to its hash) (confirmed)
+21e05cbe	c4_charges_backpack	bones file (name stored next to its hash) (confirmed)
+aab9a29e	c_arm_left_1_hull	bones file (name stored next to its hash) (confirmed)
+d24647e5	c_arm_left_2_1_capsule	bones file (name stored next to its hash) (confirmed)
+cf37a478	c_arm_left_2_2_hull	bones file (name stored next to its hash) (confirmed)
+8bf91d3e	c_arm_left_2_3_hull	bones file (name stored next to its hash) (confirmed)
+54e15ffe	c_arm_left_3_box	bones file (name stored next to its hash) (confirmed)
+1c38a4a9	c_arm_left_cell_hull	bones file (name stored next to its hash) (confirmed)
+95dba5c1	c_arm_right_1_hull	bones file (name stored next to its hash) (confirmed)
+adee3aca	c_arm_right_2_1_capsule	bones file (name stored next to its hash) (confirmed)
+f504c964	c_arm_right_cell_hull	bones file (name stored next to its hash) (confirmed)
+bce8db39	c_back_door_block	bones file (name stored next to its hash) (confirmed)
+780fcb25	c_back_panel	bones file (name stored next to its hash) (confirmed)
 2b047266	c_back_weakspot	zone word + side/part affix
+f7149616	c_basket_0	bones file (name stored next to its hash) (confirmed)
+77ad5805	c_basket_1	bones file (name stored next to its hash) (confirmed)
+f3eabbc3	c_basket_lid_0	bones file (name stored next to its hash) (confirmed)
+2029a6a2	c_basket_lid_1	bones file (name stored next to its hash) (confirmed)
+1b5b1668	c_basket_weakspot_0	bones file (name stored next to its hash) (confirmed)
+06af852c	c_basket_weakspot_1	bones file (name stored next to its hash) (confirmed)
+3177c70d	c_bl_box	bones file (name stored next to its hash) (confirmed)
+b5c0bbf3	c_body_collision_head	bones file (name stored next to its hash) (confirmed)
+1f76897c	c_body_collision_spine0	bones file (name stored next to its hash) (confirmed)
+e95a0efa	c_body_collision_spine2	bones file (name stored next to its hash) (confirmed)
+40809c6c	c_body_collision_spine4	bones file (name stored next to its hash) (confirmed)
+c0bc7396	c_boss_1_hull	bones file (name stored next to its hash) (confirmed)
+490fc9e4	c_boss_armor_left_hull	bones file (name stored next to its hash) (confirmed)
+8565b27a	c_boss_armor_right_hull	bones file (name stored next to its hash) (confirmed)
+b74c2cf5	c_boss_head_1_capsule	bones file (name stored next to its hash) (confirmed)
+9e54ce6d	c_boss_roll_back	bones file (name stored next to its hash) (confirmed)
+b8628ddb	c_boss_roll_front	bones file (name stored next to its hash) (confirmed)
+8f148b79	c_boss_weakspot_left_capsule	bones file (name stored next to its hash) (confirmed)
+27288ae3	c_boss_weakspot_right_capsule	bones file (name stored next to its hash) (confirmed)
+b8edd747	c_bot_vog_large_01	bones file (name stored next to its hash) (confirmed)
+506fcd37	c_bot_vog_large_02	bones file (name stored next to its hash) (confirmed)
+d1314393	c_bound_volume	bones file (name stored next to its hash) (confirmed)
+d3f35e45	c_br_box	bones file (name stored next to its hash) (confirmed)
+2747d3e0	c_chest_metal	bones file (name stored next to its hash) (confirmed)
+cd7994bd	c_collar_left_1_sphere	bones file (name stored next to its hash) (confirmed)
+b042ec81	c_collar_left_2_capsule	bones file (name stored next to its hash) (confirmed)
+9887156f	c_collar_left_3_sphere	bones file (name stored next to its hash) (confirmed)
+c482cdd3	c_collar_right_1_sphere	bones file (name stored next to its hash) (confirmed)
+5b91357c	c_collar_right_2_capsule	bones file (name stored next to its hash) (confirmed)
+b891e8b2	c_collar_right_3_sphere	bones file (name stored next to its hash) (confirmed)
+b39bf301	c_cy_freighter_ship_cullingvolume	bones file (name stored next to its hash) (confirmed)
+31a50bb9	c_cyborg_organic_assembly_site_04	bones file (name stored next to its hash) (confirmed)
+db709ab5	c_cyborg_organic_assembly_site_12	bones file (name stored next to its hash) (confirmed)
+fbcada37	c_cyborg_organic_assembly_site_13	bones file (name stored next to its hash) (confirmed)
+37fd3d9d	c_cyborg_organic_assembly_site_14	bones file (name stored next to its hash) (confirmed)
+b36616cb	c_cyborg_organic_assembly_site_15	bones file (name stored next to its hash) (confirmed)
+498c15e7	c_cyborg_organic_assembly_site_16	bones file (name stored next to its hash) (confirmed)
+ef3b93e9	c_cyborg_organic_assembly_site_17	bones file (name stored next to its hash) (confirmed)
+a10dedf2	c_cyborg_organic_assembly_site_18	bones file (name stored next to its hash) (confirmed)
+6c2f62f1	c_cyborg_organic_assembly_site_19	bones file (name stored next to its hash) (confirmed)
+26e996ce	c_cyborg_organic_assembly_site_20	bones file (name stored next to its hash) (confirmed)
+31b33902	c_cyborg_organic_assembly_site_21	bones file (name stored next to its hash) (confirmed)
+8c93987b	c_cyborg_organic_assembly_site_22	bones file (name stored next to its hash) (confirmed)
+0fd7059a	c_cyborg_organic_assembly_site_23	bones file (name stored next to its hash) (confirmed)
+7d71b227	c_cyborg_organic_assembly_site_24	bones file (name stored next to its hash) (confirmed)
+c152e088	c_cyborg_organic_assembly_site_25	bones file (name stored next to its hash) (confirmed)
+225aeb17	c_cyborg_organic_assembly_site_26	bones file (name stored next to its hash) (confirmed)
+cfaa3b20	c_cyborg_organic_assembly_site_27	bones file (name stored next to its hash) (confirmed)
+8ad1d2b8	c_cyborg_organic_assembly_site_28	bones file (name stored next to its hash) (confirmed)
+2f8d1e41	c_cyborg_organic_assembly_site_29	bones file (name stored next to its hash) (confirmed)
+823a3996	c_cyborg_organic_assembly_site_30	bones file (name stored next to its hash) (confirmed)
+26b3fb95	c_cyborg_organic_assembly_site_31	bones file (name stored next to its hash) (confirmed)
+f003bcce	c_cyborg_organic_assembly_site_32	bones file (name stored next to its hash) (confirmed)
+b5444e2e	c_door_damage1	bones file (name stored next to its hash) (confirmed)
+ce9b979d	c_door_damage2	bones file (name stored next to its hash) (confirmed)
+ae981168	c_fl_box	bones file (name stored next to its hash) (confirmed)
+ca70b87e	c_fr_box	bones file (name stored next to its hash) (confirmed)
+f687076f	c_fuel_tank	bones file (name stored next to its hash) (confirmed)
+1435c433	c_hand_left_left_finger_1_capsule	bones file (name stored next to its hash) (confirmed)
+8923ab54	c_hand_left_left_finger_2_capsule	bones file (name stored next to its hash) (confirmed)
+1b53c0e3	c_hand_left_right_finger_1_capsule	bones file (name stored next to its hash) (confirmed)
+22158e1a	c_hand_left_right_finger_2_capsule	bones file (name stored next to its hash) (confirmed)
+a73a805a	c_hand_left_thumb_left_1_capsule	bones file (name stored next to its hash) (confirmed)
+3b3c5858	c_hand_left_thumb_left_2_capsule	bones file (name stored next to its hash) (confirmed)
+2f86bbeb	c_hand_left_thumb_right_1_capsule	bones file (name stored next to its hash) (confirmed)
+a291e0ff	c_hand_left_thumb_right_2_capsule	bones file (name stored next to its hash) (confirmed)
+26d7a027	c_head_metal	bones file (name stored next to its hash) (confirmed)
 f9039e67	c_hex_01	body-part vocabulary guess
 e653acb7	c_hex_02	body-part vocabulary guess
 fd3d6afa	c_hex_03	body-part vocabulary guess
@@ -742,16 +962,151 @@ a62f84c6	c_hex_14	body-part vocabulary guess
 1fd87731	c_hex_17	body-part vocabulary guess
 3312c913	c_hex_18	body-part vocabulary guess
 21a27dfa	c_hex_19	body-part vocabulary guess
+753f2179	c_hip_back_capsule	bones file (name stored next to its hash) (confirmed)
+670475f6	c_hull1_left	bones file (name stored next to its hash) (confirmed)
+765b0932	c_hull1_right	bones file (name stored next to its hash) (confirmed)
+bbc6fe43	c_hull27	bones file (name stored next to its hash) (confirmed)
+fe9a674c	c_hull28	bones file (name stored next to its hash) (confirmed)
+7a4dce48	c_hull29	bones file (name stored next to its hash) (confirmed)
+b6cde35f	c_hull30	bones file (name stored next to its hash) (confirmed)
+7c364c50	c_hull31	bones file (name stored next to its hash) (confirmed)
+70041628	c_hull32	bones file (name stored next to its hash) (confirmed)
+a3158135	c_hull33	bones file (name stored next to its hash) (confirmed)
+842415da	c_hull34	bones file (name stored next to its hash) (confirmed)
+7f58df38	c_hull35	bones file (name stored next to its hash) (confirmed)
+a121553d	c_hull36	bones file (name stored next to its hash) (confirmed)
+1fc12ca8	c_hull37	bones file (name stored next to its hash) (confirmed)
+baf511bc	c_hull38	bones file (name stored next to its hash) (confirmed)
+82bf17c4	c_hull39	bones file (name stored next to its hash) (confirmed)
+1e2de194	c_hull40	bones file (name stored next to its hash) (confirmed)
+2ec3d85e	c_hull_01	bones file (name stored next to its hash) (confirmed)
+aa6b7400	c_hull_02	bones file (name stored next to its hash) (confirmed)
+91638db4	c_hull_bottom_front_left	bones file (name stored next to its hash) (confirmed)
+98a466e7	c_hull_bottom_front_right	bones file (name stored next to its hash) (confirmed)
+57396621	c_hull_bottom_left	bones file (name stored next to its hash) (confirmed)
+95220975	c_hull_bottom_right	bones file (name stored next to its hash) (confirmed)
+985fc05e	c_hull_extras	bones file (name stored next to its hash) (confirmed)
+cd29c88e	c_icbm_base_cutter	bones file (name stored next to its hash) (confirmed)
+7f9ace83	c_icbm_grating_floor_01	bones file (name stored next to its hash) (confirmed)
+036f67b0	c_icbm_lock_01	bones file (name stored next to its hash) (confirmed)
+0e03b97a	c_icbm_lock_02	bones file (name stored next to its hash) (confirmed)
+3c32b386	c_icbm_lock_03	bones file (name stored next to its hash) (confirmed)
+9f33f053	c_icbm_lock_04	bones file (name stored next to its hash) (confirmed)
+0a117a37	c_inner_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+28a784f8	c_inner_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+f8ef7a84	c_inside_ring_01	bones file (name stored next to its hash) (confirmed)
+21d0de64	c_l_foot_metal	bones file (name stored next to its hash) (confirmed)
+7d4b916b	c_l_forearm_metal	bones file (name stored next to its hash) (confirmed)
+a006a19a	c_l_hand_metal	bones file (name stored next to its hash) (confirmed)
+65f99ad8	c_l_head	bones file (name stored next to its hash) (confirmed)
+07603ad7	c_l_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+09d34b59	c_l_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+d701886a	c_l_knee_metal	bones file (name stored next to its hash) (confirmed)
+ac6301ad	c_l_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+75983af3	c_l_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+afb09451	c_l_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+6e42f9ae	c_l_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+f5aec9f5	c_l_pincer0	bones file (name stored next to its hash) (confirmed)
+035cbfb9	c_l_pincer1	bones file (name stored next to its hash) (confirmed)
+625b05bb	c_l_pincer2	bones file (name stored next to its hash) (confirmed)
+3e386f22	c_l_thigh_metal	bones file (name stored next to its hash) (confirmed)
 a7b1b135	c_landing	pattern rule
+640c7900	c_left_back_track_bar	bones file (name stored next to its hash) (confirmed)
+76a151fa	c_left_back_track_knee	bones file (name stored next to its hash) (confirmed)
+70d97277	c_left_back_tracks	bones file (name stored next to its hash) (confirmed)
+54221db6	c_left_front_block	bones file (name stored next to its hash) (confirmed)
+192a5fc0	c_left_front_track_bar	bones file (name stored next to its hash) (confirmed)
+f69836a2	c_left_front_track_knee	bones file (name stored next to its hash) (confirmed)
+c004f804	c_left_front_tracks	bones file (name stored next to its hash) (confirmed)
+83a87c14	c_left_head_flap	bones file (name stored next to its hash) (confirmed)
+b1abad0e	c_left_side_panel	bones file (name stored next to its hash) (confirmed)
+1bba0852	c_left_top_block	bones file (name stored next to its hash) (confirmed)
+fef4707c	c_leg4	bones file (name stored next to its hash) (confirmed)
+0f7d07ca	c_leg6	bones file (name stored next to its hash) (confirmed)
+2eb3581c	c_leg8	bones file (name stored next to its hash) (confirmed)
+67aa48b1	c_leg_back_1_hull	bones file (name stored next to its hash) (confirmed)
+969b5f44	c_leg_back_3_hull	bones file (name stored next to its hash) (confirmed)
+8d599a67	c_leg_left_1_hull	bones file (name stored next to its hash) (confirmed)
+f4511061	c_leg_left_3_hull	bones file (name stored next to its hash) (confirmed)
+2da17b0d	c_leg_right_1_hull	bones file (name stored next to its hash) (confirmed)
+b828b32f	c_leg_right_3_hull	bones file (name stored next to its hash) (confirmed)
+b9b36ac3	c_lid_1_navmesh	bones file (name stored next to its hash) (confirmed)
+6324f24c	c_lid_2_navmesh	bones file (name stored next to its hash) (confirmed)
+024c7aca	c_lid_3_navmesh	bones file (name stored next to its hash) (confirmed)
+012dca2a	c_lid_4_navmesh	bones file (name stored next to its hash) (confirmed)
+37f616b4	c_lid_dynamic_cutter	bones file (name stored next to its hash) (confirmed)
+28f16cd1	c_lid_dynamic_cutter_02	bones file (name stored next to its hash) (confirmed)
+911bcb35	c_lower_crown0	bones file (name stored next to its hash) (confirmed)
+e00d559b	c_middle_wing_left1	bones file (name stored next to its hash) (confirmed)
+47f52013	c_middle_wing_left2	bones file (name stored next to its hash) (confirmed)
+cc817e77	c_middle_wing_right1	bones file (name stored next to its hash) (confirmed)
+5ed5a904	c_middle_wing_right2	bones file (name stored next to its hash) (confirmed)
+931f5145	c_neck_metal	bones file (name stored next to its hash) (confirmed)
 419a0d41	c_occlusion_slice_03	pattern rule
+b59dbacb	c_pelvis_metal	bones file (name stored next to its hash) (confirmed)
+1e24e9e1	c_player_01	bones file (name stored next to its hash) (confirmed)
+574f2559	c_player_blocker_1	bones file (name stored next to its hash) (confirmed)
+2d37d8a3	c_player_blocker_2	bones file (name stored next to its hash) (confirmed)
+743c9892	c_r_foot_metal	bones file (name stored next to its hash) (confirmed)
+fcab1e98	c_r_forearm_metal	bones file (name stored next to its hash) (confirmed)
+af508119	c_r_head	bones file (name stored next to its hash) (confirmed)
+d91bfe21	c_r_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+727eb65f	c_r_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+e5f8de35	c_r_knee_metal	bones file (name stored next to its hash) (confirmed)
+051da162	c_r_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+e02b2966	c_r_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+7331fb6b	c_r_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+be90631c	c_r_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+e008732f	c_r_pincer0	bones file (name stored next to its hash) (confirmed)
+0a8bf205	c_r_pincer1	bones file (name stored next to its hash) (confirmed)
+0d9edbc9	c_r_pincer2	bones file (name stored next to its hash) (confirmed)
+f2312efd	c_r_thigh_metal	bones file (name stored next to its hash) (confirmed)
+d691236b	c_rbot_factory_line_02	bones file (name stored next to its hash) (confirmed)
+12405733	c_right_back_track_bar	bones file (name stored next to its hash) (confirmed)
+178dd05f	c_right_back_track_knee	bones file (name stored next to its hash) (confirmed)
+105f12e0	c_right_back_tracks	bones file (name stored next to its hash) (confirmed)
+8709f332	c_right_front_block	bones file (name stored next to its hash) (confirmed)
+796c1669	c_right_front_track_bar	bones file (name stored next to its hash) (confirmed)
+115ff032	c_right_front_track_knee	bones file (name stored next to its hash) (confirmed)
+11758975	c_right_front_tracks	bones file (name stored next to its hash) (confirmed)
+ea2cdc68	c_right_head_flap	bones file (name stored next to its hash) (confirmed)
+29087f04	c_right_side_panel	bones file (name stored next to its hash) (confirmed)
+89d22707	c_right_top_block	bones file (name stored next to its hash) (confirmed)
 ef0e9214	c_rock_debris_01	pattern rule
+b05b4f75	c_seat_1_weakspot_sphere	bones file (name stored next to its hash) (confirmed)
+89fa04e8	c_shield_node_1_hull	bones file (name stored next to its hash) (confirmed)
+6f3c16b9	c_shield_node_2_hull	bones file (name stored next to its hash) (confirmed)
+73234aa7	c_shield_node_3_hull	bones file (name stored next to its hash) (confirmed)
+7aff501e	c_spine0_roll_back	bones file (name stored next to its hash) (confirmed)
+f4538d00	c_spine0_roll_front	bones file (name stored next to its hash) (confirmed)
+1929ee50	c_spine1_roll_back	bones file (name stored next to its hash) (confirmed)
+d8726392	c_spine1_roll_front	bones file (name stored next to its hash) (confirmed)
+f344fd3f	c_spine2_metal	bones file (name stored next to its hash) (confirmed)
+a2027047	c_spine2_roll_back	bones file (name stored next to its hash) (confirmed)
+3f99e862	c_spine2_roll_front	bones file (name stored next to its hash) (confirmed)
+e3baf403	c_spine3_metal	bones file (name stored next to its hash) (confirmed)
+53df31c3	c_spine3_roll_back	bones file (name stored next to its hash) (confirmed)
+a0b23352	c_spine3_roll_front	bones file (name stored next to its hash) (confirmed)
+f6713f0c	c_spine4_roll_back	bones file (name stored next to its hash) (confirmed)
+3c936e2b	c_spine4_roll_front	bones file (name stored next to its hash) (confirmed)
 8668a205	c_spine5	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+1988e178	c_spine5_roll_back	bones file (name stored next to its hash) (confirmed)
+5a10d372	c_spine5_roll_front	bones file (name stored next to its hash) (confirmed)
+bc01b5fd	c_spine_plate_1	bones file (name stored next to its hash) (confirmed)
+312d55bb	c_spine_plate_2	bones file (name stored next to its hash) (confirmed)
+573a0652	c_spine_plate_3	bones file (name stored next to its hash) (confirmed)
+20fe5d14	c_supply_rack	bones file (name stored next to its hash) (confirmed)
+1bd79ccc	c_tower_01	bones file (name stored next to its hash) (confirmed)
+32ea383a	c_triggervolume	bones file (name stored next to its hash) (confirmed)
+45871fc1	c_upper_crown0	bones file (name stored next to its hash) (confirmed)
+a8196ea4	c_vest_metal	bones file (name stored next to its hash) (confirmed)
 15428a1e	call_over	word pair from game-file strings
 16e7e8f8	camera_flash	pattern rule
 4b2839f6	cannon_left_damaged	pattern rule
 e64e2c65	cannon_left_dead	pattern rule
 b23f9b6b	cannon_right_damaged	pattern rule
 bc7fe96d	cannon_right_dead	pattern rule
+e29c7a4a	cannon_tip	bones file (name stored next to its hash) (confirmed)
 70bdc003	canopy	body-part vocabulary guess
 9216a51a	cape_18_name	kit display-name keys: thin32 of <set id>_name (cape_NN, armorset_<codename>)
 1454cd4f	cape_19_name	kit display-name keys: thin32 of <set id>_name (cape_NN, armorset_<codename>)
@@ -842,6 +1197,10 @@ b3401dad	carry_grenade_embers	pattern rule
 e7988456	cave	pattern rule
 00d33624	cave_rocks	pattern rule
 aa6045cc	cave_stalagmites_large_gloom_growth	pattern rule
+8361d246	cent_antena_1	bones file (name stored next to its hash) (confirmed)
+a60ce13b	cent_antena_2	bones file (name stored next to its hash) (confirmed)
+58489ac2	cent_antena_3	bones file (name stored next to its hash) (confirmed)
+eac23622	cent_antena_4	bones file (name stored next to its hash) (confirmed)
 38f8623e	center_steam	pattern rule
 485e4434	central_core_drill_alarm	pattern rule
 393865a6	central_core_drill_gravel_loop	pattern rule
@@ -893,6 +1252,9 @@ f7f56fe6	charge_amount	pattern rule
 29a2fb96	charge_end	word pair from game-file strings
 1cb3201a	charge_hit	word pair from game-file strings
 86eec6b5	charge_left	pattern rule
+4e513c1f	charge_lever_01	bones file (name stored next to its hash) (confirmed)
+c33b3a29	charge_lever_02	bones file (name stored next to its hash) (confirmed)
+64039303	charge_lever_base	bones file (name stored next to its hash) (confirmed)
 67ee31a9	charge_rate	word pair from game-file strings
 5cec88b6	charge_right	pattern rule
 248586f9	charge_start_1	pattern rule
@@ -901,6 +1263,19 @@ f7f56fe6	charge_amount	pattern rule
 ba51df68	charger_enter_done	thin32 rule (p<2e-04, 1e+06 tried)
 57caf71c	chargeup_left	pattern rule
 83b43489	chargeup_right	pattern rule
+e1bbde86	charging_arm_1	bones file (name stored next to its hash) (confirmed)
+2d1a3108	charging_arm_1_extender	bones file (name stored next to its hash) (confirmed)
+6d11d578	charging_arm_1_lock	bones file (name stored next to its hash) (confirmed)
+babb98d3	charging_arm_2	bones file (name stored next to its hash) (confirmed)
+d68d3e7d	charging_arm_2_extender	bones file (name stored next to its hash) (confirmed)
+e7eb4342	charging_arm_2_lock	bones file (name stored next to its hash) (confirmed)
+219645f9	charging_arm_3	bones file (name stored next to its hash) (confirmed)
+ee33c788	charging_arm_3_extender	bones file (name stored next to its hash) (confirmed)
+12004f9d	charging_arm_3_lock	bones file (name stored next to its hash) (confirmed)
+3f286d2d	charging_arm_4	bones file (name stored next to its hash) (confirmed)
+282b3bfa	charging_arm_4_extender	bones file (name stored next to its hash) (confirmed)
+6dab860f	charging_arm_4_lock	bones file (name stored next to its hash) (confirmed)
+312a48ca	charging_pin	bones file (name stored next to its hash) (confirmed)
 45a01cbd	chem_trooper_set	pattern rule
 37ef0820	chest	game-file string
 49bad379	chest_left	body-part vocabulary guess
@@ -1160,6 +1535,7 @@ d16c6430	cutscene_pause_stop	pattern rule
 02ee0600	cutscene_tutorial_outro_01	thin32 rule (p<2e-04, 9e+05 tried)
 19ecb803	cutscene_variation	pattern rule
 5c3cfb59	cutscene_variation_hellpod_launch	pattern rule
+2c581f45	cy_freighter_space_battle	bones file (name stored next to its hash) (confirmed)
 d523c6d4	cy_mining_drill	thin32 rule (p<2e-05, 1e+05 tried)
 b5968d19	cy_orbital_cannon_base_01	thin32 rule (p<2e-05, 1e+05 tried)
 c0cbdc4e	cyborg_elite	pattern rule
@@ -1172,6 +1548,7 @@ adf90406	cyborg_elite_rusher_female	pattern rule
 22827f89	cycle_bolt_action_rifle_simo	event name confirmed by a 64-bit state/animation hit
 db265647	cyclingtime	pattern rule
 bd58c007	cylinder_rewind	game-file string
+f8318257	damagables	bones file (name stored next to its hash) (confirmed)
 77404c4b	damage_01	pattern rule
 7f8cde4b	damage_02	pattern rule
 6584f9dc	damage_03	pattern rule
@@ -1339,6 +1716,18 @@ cb8db491	destr_spore_light	pattern rule
 c9c61159	destr_table_small_impact	pattern rule
 42f29da2	destroyed	game-file string
 c43b74f0	destroyed_done	word pair from game-file strings
+464eb652	destroyer_guns	bones file (name stored next to its hash) (confirmed)
+b5d877fa	destroyer_guns_lvl_0	bones file (name stored next to its hash) (confirmed)
+dda15a63	destroyer_guns_lvl_1_left	bones file (name stored next to its hash) (confirmed)
+0c160b6c	destroyer_guns_lvl_1_right	bones file (name stored next to its hash) (confirmed)
+92155bb8	destroyer_guns_lvl_2_left	bones file (name stored next to its hash) (confirmed)
+26405ab2	destroyer_guns_lvl_2_right	bones file (name stored next to its hash) (confirmed)
+d7b9aaba	destroyer_guns_lvl_3_left	bones file (name stored next to its hash) (confirmed)
+c06b3b10	destroyer_guns_lvl_3_right	bones file (name stored next to its hash) (confirmed)
+892e4545	destroyer_guns_lvl_4	bones file (name stored next to its hash) (confirmed)
+9614350a	destroyer_guns_lvl_5	bones file (name stored next to its hash) (confirmed)
+a0c9b693	destroyer_guns_lvl_6_left	bones file (name stored next to its hash) (confirmed)
+1057f149	destroyer_guns_lvl_6_right	bones file (name stored next to its hash) (confirmed)
 d14f10b8	destroyer_stratagem_fire	pattern rule
 388ba672	destroyer_stratagem_fire_stop	pattern rule
 77185515	destruction	pattern rule
@@ -1378,6 +1767,7 @@ ae77e08c	drill_dirt	pattern rule
 3b2dd075	drill_oil	pattern rule
 cd17b9bd	drill_overheat_cooldown	pattern rule
 9bb13a0b	drilling	game-file string
+089b3350	driver_hatch_handle	bones file (name stored next to its hash) (confirmed)
 7c409924	drone_flamethrower_fire_loop_play	pattern rule
 ebc28c36	drone_flamethrower_fire_loop_stop	pattern rule
 ab0390ed	drone_flamethrower_spray_init	pattern rule
@@ -2911,7 +3301,9 @@ f5dd3c6f	federation_cape_01	pattern rule
 6e72f493	federation_variant_01	pattern rule
 6d682f79	federation_variant_set	pattern rule
 cb9acd86	feed	game-file string
+e90b0925	feed_bullet_scale	bones file (name stored next to its hash) (confirmed)
 7807cdcb	feeding	game-file string
+5605f3ed	feedlift	bones file (name stored next to its hash) (confirmed)
 6a32ab92	female_civilian_corpse_01	pattern rule
 52e6c278	female_industrial_corpse_01	pattern rule
 3a20063d	fin_front	word pair from game-file strings
@@ -2939,6 +3331,8 @@ d2456cb6	fire_smart_pistol_missile	game-file string
 c1138de4	fire_stop	game-file string
 918c0ec9	fire_turret_done	thin32 rule (p<4e-04, 1.6e+06 tried)
 8e061ab8	fire_vfx	pattern rule
+a6585cd3	fl_knee_01	bones file (name stored next to its hash) (confirmed)
+3523339d	fl_knee_02	bones file (name stored next to its hash) (confirmed)
 0eb888b7	flame	pattern rule
 6bbbded7	flamethrower	game-file string
 d1e7c469	flare	pattern rule
@@ -2949,8 +3343,32 @@ e3034d37	flesh	pattern rule
 4f20d0a1	flying	game-file string
 bd8bfbfe	foliage	pattern rule
 6b7a2238	foliage_exit_done	thin32 rule (p<2e-04, 8e+05 tried)
+70cf0fda	foot_back_toe_left_1	bones file (name stored next to its hash) (confirmed)
+cd6e1b49	foot_back_toe_left_2	bones file (name stored next to its hash) (confirmed)
+6357d1c5	foot_back_toe_left_front_1	bones file (name stored next to its hash) (confirmed)
+d42d2289	foot_back_toe_left_front_2	bones file (name stored next to its hash) (confirmed)
+4c6dd2a6	foot_back_toe_right_1	bones file (name stored next to its hash) (confirmed)
+9487c0b7	foot_back_toe_right_2	bones file (name stored next to its hash) (confirmed)
+aa160611	foot_back_toe_right_front_1	bones file (name stored next to its hash) (confirmed)
+8f85eb06	foot_back_toe_right_front_2	bones file (name stored next to its hash) (confirmed)
 d3c62779	foot_l_fakeIK	game-file string
+9e65f81d	foot_left_toe_left_1	bones file (name stored next to its hash) (confirmed)
+d21e09d1	foot_left_toe_left_2	bones file (name stored next to its hash) (confirmed)
+430be5cf	foot_left_toe_left_front_1	bones file (name stored next to its hash) (confirmed)
+be9f0996	foot_left_toe_left_front_2	bones file (name stored next to its hash) (confirmed)
+129b34d5	foot_left_toe_right_1	bones file (name stored next to its hash) (confirmed)
+c7085f84	foot_left_toe_right_2	bones file (name stored next to its hash) (confirmed)
+8a569004	foot_left_toe_right_front_1	bones file (name stored next to its hash) (confirmed)
+800374a6	foot_left_toe_right_front_2	bones file (name stored next to its hash) (confirmed)
 3af8aa70	foot_r_fakeIK	game-file string
+030510c5	foot_right_toe_left_1	bones file (name stored next to its hash) (confirmed)
+5131d87b	foot_right_toe_left_2	bones file (name stored next to its hash) (confirmed)
+e95f5ff7	foot_right_toe_left_front_1	bones file (name stored next to its hash) (confirmed)
+aadd52a3	foot_right_toe_left_front_2	bones file (name stored next to its hash) (confirmed)
+9487bfb5	foot_right_toe_right_1	bones file (name stored next to its hash) (confirmed)
+6baf28b2	foot_right_toe_right_2	bones file (name stored next to its hash) (confirmed)
+529730ce	foot_right_toe_right_front_1	bones file (name stored next to its hash) (confirmed)
+e4482241	foot_right_toe_right_front_2	bones file (name stored next to its hash) (confirmed)
 d02b2b72	footstep	game-file string
 1ac9b11b	force_pull_vfx	pattern rule
 9b7ac70a	force_run	word pair from game-file strings
@@ -2971,6 +3389,9 @@ ce1869ae	forest_tree_01_tiling_bark_01_Mat11	thin32 rule (p<2e-05, 1e+05 tried)
 6c9f4f06	forest_vista_generic_01	pattern rule
 0c9a3b6f	forward_slip_velocity	pattern rule
 68dec9d2	found_target	word pair from game-file strings
+d0db16a9	fr_knee_01	bones file (name stored next to its hash) (confirmed)
+75e05d03	fr_knee_02	bones file (name stored next to its hash) (confirmed)
+90d91d27	fr_thigh	bones file (name stored next to its hash) (confirmed)
 b366ad1c	free_willy_burrowed_high	game-file string
 e775455c	free_willy_burrowed_low	game-file string
 60d7ee14	free_willy_emerged	game-file string
@@ -2978,6 +3399,8 @@ e775455c	free_willy_burrowed_low	game-file string
 3c74707e	front_armor	word pair from game-file strings
 54eb633f	front_body	game-file string
 636447b3	front_fx	pattern rule
+6a1116f0	front_grip_hinge_01	bones file (name stored next to its hash) (confirmed)
+30abddee	front_grip_hinge_02	bones file (name stored next to its hash) (confirmed)
 a4066517	front_handle	game-file string
 a1af2723	front_left_landed	pattern rule
 6f790fd8	front_left_thruster	body-part vocabulary guess
@@ -3158,7 +3581,18 @@ f906869e	fx_vehicle_land	pattern rule
 3e087491	fx_vent_explode	pattern rule
 4b9563c2	fx_warning_flash	pattern rule
 984fbeee	fx_wounded	pattern rule
+eb39116a	g__sniper_rifle_duo_backpack	bones file (name stored next to its hash) (confirmed)
+6537c863	g__sniper_rifle_duo_backpack_LOD1	bones file (name stored next to its hash) (confirmed)
+dff1dd21	g__sniper_rifle_duo_backpack_LOD2	bones file (name stored next to its hash) (confirmed)
+b48711bc	g__sniper_rifle_duo_backpack_LOD3	bones file (name stored next to its hash) (confirmed)
+0cb39fa4	g__sniper_rifle_duo_backpack_LOD4	bones file (name stored next to its hash) (confirmed)
+ffe8bee2	g__sniper_rifle_duo_backpack_shadow	bones file (name stored next to its hash) (confirmed)
+aad5763c	g__sniper_rifle_duo_backpack_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+bb62182d	g__sniper_rifle_duo_backpack_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+9f26471c	g__sniper_rifle_duo_backpack_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
 69299d5d	g_admiral_marker_standing	pattern rule
+430b99a5	g_assault_rifle_risk_magazine_standard_shadow	bones file (name stored next to its hash) (confirmed)
+a94a089d	g_backscreen	bones file (name stored next to its hash) (confirmed)
 aaf56825	g_battery_carry_2h	pattern rule
 56d96420	g_battery_carry_2h_LOD1	pattern rule
 18589f05	g_battery_carry_2h_LOD2	pattern rule
@@ -3168,8 +3602,30 @@ a6120506	g_battery_carry_2h_shadow_LOD1	pattern rule
 adc6f256	g_beer_bottle_01_LOD1	pattern rule
 02af1977	g_beer_bottle_01_LOD2	pattern rule
 952887cd	g_beer_bottle_01_shadow	pattern rule
+4a997934	g_body_shadow1	bones file (name stored next to its hash) (confirmed)
+28b8b950	g_body_shadow_LOD4	bones file (name stored next to its hash) (confirmed)
+95b76641	g_body_shadow_LOD5	bones file (name stored next to its hash) (confirmed)
+32b19b91	g_body_shadow_LOD6	bones file (name stored next to its hash) (confirmed)
 4774502f	g_bomb_500kg_shadow	pattern rule
 d202bad0	g_bureau_terminal_logo_sign	pattern rule
+e91252ba	g_c4_charges	bones file (name stored next to its hash) (confirmed)
+32985cca	g_c4_charges_LOD1	bones file (name stored next to its hash) (confirmed)
+7db847d8	g_c4_charges_LOD2	bones file (name stored next to its hash) (confirmed)
+e6df3b69	g_c4_charges_LOD3	bones file (name stored next to its hash) (confirmed)
+66ae5e4d	g_c4_charges_LOD4	bones file (name stored next to its hash) (confirmed)
+2f3ff5dc	g_c4_charges_backpack	bones file (name stored next to its hash) (confirmed)
+65f7bab9	g_c4_charges_backpack_LOD1	bones file (name stored next to its hash) (confirmed)
+2b338f9b	g_c4_charges_backpack_LOD2	bones file (name stored next to its hash) (confirmed)
+c9cee06f	g_c4_charges_backpack_LOD3	bones file (name stored next to its hash) (confirmed)
+fad1472e	g_c4_charges_backpack_LOD4	bones file (name stored next to its hash) (confirmed)
+83103290	g_c4_charges_backpack_shadow	bones file (name stored next to its hash) (confirmed)
+e31d9ccd	g_c4_charges_backpack_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+d78d9fa5	g_c4_charges_backpack_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+9cfb2b9b	g_c4_charges_backpack_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
+6c623806	g_c4_charges_shadow	bones file (name stored next to its hash) (confirmed)
+15036f8d	g_c4_charges_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+367d13b5	g_c4_charges_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+442bdf62	g_c4_charges_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
 1e6006a9	g_cache_box_gold	pattern rule
 e9c918d6	g_cache_box_gold_LOD1	pattern rule
 fb45ddf8	g_cache_box_gold_LOD2	pattern rule
@@ -3187,6 +3643,11 @@ a3e90ae8	g_crate_beer_small_01_LOD2	pattern rule
 5347a9c7	g_crossbow_magazine_explosive_shadow	pattern rule
 f4831d23	g_crossbow_magazine_explosive_shadow_LOD1	pattern rule
 91ddf605	g_culling_mesh	pattern rule
+78676ec2	g_cyborg_space_freighter_ship_small_01	bones file (name stored next to its hash) (confirmed)
+4a5d446a	g_cyborg_spawner_jammer_damaged_LOD4	bones file (name stored next to its hash) (confirmed)
+7119d651	g_cyborg_spawner_jammer_damaged_shadow	bones file (name stored next to its hash) (confirmed)
+e6578fd2	g_cyborg_spawner_jammer_damaged_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+85e5fd87	g_cyborg_spawner_jammer_damaged_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
 e7656c55	g_duo_sniper_scope	pattern rule
 2df8e114	g_duo_sniper_scope_LOD1	pattern rule
 00c3ccc5	g_duo_sniper_scope_shadow	pattern rule
@@ -3205,9 +3666,26 @@ aaf3b255	g_hologram_bug_swarm	pattern rule
 28eeb7ce	g_hologram_democracy_station	pattern rule
 7dc3e132	g_hologram_sphere_backdrop	pattern rule
 01c43c80	g_hornet_pistol_projectile	pattern rule
+cd42b70c	g_icbm_grating_floor_01	bones file (name stored next to its hash) (confirmed)
+9536f8a3	g_icbm_grating_floor_01_LOD1	bones file (name stored next to its hash) (confirmed)
+c12b510a	g_icbm_grating_floor_01_LOD2	bones file (name stored next to its hash) (confirmed)
+05e6629c	g_icbm_grating_floor_01_LOD3	bones file (name stored next to its hash) (confirmed)
+38ddb970	g_icbm_grating_floor_01_LOD4	bones file (name stored next to its hash) (confirmed)
+5d0d161c	g_icbm_grating_floor_01_LOD5	bones file (name stored next to its hash) (confirmed)
+5194aacd	g_icbm_small_lights_01	bones file (name stored next to its hash) (confirmed)
+0a46ee25	g_icbm_small_lights_01_LOD1	bones file (name stored next to its hash) (confirmed)
+d4be2150	g_icbm_small_lights_01_LOD2	bones file (name stored next to its hash) (confirmed)
 fce31609	g_icicle_tiny_02	pattern rule
 e7ab7438	g_icicle_tiny_02_LOD1	pattern rule
 934e899d	g_icicle_tiny_02_LOD2	pattern rule
+ed606754	g_il_encounter_ship_invasion	bones file (name stored next to its hash) (confirmed)
+1bcedee7	g_inside_ring_01	bones file (name stored next to its hash) (confirmed)
+fff47148	g_inside_ring_01_LOD1	bones file (name stored next to its hash) (confirmed)
+88b24791	g_inside_ring_01_LOD2	bones file (name stored next to its hash) (confirmed)
+034ddaf6	g_inside_ring_01_LOD3	bones file (name stored next to its hash) (confirmed)
+d3761f92	g_inside_ring_01_LOD4	bones file (name stored next to its hash) (confirmed)
+d22baf2a	g_inside_ring_01_LOD5	bones file (name stored next to its hash) (confirmed)
+09b11f4a	g_jumping_mine_shadow	bones file (name stored next to its hash) (confirmed)
 fab89caf	g_l_engine_wreck	pattern rule
 dc6e5856	g_leg_l_female	pattern rule
 fd82a1cc	g_leg_l_female_LOD1	pattern rule
@@ -3240,6 +3718,10 @@ a62bdbd6	g_machine_pistol_bull_magazine_standard_LOD1	pattern rule
 8883ecde	g_magazine_heatsink_laser_smg_blaster_fastcooldown_LOD1	pattern rule
 3c581280	g_magazine_heatsink_laser_smg_blaster_fastcooldown_LOD2	pattern rule
 36de90b8	g_magazine_heatsink_laser_smg_blaster_fastcooldown_shadow	pattern rule
+cc17e129	g_magazine_heatsink_laser_smg_blaster_standard	bones file (name stored next to its hash) (confirmed)
+f737704f	g_magazine_heatsink_laser_smg_blaster_standard_LOD1	bones file (name stored next to its hash) (confirmed)
+1744413b	g_magazine_heatsink_laser_smg_blaster_standard_LOD2	bones file (name stored next to its hash) (confirmed)
+4cf25941	g_magazine_heatsink_laser_smg_blaster_standard_shadow	bones file (name stored next to its hash) (confirmed)
 7423e956	g_map_bug_egg_01	pattern rule
 c29f4d33	g_map_bug_pillar_huge	pattern rule
 d7e25e8f	g_map_bug_pillar_large	pattern rule
@@ -3255,10 +3737,14 @@ a13b88ce	g_map_cities_building_02	pattern rule
 ce0fbc95	g_map_rock_02	pattern rule
 ad4a4991	g_map_rock_03	pattern rule
 35add963	g_map_savanna_tree_01	pattern rule
+778f62a3	g_mini_missile_LOD4	bones file (name stored next to its hash) (confirmed)
 2371abcb	g_mission_screen_01	pattern rule
 33058023	g_neutral_vista_volcano_01	pattern rule
 55230136	g_oasis_vista_mountains_02	pattern rule
 46e86c8c	g_oasis_vista_mountains_03	pattern rule
+a18de60f	g_optics_ironsight_long_shadow	bones file (name stored next to its hash) (confirmed)
+5818e400	g_optics_lowpower_scope_legacy_shadow	bones file (name stored next to its hash) (confirmed)
+5e6dbf22	g_playground_playhouse_shadow	bones file (name stored next to its hash) (confirmed)
 46063648	g_r_engine_wreck	pattern rule
 4a6aeb0b	g_rifle_5mm_scattered_01	pattern rule
 2b31b810	g_rifle_short_8mm	pattern rule
@@ -3307,6 +3793,18 @@ afe4432d	g_statue_broken_04_LOD1	pattern rule
 fbdf1277	g_statue_broken_04_LOD3	pattern rule
 58d5e186	g_statue_broken_04_shadow	pattern rule
 1b445580	g_statue_broken_04_shadow_LOD1	pattern rule
+2b2765fc	g_tank_cannon_01	bones file (name stored next to its hash) (confirmed)
+12e88158	g_tank_cannon_damaged	bones file (name stored next to its hash) (confirmed)
+5128ae58	g_tank_storm_guided_missile_silo	bones file (name stored next to its hash) (confirmed)
+6574dfa2	g_tank_storm_guided_missile_silo_LOD1	bones file (name stored next to its hash) (confirmed)
+244941e0	g_tank_storm_guided_missile_silo_LOD2	bones file (name stored next to its hash) (confirmed)
+120c2493	g_tank_storm_guided_missile_silo_LOD3	bones file (name stored next to its hash) (confirmed)
+facaa396	g_tank_storm_guided_missile_silo_LOD4	bones file (name stored next to its hash) (confirmed)
+fe549dba	g_tank_storm_guided_missile_silo_shadow	bones file (name stored next to its hash) (confirmed)
+1247ecd7	g_tank_storm_guided_missile_silo_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+ca650e78	g_tank_storm_guided_missile_silo_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+04bb7187	g_tank_storm_guided_missile_silo_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
+dc9898b8	g_tank_storm_smoke_shadow	bones file (name stored next to its hash) (confirmed)
 d0caec77	g_under_construction_sign_01	pattern rule
 e41b3c7a	g_under_construction_sign_01_LOD1	pattern rule
 944444c0	g_under_construction_sign_01_LOD2	pattern rule
@@ -3444,6 +3942,8 @@ f980ed18	grassland	pattern rule
 fcef0207	grassland_alien_tree_set_02_stem_Mat	thin32 rule (p<5e-04, 2e+06 tried)
 a2cd8a8e	grassland_regular_bush_atlas_02_Mat	thin32 rule (p<2e-05, 1e+05 tried)
 ddece412	gravel	pattern rule
+555a2e79	greeblies_l	bones file (name stored next to its hash) (confirmed)
+0ea14e4a	greeblies_r	bones file (name stored next to its hash) (confirmed)
 35b92135	grenade_20mm_casing	pattern rule
 ddf2ffdd	grenade_arc_charge_loop_start	pattern rule
 9fd20056	grenade_arc_charge_loop_stop	pattern rule
@@ -3477,13 +3977,40 @@ dd118b69	grenade_smoke_throw	pattern rule
 97585a0f	grenade_thermite_loop_play	pattern rule
 121c37b4	grenade_thermite_loop_stop	pattern rule
 7343bbc3	greybox_kit_turret	pattern rule
+a6f091b6	grindr_left	bones file (name stored next to its hash) (confirmed)
+a7c69b88	grindr_right	bones file (name stored next to its hash) (confirmed)
+cf0ff9b6	grip_hinge_01	bones file (name stored next to its hash) (confirmed)
+137f5d37	grip_hinge_02	bones file (name stored next to its hash) (confirmed)
 4d265a78	ground	game-file string
 2a9cfee7	ground_effect	pattern rule
 9c6727ef	ground_effect_intensity	pattern rule
 d87dd901	ground_explosion	pattern rule
 28df1cef	ground_steam	pattern rule
 358ec292	guarding	game-file string
+3dfa148c	guided_missile_silo	bones file (name stored next to its hash) (confirmed)
 23cc0657	gun	game-file string
+487291da	gun_bit_0	bones file (name stored next to its hash) (confirmed)
+f33d8d92	gun_bit_1	bones file (name stored next to its hash) (confirmed)
+a21d5785	gun_bit_2	bones file (name stored next to its hash) (confirmed)
+2ddbccde	gun_bit_3	bones file (name stored next to its hash) (confirmed)
+ac97ead7	gun_left_base	bones file (name stored next to its hash) (confirmed)
+b72d891b	gun_left_cable_1	bones file (name stored next to its hash) (confirmed)
+0660f584	gun_left_cable_2	bones file (name stored next to its hash) (confirmed)
+8cc40b1f	gun_left_cable_3	bones file (name stored next to its hash) (confirmed)
+7a8c33c7	gun_left_cell_1	bones file (name stored next to its hash) (confirmed)
+61148faf	gun_left_cell_2	bones file (name stored next to its hash) (confirmed)
+75ea26b8	gun_left_cell_3	bones file (name stored next to its hash) (confirmed)
+3f244a44	gun_left_cover_lower	bones file (name stored next to its hash) (confirmed)
+28e3c619	gun_left_cover_upper	bones file (name stored next to its hash) (confirmed)
+e3bd4672	gun_right_base	bones file (name stored next to its hash) (confirmed)
+0bbebc60	gun_right_cable_1	bones file (name stored next to its hash) (confirmed)
+edbfa6f1	gun_right_cable_2	bones file (name stored next to its hash) (confirmed)
+8c0d1873	gun_right_cable_3	bones file (name stored next to its hash) (confirmed)
+ebc00b76	gun_right_cell_1	bones file (name stored next to its hash) (confirmed)
+bc300e27	gun_right_cell_2	bones file (name stored next to its hash) (confirmed)
+79c6a5b4	gun_right_cell_3	bones file (name stored next to its hash) (confirmed)
+d3f17e29	gun_right_cover_lower	bones file (name stored next to its hash) (confirmed)
+74c36eae	gun_right_cover_upper	bones file (name stored next to its hash) (confirmed)
 61fdd6fa	gunner	game-file string
 c950e341	gunshield	body-part vocabulary guess
 187445a8	habs_concrete_tile_01	thin32 rule (p<2e-05, 1e+05 tried)
@@ -3491,6 +4018,22 @@ c950e341	gunshield	body-part vocabulary guess
 feda4e13	habs_fence_rural_01_debris_04	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 e1214850	habs_fence_rural_01_debris_05	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 1bd4e6ba	habs_fence_rural_01_debris_06	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+2113b683	hand_left_left_finger_1	bones file (name stored next to its hash) (confirmed)
+043c0efb	hand_left_left_finger_2	bones file (name stored next to its hash) (confirmed)
+6b766d78	hand_left_right_finger_1	bones file (name stored next to its hash) (confirmed)
+d7ad00f8	hand_left_right_finger_2	bones file (name stored next to its hash) (confirmed)
+90f1c16e	hand_left_thumb_left_1	bones file (name stored next to its hash) (confirmed)
+9ff978c7	hand_left_thumb_left_2	bones file (name stored next to its hash) (confirmed)
+c2b6eeec	hand_left_thumb_right_1	bones file (name stored next to its hash) (confirmed)
+6db821a9	hand_left_thumb_right_2	bones file (name stored next to its hash) (confirmed)
+6277a46b	hand_right_left_finger_1	bones file (name stored next to its hash) (confirmed)
+c2e7ae2b	hand_right_left_finger_2	bones file (name stored next to its hash) (confirmed)
+af44aa2d	hand_right_right_finger_1	bones file (name stored next to its hash) (confirmed)
+f4708c5d	hand_right_right_finger_2	bones file (name stored next to its hash) (confirmed)
+944d8dfe	hand_right_thumb_left_1	bones file (name stored next to its hash) (confirmed)
+af30023c	hand_right_thumb_left_2	bones file (name stored next to its hash) (confirmed)
+8f901737	hand_right_thumb_right_1	bones file (name stored next to its hash) (confirmed)
+7f9ec8fc	hand_right_thumb_right_2	bones file (name stored next to its hash) (confirmed)
 8a2101f9	handle_left	word pair from game-file strings
 845a7e01	handle_right	word pair from game-file strings
 b862a605	hangar_crewdoors	thin32 rule (p<2e-05, 1e+05 tried)
@@ -4247,6 +4790,8 @@ e6060fed	hologram_automaton_super_weapon	pattern rule
 037033b2	horizontal_acceleration	pattern rule
 40ec2d8c	horn_glow	pattern rule
 b5bb642f	hornet_pistol_projectile	pattern rule
+c346451c	hose_jiggle_01	bones file (name stored next to its hash) (confirmed)
+b58fca71	hose_jiggle_02	bones file (name stored next to its hash) (confirmed)
 086c5672	hover	game-file string
 8235d596	hover_height	pattern rule
 9e233de4	hover_speed_horizontal	pattern rule
@@ -4432,6 +4977,9 @@ e1fdbd57	infantry_jungle_heavy_set	pattern rule
 41c22dc3	infiltrator_light_variation_set	pattern rule
 a03f54a2	initialShadingGroup1	thin32 rule (p<2e-05, 1e+05 tried)
 2381fc5c	inner_body	body-part vocabulary guess
+3d32e3e0	inner_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+32f97571	inner_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+dc22b827	inner_lower_jaw2	bones file (name stored next to its hash) (confirmed)
 4011bc64	inner_torso	body-part vocabulary guess
 8c59b174	inside	pattern rule
 1a2ecc5d	inside_faction_shield	pattern rule
@@ -4458,18 +5006,80 @@ d4e0d721	juggernaut_medium_set	pattern rule
 211226fe	jumping_mine_standard	thin32 rule (p<2e-05, 1e+05 tried)
 5087c023	l_arm_destroyed	pattern rule
 5c6c7396	l_back_leg	zone word + side/part affix
+6393fd67	l_back_track_arm	bones file (name stored next to its hash) (confirmed)
+1526a306	l_back_track_cover	bones file (name stored next to its hash) (confirmed)
+17a8b3c9	l_back_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+39cceaa4	l_back_track_flap	bones file (name stored next to its hash) (confirmed)
+e1fd19fa	l_back_tracks	bones file (name stored next to its hash) (confirmed)
+83acd6fa	l_back_tracks_susp	bones file (name stored next to its hash) (confirmed)
+2db1206a	l_blade_tip	bones file (name stored next to its hash) (confirmed)
+432f7c79	l_box_0	bones file (name stored next to its hash) (confirmed)
+73ceb77c	l_box_1	bones file (name stored next to its hash) (confirmed)
+4d188846	l_box_2	bones file (name stored next to its hash) (confirmed)
 c3b3a30a	l_clamp1_tip	pattern rule
 6567941f	l_clamp2_tip	pattern rule
 1221e28e	l_clamp3_tip	pattern rule
 7515ccfa	l_clamp4_tip	pattern rule
 2acd8f93	l_clamp5_tip	pattern rule
 95d6b697	l_clamp6_tip	pattern rule
+fbb50d52	l_clavicle_arm	bones file (name stored next to its hash) (confirmed)
+9c0dc18b	l_clavicle_attach	bones file (name stored next to its hash) (confirmed)
+222239e8	l_clavicle_blade	bones file (name stored next to its hash) (confirmed)
 69183e86	l_claw	game-file string
+b3099eb9	l_elbow_arm	bones file (name stored next to its hash) (confirmed)
+38a9bdc2	l_elbow_blade	bones file (name stored next to its hash) (confirmed)
 4f9b390e	l_engine	game-file string
 bd936607	l_engine_wreck	pattern rule
 d89f5d3c	l_exhaust	pattern rule
 6c397143	l_exhaust_idle	pattern rule
+0baf7de8	l_eyelid_down	bones file (name stored next to its hash) (confirmed)
+6cfcae82	l_eyelid_up	bones file (name stored next to its hash) (confirmed)
+24ca2906	l_fingers_1	bones file (name stored next to its hash) (confirmed)
+789ce158	l_fingers_2	bones file (name stored next to its hash) (confirmed)
+970ca218	l_fingers_3	bones file (name stored next to its hash) (confirmed)
+e7d2ed2a	l_fingers_4	bones file (name stored next to its hash) (confirmed)
+11a3eede	l_foot_front_support	bones file (name stored next to its hash) (confirmed)
 00169c12	l_front_leg	game-file string
+f0c2d0f9	l_front_track_cover	bones file (name stored next to its hash) (confirmed)
+d9a0043b	l_front_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+cda69a2d	l_front_track_flap	bones file (name stored next to its hash) (confirmed)
+d441fe58	l_front_tracks	bones file (name stored next to its hash) (confirmed)
+8a29e648	l_front_tracks_arm	bones file (name stored next to its hash) (confirmed)
+1aeb726a	l_front_tracks_susp	bones file (name stored next to its hash) (confirmed)
+55830487	l_hand_index_1	bones file (name stored next to its hash) (confirmed)
+246a65f6	l_hand_index_2	bones file (name stored next to its hash) (confirmed)
+7c40b1e8	l_hand_index_3	bones file (name stored next to its hash) (confirmed)
+f8c957af	l_hand_long_1	bones file (name stored next to its hash) (confirmed)
+45c29400	l_hand_long_2	bones file (name stored next to its hash) (confirmed)
+309cd1d6	l_hand_long_3	bones file (name stored next to its hash) (confirmed)
+5f8ca471	l_hand_pinky_1	bones file (name stored next to its hash) (confirmed)
+7e7cfd86	l_hand_pinky_2	bones file (name stored next to its hash) (confirmed)
+bb482202	l_hand_pinky_3	bones file (name stored next to its hash) (confirmed)
+786b6323	l_hand_ring_1	bones file (name stored next to its hash) (confirmed)
+8e4509b7	l_hand_ring_2	bones file (name stored next to its hash) (confirmed)
+d8add003	l_hand_ring_3	bones file (name stored next to its hash) (confirmed)
+70ac075b	l_hand_thumb_1	bones file (name stored next to its hash) (confirmed)
+9cac4d88	l_hand_thumb_2	bones file (name stored next to its hash) (confirmed)
+aeb19fd3	l_hand_thumb_3	bones file (name stored next to its hash) (confirmed)
+1f6e7b06	l_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+592cd913	l_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+33dfc899	l_inner_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+689c8d06	l_leg0	bones file (name stored next to its hash) (confirmed)
+f40db556	l_leg5	bones file (name stored next to its hash) (confirmed)
+588b1bd8	l_leg6	bones file (name stored next to its hash) (confirmed)
+9d4cae1b	l_lower_fang1	bones file (name stored next to its hash) (confirmed)
+88223acf	l_lower_fang2	bones file (name stored next to its hash) (confirmed)
+0bc7ced3	l_lower_fang_tip	bones file (name stored next to its hash) (confirmed)
+d2a2f011	l_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+5611c246	l_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+48bc5bd7	l_outer_lower_jaw2	bones file (name stored next to its hash) (confirmed)
+a30a0490	l_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+08826900	l_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+885f37b3	l_outer_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+aaf317f6	l_pincer0	bones file (name stored next to its hash) (confirmed)
+dfadfb14	l_pincer1	bones file (name stored next to its hash) (confirmed)
+0febfae5	l_pincer2	bones file (name stored next to its hash) (confirmed)
+05acd450	l_pincer3	bones file (name stored next to its hash) (confirmed)
 b7681bdc	l_rocketpod	game-file string
 2080db59	l_rocketpod1	pattern rule
 4e3268dc	l_rocketpod2	pattern rule
@@ -4477,16 +5087,112 @@ b7681bdc	l_rocketpod	game-file string
 703eef2a	l_rocketpod4	pattern rule
 fae09205	l_rocketpod5	pattern rule
 d0257b5a	l_rocketpod6	pattern rule
+5b3ee462	l_shoulder_arm	bones file (name stored next to its hash) (confirmed)
+0d9bdd82	l_shoulder_blade	bones file (name stored next to its hash) (confirmed)
+ff1a39ef	l_shoulder_twist_arm	bones file (name stored next to its hash) (confirmed)
+be1fc0ca	l_shoulder_twist_blade	bones file (name stored next to its hash) (confirmed)
+ef19b829	l_tank_guard_hatch_1_rotator	bones file (name stored next to its hash) (confirmed)
+ecf97d0b	l_tank_guard_hatch_1_translator	bones file (name stored next to its hash) (confirmed)
+c57fe60f	l_tank_guard_hatch_2_lock	bones file (name stored next to its hash) (confirmed)
+6f87a7d2	l_tank_guard_hatch_2_rotator	bones file (name stored next to its hash) (confirmed)
+cbd1ad21	l_tank_guard_hatch_2_translator	bones file (name stored next to its hash) (confirmed)
+75b51aa8	l_tank_guard_hatch_3_rotator	bones file (name stored next to its hash) (confirmed)
+cc274855	l_tank_guard_hatch_3_translator	bones file (name stored next to its hash) (confirmed)
+db6208d1	l_tank_guard_hatch_4_lock	bones file (name stored next to its hash) (confirmed)
+d2eef5a8	l_tank_guard_hatch_4_rotator	bones file (name stored next to its hash) (confirmed)
+30bec1a8	l_tank_guard_hatch_4_translator	bones file (name stored next to its hash) (confirmed)
 f56ece6b	l_tentacle	body-part vocabulary guess
+36855e2c	l_thruster_elbow	bones file (name stored next to its hash) (confirmed)
+e146530a	l_thruster_nozzle	bones file (name stored next to its hash) (confirmed)
+dab99a10	l_thumb_4	bones file (name stored next to its hash) (confirmed)
+9d3d6f9d	l_toes	bones file (name stored next to its hash) (confirmed)
+25dbe08a	l_track_curve_0	bones file (name stored next to its hash) (confirmed)
+15eb8a37	l_track_curve_1	bones file (name stored next to its hash) (confirmed)
+4ccf374a	l_track_curve_10	bones file (name stored next to its hash) (confirmed)
+44ebcee9	l_track_curve_11	bones file (name stored next to its hash) (confirmed)
+180ae858	l_track_curve_12	bones file (name stored next to its hash) (confirmed)
+d08dd5f0	l_track_curve_2	bones file (name stored next to its hash) (confirmed)
+6af17379	l_track_curve_3	bones file (name stored next to its hash) (confirmed)
+6f73289b	l_track_curve_4	bones file (name stored next to its hash) (confirmed)
+60ace14d	l_track_curve_5	bones file (name stored next to its hash) (confirmed)
+c47911dc	l_track_curve_6	bones file (name stored next to its hash) (confirmed)
+b488bb89	l_track_curve_7	bones file (name stored next to its hash) (confirmed)
+095b3754	l_track_curve_8	bones file (name stored next to its hash) (confirmed)
+a294c5d8	l_track_curve_9	bones file (name stored next to its hash) (confirmed)
+1c9e8b38	l_track_parent	bones file (name stored next to its hash) (confirmed)
+0e2df9c5	l_upper_cannon1	bones file (name stored next to its hash) (confirmed)
+f7d0e333	l_upper_cannon_tip	bones file (name stored next to its hash) (confirmed)
+6d242773	l_upper_fang1	bones file (name stored next to its hash) (confirmed)
+17d182b3	l_upper_fang2	bones file (name stored next to its hash) (confirmed)
+f2c1f8a9	l_upper_fang_tip	bones file (name stored next to its hash) (confirmed)
 7b85fedb	l_weapon_bay	game-file string
+8ca4bac8	l_wheel_01	bones file (name stored next to its hash) (confirmed)
+9934dcfd	l_wheel_01_coil_bot	bones file (name stored next to its hash) (confirmed)
+847fe44c	l_wheel_01_coil_top	bones file (name stored next to its hash) (confirmed)
+dc5f935e	l_wheel_01_powertrain_01	bones file (name stored next to its hash) (confirmed)
+7a7a2bc9	l_wheel_01_powertrain_02	bones file (name stored next to its hash) (confirmed)
+40470c7d	l_wheel_01_rotate	bones file (name stored next to its hash) (confirmed)
+b3e9dd26	l_wheel_01_steering	bones file (name stored next to its hash) (confirmed)
 04fed5a0	l_wheel_01_suspension	game-file string
+ece6ccbe	l_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+6910f1a9	l_wheel_01_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+7a2b148d	l_wheel_01_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+1cb721c9	l_wheel_02	bones file (name stored next to its hash) (confirmed)
+ea4824b1	l_wheel_02_coil_bot	bones file (name stored next to its hash) (confirmed)
+38c0bf78	l_wheel_02_coil_top	bones file (name stored next to its hash) (confirmed)
+5aa89370	l_wheel_02_powertrain_01	bones file (name stored next to its hash) (confirmed)
+de566eb7	l_wheel_02_powertrain_02	bones file (name stored next to its hash) (confirmed)
+314c2204	l_wheel_02_rotate	bones file (name stored next to its hash) (confirmed)
+ccf333a3	l_wheel_02_steering	bones file (name stored next to its hash) (confirmed)
 f43cdaf8	l_wheel_02_suspension	game-file string
+2899a830	l_wheel_02_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+d9e12bec	l_wheel_02_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+33e5b7b7	l_wheel_02_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+2411bc28	l_wheel_03	bones file (name stored next to its hash) (confirmed)
+7529696f	l_wheel_03_coil_bot	bones file (name stored next to its hash) (confirmed)
+eb6f614b	l_wheel_03_coil_top	bones file (name stored next to its hash) (confirmed)
+16d9c121	l_wheel_03_powertrain_01	bones file (name stored next to its hash) (confirmed)
+d8af5bb8	l_wheel_03_powertrain_02	bones file (name stored next to its hash) (confirmed)
+503c2c9b	l_wheel_03_rotate	bones file (name stored next to its hash) (confirmed)
+25b6b011	l_wheel_03_steering	bones file (name stored next to its hash) (confirmed)
 1136938d	l_wheel_03_suspension	game-file string
+2302f29d	l_wheel_03_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+b1359f68	l_wheel_03_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+01b017ea	l_wheel_03_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+ce0fe601	l_wheel_04	bones file (name stored next to its hash) (confirmed)
+ffb7f559	l_wheel_04_coil_bot	bones file (name stored next to its hash) (confirmed)
+8858852d	l_wheel_04_coil_top	bones file (name stored next to its hash) (confirmed)
+e3bd899f	l_wheel_04_powertrain_01	bones file (name stored next to its hash) (confirmed)
+d18daf7c	l_wheel_04_powertrain_02	bones file (name stored next to its hash) (confirmed)
+ce1f1859	l_wheel_04_rotate	bones file (name stored next to its hash) (confirmed)
+f9c4ae4c	l_wheel_04_steering	bones file (name stored next to its hash) (confirmed)
 dc66fbfe	l_wheel_04_suspension	game-file string
+56130125	l_wheel_04_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+33f25c57	l_wheel_04_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+5c254895	l_wheel_04_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+ab8aef3c	l_wheel_05	bones file (name stored next to its hash) (confirmed)
+7d9b3cf3	l_wheel_05_coil_bot	bones file (name stored next to its hash) (confirmed)
+00bda162	l_wheel_05_coil_top	bones file (name stored next to its hash) (confirmed)
+7b235a0a	l_wheel_05_powertrain_01	bones file (name stored next to its hash) (confirmed)
+13f3ff8b	l_wheel_05_powertrain_02	bones file (name stored next to its hash) (confirmed)
+ab429514	l_wheel_05_rotate	bones file (name stored next to its hash) (confirmed)
+7abe51d9	l_wheel_05_steering	bones file (name stored next to its hash) (confirmed)
 66e87ce8	l_wheel_05_suspension	game-file string
+61c477f2	l_wheel_05_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+6af5e907	l_wheel_05_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+95bfcb01	l_wheel_05_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+532fb539	l_wheel_06	bones file (name stored next to its hash) (confirmed)
+e867c090	l_wheel_06_rotate	bones file (name stored next to its hash) (confirmed)
+0b3912a9	l_wheel_06_steering	bones file (name stored next to its hash) (confirmed)
 66e8ee73	l_wheel_06_suspension	game-file string
+a37b6528	l_wheel_back	bones file (name stored next to its hash) (confirmed)
+114103e8	l_wheel_front	bones file (name stored next to its hash) (confirmed)
 ad65241a	l_wing	game-file string
 6c022acb	l_wing_engine	zone word + side/part affix
+8ba586f1	l_wrist_arm	bones file (name stored next to its hash) (confirmed)
+df175351	l_wrist_blade	bones file (name stored next to its hash) (confirmed)
+c1781b20	l_wrist_twist_arm	bones file (name stored next to its hash) (confirmed)
+ad4a2652	l_wrist_twist_blade	bones file (name stored next to its hash) (confirmed)
 33cf47bf	lambert2	thin32 rule (p<5e-04, 2e+06 tried)
 60344960	lambert3	thin32 rule (p<2e-05, 1e+05 tried)
 c2ffb354	lambert4	thin32 rule (p<2e-05, 1e+05 tried)
@@ -4573,7 +5279,18 @@ b688d18b	latch_2	body-part vocabulary guess
 a6c6a767	launch_01	pattern rule
 8f63f0d5	launch_smoke	pattern rule
 4c6cf1d9	lav_mg_enter_done	thin32 rule (p<2e-04, 8e+05 tried)
+de564a9f	lb_leg_00	bones file (name stored next to its hash) (confirmed)
+a218924d	lb_leg_01	bones file (name stored next to its hash) (confirmed)
+a81b9a47	lb_leg_02	bones file (name stored next to its hash) (confirmed)
+5edbe2d8	lb_leg_03	bones file (name stored next to its hash) (confirmed)
+926582d7	lb_leg_hatch	bones file (name stored next to its hash) (confirmed)
 5a6ef16c	lb_wing	body-part vocabulary guess
+22fc5f73	lb_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+3623a412	lb_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+ded1be04	lb_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+2bfa5502	lb_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+083d2f15	lb_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+220047a7	lb_wing_base	bones file (name stored next to its hash) (confirmed)
 20136dd4	leak_heavy	pattern rule
 62132226	leak_light_01	pattern rule
 95175d0c	leak_light_02	pattern rule
@@ -4596,6 +5313,7 @@ b01597a3	left_box_2	body-part vocabulary guess
 a6323908	left_front_leg_armor	zone word + side/part affix
 b84c18c6	left_front_tracks	zone word + side/part affix
 f0de2075	left_fx	pattern rule
+e06533cd	left_grip_pivot	bones file (name stored next to its hash) (confirmed)
 7bdec47b	left_gun	word pair from game-file strings
 0d324590	left_gun_weakspot	zone word + side/part affix
 ed51bd02	left_hip	body-part vocabulary guess
@@ -4608,6 +5326,7 @@ ebab681f	left_leg	body-part vocabulary guess
 98e444b4	left_rocket	body-part vocabulary guess
 d9471ea9	left_side_armor	zone word + side/part affix
 024513ef	left_speaker	body-part vocabulary guess
+f0e761c9	left_thermal_vent	bones file (name stored next to its hash) (confirmed)
 d5b83cf1	left_thruster	pattern rule
 474c6747	left_track	body-part vocabulary guess
 39d12e37	left_tracks	body-part vocabulary guess
@@ -4629,9 +5348,25 @@ a52a9ce3	level_00	pattern rule
 dbb72cc8	level_01	pattern rule
 bd6542fd	level_02	pattern rule
 68520941	level_03	pattern rule
+8ff305d4	lf_leg_00	bones file (name stored next to its hash) (confirmed)
+08371668	lf_leg_01	bones file (name stored next to its hash) (confirmed)
+3947b6b4	lf_leg_02	bones file (name stored next to its hash) (confirmed)
+54c0b9fb	lf_leg_03	bones file (name stored next to its hash) (confirmed)
+e7307070	lf_leg_hatch	bones file (name stored next to its hash) (confirmed)
 8b17bc6c	lf_wing	body-part vocabulary guess
+b96a7b8e	lf_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+0d5bc073	lf_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+f2a57ea1	lf_wing_02_sc1_3	bones file (name stored next to its hash) (confirmed)
+e99a3734	lf_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+20d444ee	lf_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+0e424b95	lf_wing_02_sc2_3	bones file (name stored next to its hash) (confirmed)
+bce048f1	lf_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+67b6cab1	lf_wing_02_sc3_2	bones file (name stored next to its hash) (confirmed)
+6c288500	lf_wing_base	bones file (name stored next to its hash) (confirmed)
 09115800	lft_confetti_01	pattern rule
 85d3d589	liberator	game-file string
+b755bac3	lid_blocker_aim	bones file (name stored next to its hash) (confirmed)
+f9159f7a	lid_boss	bones file (name stored next to its hash) (confirmed)
 8f3ac726	lid_drill	pattern rule
 7dd7224f	light	pattern rule
 16a62b32	light_01	pattern rule
@@ -4661,6 +5396,8 @@ a6f8491b	loadout_layer_on	pattern rule
 a3552f36	localplayer	pattern rule
 4d70afaa	lock	pattern rule
 0c28c859	lock_open_smoke	pattern rule
+5c186245	locking_arm	bones file (name stored next to its hash) (confirmed)
+36d27b50	locking_arm_aimref	bones file (name stored next to its hash) (confirmed)
 d8a58654	locomotion_back_update	thin32 rule (p<2e-04, 1e+06 tried)
 0df7a7d9	locomotion_limp_left	thin32 rule (p<2e-04, 9.31e+05 tried)
 de0a2d05	locomotion_limp_right	thin32 rule (p<2e-04, 9.31e+05 tried)
@@ -4668,6 +5405,12 @@ cb4da938	logistics_officer_marker_standing	pattern rule
 8c9c410e	loop	game-file string
 039906b4	low	pattern rule
 e08454f8	lower_back_zone	zone word + side/part affix
+0319ca6d	lower_crown0	bones file (name stored next to its hash) (confirmed)
+3fbf8625	lower_crown1	bones file (name stored next to its hash) (confirmed)
+94a2416e	lower_shutter_1	bones file (name stored next to its hash) (confirmed)
+4630d1a0	lower_shutter_2	bones file (name stored next to its hash) (confirmed)
+0dcc9ae2	lower_shutter_3	bones file (name stored next to its hash) (confirmed)
+1133e64d	lower_spine2_cull	bones file (name stored next to its hash) (confirmed)
 4750f8aa	lunar_new_year_1_set	pattern rule
 131cc519	m_Strider	thin32 rule (p<2e-05, 1e+05 tried)
 5289b054	m_Strider_Gloom	thin32 rule (p<2e-05, 1e+05 tried)
@@ -4845,6 +5588,16 @@ a13a134f	m_moor_hazard_puffy_mushroom_02	thin32 rule (p<2e-05, 1e+05 tried)
 acb6c681	m_mounted_turret_liberator	thin32 rule (p<2e-04, 1e+06 tried)
 6debe005	m_neutral_vista_volcano_01	thin32 rule (p<2e-05, 1e+05 tried)
 ff390c5e	m_northern_rock_generic_medium_06	thin32 rule (p<2e-05, 1e+05 tried)
+12a8ef16	m_nozzle_flap_01	bones file (name stored next to its hash) (confirmed)
+6ccd7894	m_nozzle_flap_02	bones file (name stored next to its hash) (confirmed)
+6993f2df	m_nozzle_flap_03	bones file (name stored next to its hash) (confirmed)
+094f93e9	m_nozzle_flap_04	bones file (name stored next to its hash) (confirmed)
+8a728dc2	m_nozzle_flap_05	bones file (name stored next to its hash) (confirmed)
+92c90040	m_nozzle_flap_06	bones file (name stored next to its hash) (confirmed)
+8316e4f5	m_nozzle_flap_07	bones file (name stored next to its hash) (confirmed)
+94bb0b62	m_nozzle_flap_08	bones file (name stored next to its hash) (confirmed)
+22bec8ca	m_nozzle_flap_09	bones file (name stored next to its hash) (confirmed)
+154986dd	m_nozzle_flap_10	bones file (name stored next to its hash) (confirmed)
 97c528d6	m_objectives_tile_01	thin32 rule (p<2e-05, 1e+05 tried)
 65880639	m_objectives_tile_01_animated	thin32 rule (p<2e-05, 1e+05 tried)
 fb629cd9	m_objectives_tile_metal_01_animated	thin32 rule (p<2e-05, 1e+05 tried)
@@ -4921,6 +5674,7 @@ b4b2cb1a	m_tcs_tower_01	thin32 rule (p<2e-05, 1e+05 tried)
 6852808e	m_tech_specialist_helmet	thin32 rule (p<2e-05, 1e+05 tried)
 cf192fa2	m_tech_specialist_shoulderpad	thin32 rule (p<2e-05, 1e+05 tried)
 4880ad31	m_tentacle	body-part vocabulary guess
+0903ed5a	m_thruster_nozzle	bones file (name stored next to its hash) (confirmed)
 5c433560	m_tile_metal	thin32 rule (p<2e-05, 1e+05 tried)
 d4ea2279	m_tile_metal_bronze_01	thin32 rule (p<2e-05, 1e+05 tried)
 1ea45b95	m_tutorial_cape_room_wall	thin32 rule (p<2e-05, 1e+05 tried)
@@ -4955,8 +5709,10 @@ ad912a5a	magazine_ground_impact_medium	pattern rule
 f3bdd7ce	magazine_ground_impact_plasma_blaster_battery	pattern rule
 89adf6c4	magazine_heatsink_laser_smg_blaster_extended	pattern rule
 862042a3	magazine_heatsink_laser_smg_blaster_fastcooldown	pattern rule
+42941cc9	magazine_heatsink_laser_smg_blaster_standard	bones file (name stored next to its hash) (confirmed)
 2260c1ee	magma	pattern rule
 bcd79185	magma_ravine	pattern rule
+99f1744a	magrelease	bones file (name stored next to its hash) (confirmed)
 cb5735be	main_body	word pair from game-file strings
 5465dc30	main_health	body-part vocabulary guess
 14cb2adb	main_menu_ambience_play	pattern rule
@@ -5043,6 +5799,9 @@ ad3675cc	menu_settings_no	pattern rule
 76afebca	metal_thick	pattern rule
 2e975f6c	metal_thin	pattern rule
 ff0cda6d	mid	pattern rule
+25048119	middle_cannon_root	bones file (name stored next to its hash) (confirmed)
+8d489fc6	middle_lower_cannon1	bones file (name stored next to its hash) (confirmed)
+8689f147	middle_lower_cannon_tip	bones file (name stored next to its hash) (confirmed)
 e2251d89	military_generic_set	pattern rule
 fbbc8b0b	mine_gas_explosion	pattern rule
 66ef6dcb	mine_incendiary_explosion	pattern rule
@@ -5068,6 +5827,14 @@ b2ca5a78	minigun_loop_fire_stop	pattern rule
 942ad3eb	minor_damage	pattern rule
 61be2db0	missile_04_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 7c40ee50	missile_05_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+53655bd8	missile_fin_01	bones file (name stored next to its hash) (confirmed)
+2600666e	missile_fin_02	bones file (name stored next to its hash) (confirmed)
+a7ee82c2	missile_fin_03	bones file (name stored next to its hash) (confirmed)
+7d30215e	missile_fin_04	bones file (name stored next to its hash) (confirmed)
+40c82990	missile_fin_rear_01	bones file (name stored next to its hash) (confirmed)
+68a61996	missile_fin_rear_02	bones file (name stored next to its hash) (confirmed)
+ae1efac0	missile_fin_rear_03	bones file (name stored next to its hash) (confirmed)
+636e06cb	missile_fin_rear_04	bones file (name stored next to its hash) (confirmed)
 d452a329	missile_silo_open_lid_stop	pattern rule
 37ef9da9	missile_silo_present_rocket_loop	pattern rule
 57476024	missile_silo_present_rocket_stop	pattern rule
@@ -5078,6 +5845,9 @@ f9329de2	mission_completed	pattern rule
 2242c0f8	mission_control	pattern rule
 ae83648a	mission_failed	pattern rule
 3907db5f	mission_screen_01	pattern rule
+ec08e470	missle	bones file (name stored next to its hash) (confirmed)
+30eb33cf	missle_fin_01	bones file (name stored next to its hash) (confirmed)
+fcda76ce	missle_fin_02	bones file (name stored next to its hash) (confirmed)
 21c48646	moor	pattern rule
 f29ceaa0	moor_pinetree_set_atlas_Mat	thin32 rule (p<5e-04, 2e+06 tried)
 c6a0586c	moor_pinetree_set_bark_Mat	thin32 rule (p<5e-04, 2e+06 tried)
@@ -5281,6 +6051,30 @@ e17bab41	muzzle_large_right	pattern rule
 5cc1bd04	muzzle_small_right	pattern rule
 a1840af4	near	pattern rule
 f43a9ea0	nearest_major_enemy	pattern rule
+114fe162	nebulizer_1_arm_1	bones file (name stored next to its hash) (confirmed)
+d518d4a5	nebulizer_1_arm_2	bones file (name stored next to its hash) (confirmed)
+139efe05	nebulizer_1_arm_3	bones file (name stored next to its hash) (confirmed)
+f5e210bc	nebulizer_1_end	bones file (name stored next to its hash) (confirmed)
+1871c011	nebulizer_2_arm_1	bones file (name stored next to its hash) (confirmed)
+ec161de1	nebulizer_2_arm_2	bones file (name stored next to its hash) (confirmed)
+b28b7249	nebulizer_2_arm_3	bones file (name stored next to its hash) (confirmed)
+82c7ba63	nebulizer_2_end	bones file (name stored next to its hash) (confirmed)
+737bb5d4	nebulizer_3_arm_1	bones file (name stored next to its hash) (confirmed)
+2e9b286b	nebulizer_3_arm_2	bones file (name stored next to its hash) (confirmed)
+28f0a7f4	nebulizer_3_arm_3	bones file (name stored next to its hash) (confirmed)
+4ce95854	nebulizer_3_end	bones file (name stored next to its hash) (confirmed)
+29503d96	nebulizer_4_arm_1	bones file (name stored next to its hash) (confirmed)
+fbd904e6	nebulizer_4_arm_2	bones file (name stored next to its hash) (confirmed)
+2d319e4a	nebulizer_4_arm_3	bones file (name stored next to its hash) (confirmed)
+2d1960d4	nebulizer_4_end	bones file (name stored next to its hash) (confirmed)
+afe47269	nebulizer_5_arm_1	bones file (name stored next to its hash) (confirmed)
+3f419d90	nebulizer_5_arm_2	bones file (name stored next to its hash) (confirmed)
+5a3bce47	nebulizer_5_arm_3	bones file (name stored next to its hash) (confirmed)
+fbf5af77	nebulizer_5_end	bones file (name stored next to its hash) (confirmed)
+541f1a34	nebulizer_6_arm_1	bones file (name stored next to its hash) (confirmed)
+10acc884	nebulizer_6_arm_2	bones file (name stored next to its hash) (confirmed)
+9d950879	nebulizer_6_arm_3	bones file (name stored next to its hash) (confirmed)
+c35391c5	nebulizer_6_end	bones file (name stored next to its hash) (confirmed)
 e9ecca21	neck	game-file string
 2f63af4b	neck_armor	body-part vocabulary guess
 a346612a	neck_body	body-part vocabulary guess
@@ -5929,12 +6723,23 @@ cbe4a37d	offset_hit_react_2	pattern rule
 96da43c9	offset_mouth_idle	pattern rule
 8f61f8e7	offset_shakes_fast	pattern rule
 f947b470	offset_shakes_slow	pattern rule
+8b87726c	oil_pump_01	bones file (name stored next to its hash) (confirmed)
+e76e7f12	oil_pump_02	bones file (name stored next to its hash) (confirmed)
 224d3e28	oil_pump_engine_start	pattern rule
 0ef3c2ed	oil_pump_engine_stop	pattern rule
 129012d1	oil_pump_loop_revert	pattern rule
 569e3f51	oil_pump_start_normal	pattern rule
 d1cb7c01	oil_pump_start_normal_revert	pattern rule
 6e9e49b9	oil_pump_valve_enter_done	thin32 rule (p<2e-04, 8e+05 tried)
+9be03296	oil_rig_drill_angle_adjustment	bones file (name stored next to its hash) (confirmed)
+38dc4e76	oil_rig_errector_01	bones file (name stored next to its hash) (confirmed)
+2e2a88d2	oil_rig_errector_02	bones file (name stored next to its hash) (confirmed)
+e76ca448	oil_rig_platform_errector	bones file (name stored next to its hash) (confirmed)
+87aeee80	oil_rig_platform_errector_housing	bones file (name stored next to its hash) (confirmed)
+d24ec696	oil_rig_tower_angle_piston_bot_01	bones file (name stored next to its hash) (confirmed)
+36d94f7c	oil_rig_tower_angle_piston_bot_02	bones file (name stored next to its hash) (confirmed)
+7286801b	oil_rig_tower_angle_piston_top_01	bones file (name stored next to its hash) (confirmed)
+4bf4678c	oil_rig_tower_angle_piston_top_02	bones file (name stored next to its hash) (confirmed)
 3f51bf9e	oil_spray_fx	pattern rule
 1695a274	oil_spray_large	pattern rule
 bec8bd7a	oilrig_brake_play	pattern rule
@@ -6013,12 +6818,25 @@ dba19b0e	pillar_2_ready	game-file string
 854dfbf5	pillar_charge_aborted	game-file string
 6c758a9f	pillar_charge_start	game-file string
 23128279	pilot	game-file string
+752fbb0c	pilot_arm_left_1	bones file (name stored next to its hash) (confirmed)
+2741b436	pilot_arm_left_2	bones file (name stored next to its hash) (confirmed)
+411f7ec9	pilot_arm_left_3	bones file (name stored next to its hash) (confirmed)
+b0a05db5	pilot_arm_right_1	bones file (name stored next to its hash) (confirmed)
+eb6bd1e4	pilot_arm_right_2	bones file (name stored next to its hash) (confirmed)
+4f7682e8	pilot_arm_right_3	bones file (name stored next to its hash) (confirmed)
+b5c6db55	pilot_boss	bones file (name stored next to its hash) (confirmed)
 cdeb8fa2	pilot_seat	body-part vocabulary guess
 7c69c9f9	pilot_seat_weakspot	zone word + side/part affix
 4899d336	pipe_steam	pattern rule
 bd55aafc	pipe_steam_large	pattern rule
 ccf501c7	pistol	game-file string
 82a7ae3c	pistol_9mm_scattered_01	pattern rule
+6b621961	piston_elbow_1	bones file (name stored next to its hash) (confirmed)
+67889677	piston_elbow_2	bones file (name stored next to its hash) (confirmed)
+09a15ab8	piston_elbow_3	bones file (name stored next to its hash) (confirmed)
+bbc88cb8	piston_top_1	bones file (name stored next to its hash) (confirmed)
+8ee4c8e6	piston_top_2	bones file (name stored next to its hash) (confirmed)
+cad13374	piston_top_3	bones file (name stored next to its hash) (confirmed)
 e2c45bdd	planet	pattern rule
 411d6ed4	planet_blackhole	pattern rule
 03a86ac8	planet_destroyed	pattern rule
@@ -6086,6 +6904,18 @@ f1a8b91f	poi_text_tablet_seaf_retreat_05	adjacent-field edit (datalib) (p<9e-08,
 29ab5796	portal_idle	pattern rule
 72018e72	portal_spawn	pattern rule
 8cebefca	power_off	word pair from game-file strings
+af44530a	power_piston_1	bones file (name stored next to its hash) (confirmed)
+fc75c689	power_piston_2	bones file (name stored next to its hash) (confirmed)
+7ef3e30d	power_piston_3	bones file (name stored next to its hash) (confirmed)
+824735a8	power_piston_4	bones file (name stored next to its hash) (confirmed)
+d7533d18	power_piston_5	bones file (name stored next to its hash) (confirmed)
+6aef36ed	power_piston_6	bones file (name stored next to its hash) (confirmed)
+08db19aa	power_piston_flerp_1	bones file (name stored next to its hash) (confirmed)
+b8e36820	power_piston_flerp_2	bones file (name stored next to its hash) (confirmed)
+400c23bb	power_piston_flerp_3	bones file (name stored next to its hash) (confirmed)
+5841a7f0	power_piston_flerp_4	bones file (name stored next to its hash) (confirmed)
+e40d59d0	power_piston_flerp_5	bones file (name stored next to its hash) (confirmed)
+e3cd832e	power_piston_flerp_6	bones file (name stored next to its hash) (confirmed)
 ee822805	powered	game-file string
 46532757	pre_death	word pair from game-file strings
 909737e3	pre_emerge_vfx	pattern rule
@@ -6215,6 +7045,11 @@ cd54b82e	primary_volley_gun_draw	pattern rule
 640afa97	primary_whisper_draw	pattern rule
 4031180f	primary_whisper_firemode_select	pattern rule
 948a2d01	primary_whisper_holster	pattern rule
+cd6775db	priming_cylinder_rotator	bones file (name stored next to its hash) (confirmed)
+d83c3f71	priming_pillar_1	bones file (name stored next to its hash) (confirmed)
+356a1a96	priming_pillar_2	bones file (name stored next to its hash) (confirmed)
+502f4e84	priming_pillar_3	bones file (name stored next to its hash) (confirmed)
+f6d6aa10	priming_pillar_4	bones file (name stored next to its hash) (confirmed)
 e0c04479	primordial	pattern rule
 f6069f7f	primordial_shrubbery_Mat	thin32 rule (p<2e-05, 1e+05 tried)
 611bf308	projectile_120mm_strike_incoming	pattern rule
@@ -6272,18 +7107,80 @@ a8459693	proud_enter_done	thin32 rule (p<2e-04, 1e+06 tried)
 90dc9ff9	puke_vfx	pattern rule
 87ec692c	r_arm_destroyed	pattern rule
 128be2bc	r_back_leg	zone word + side/part affix
+966e305e	r_back_track_cover	bones file (name stored next to its hash) (confirmed)
+c76cce80	r_back_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+4cf8f169	r_back_track_flap	bones file (name stored next to its hash) (confirmed)
+75452cad	r_back_tracks	bones file (name stored next to its hash) (confirmed)
+48da5047	r_back_tracks_arm	bones file (name stored next to its hash) (confirmed)
+01bc64dd	r_back_tracks_susp	bones file (name stored next to its hash) (confirmed)
+df3f39dd	r_blade_tip	bones file (name stored next to its hash) (confirmed)
+53f3318e	r_box_0	bones file (name stored next to its hash) (confirmed)
+8774eabc	r_box_1	bones file (name stored next to its hash) (confirmed)
+b365220a	r_box_2	bones file (name stored next to its hash) (confirmed)
 53605b9c	r_clamp1_tip	pattern rule
 c1f8f827	r_clamp2_tip	pattern rule
 b83d21dd	r_clamp3_tip	pattern rule
 fa97dbc2	r_clamp4_tip	pattern rule
 be634219	r_clamp5_tip	pattern rule
 17202bd4	r_clamp6_tip	pattern rule
+1abe6d98	r_clavicle_arm	bones file (name stored next to its hash) (confirmed)
+f9ee4709	r_clavicle_attach	bones file (name stored next to its hash) (confirmed)
+641f15a5	r_clavicle_blade	bones file (name stored next to its hash) (confirmed)
 264a33ac	r_claw	game-file string
+ca5656d2	r_elbow_arm	bones file (name stored next to its hash) (confirmed)
+37b1f876	r_elbow_blade	bones file (name stored next to its hash) (confirmed)
 3a492993	r_engine	game-file string
 88562ec3	r_engine_wreck	pattern rule
 85eb23b9	r_exhaust	pattern rule
 b3d66526	r_exhaust_idle	pattern rule
+aaa1b7b6	r_eyelid_down	bones file (name stored next to its hash) (confirmed)
+55698574	r_eyelid_up	bones file (name stored next to its hash) (confirmed)
+89b02798	r_fingers_1	bones file (name stored next to its hash) (confirmed)
+64bb52d1	r_fingers_2	bones file (name stored next to its hash) (confirmed)
+6ab6410a	r_fingers_3	bones file (name stored next to its hash) (confirmed)
+e94e96b4	r_fingers_4	bones file (name stored next to its hash) (confirmed)
+41314456	r_foot_front_support	bones file (name stored next to its hash) (confirmed)
 29af68b1	r_front_leg	zone word + side/part affix
+67eacb8c	r_front_track_cover	bones file (name stored next to its hash) (confirmed)
+87ad05c9	r_front_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+14b1bc70	r_front_track_flap	bones file (name stored next to its hash) (confirmed)
+71516656	r_front_tracks	bones file (name stored next to its hash) (confirmed)
+cb60c7df	r_front_tracks_arm	bones file (name stored next to its hash) (confirmed)
+5d1c2fd4	r_front_tracks_susp	bones file (name stored next to its hash) (confirmed)
+341d71dd	r_hand_index_1	bones file (name stored next to its hash) (confirmed)
+3e9acd0d	r_hand_index_2	bones file (name stored next to its hash) (confirmed)
+680f76d9	r_hand_index_3	bones file (name stored next to its hash) (confirmed)
+849443c2	r_hand_long_1	bones file (name stored next to its hash) (confirmed)
+156027d6	r_hand_long_2	bones file (name stored next to its hash) (confirmed)
+1859827a	r_hand_long_3	bones file (name stored next to its hash) (confirmed)
+d3b7e348	r_hand_pinky_1	bones file (name stored next to its hash) (confirmed)
+e825e787	r_hand_pinky_2	bones file (name stored next to its hash) (confirmed)
+cbbf4c00	r_hand_pinky_3	bones file (name stored next to its hash) (confirmed)
+ac69881c	r_hand_ring_1	bones file (name stored next to its hash) (confirmed)
+7a47f7ae	r_hand_ring_2	bones file (name stored next to its hash) (confirmed)
+ca65e27c	r_hand_ring_3	bones file (name stored next to its hash) (confirmed)
+f7a4e685	r_hand_thumb_1	bones file (name stored next to its hash) (confirmed)
+cae043b2	r_hand_thumb_2	bones file (name stored next to its hash) (confirmed)
+3f6af1c5	r_hand_thumb_3	bones file (name stored next to its hash) (confirmed)
+2119ace7	r_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+fd629e26	r_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+d7c20ff5	r_inner_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+295d219c	r_leg0	bones file (name stored next to its hash) (confirmed)
+675f6080	r_leg5	bones file (name stored next to its hash) (confirmed)
+db91eee3	r_leg6	bones file (name stored next to its hash) (confirmed)
+626ae4a5	r_lower_fang1	bones file (name stored next to its hash) (confirmed)
+5207c206	r_lower_fang2	bones file (name stored next to its hash) (confirmed)
+73faaf82	r_lower_fang_tip	bones file (name stored next to its hash) (confirmed)
+38a4a370	r_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+505ef8da	r_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+915304d0	r_outer_lower_jaw2	bones file (name stored next to its hash) (confirmed)
+9fee6630	r_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+f40d5dae	r_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+26221228	r_outer_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+10fd4151	r_pincer0	bones file (name stored next to its hash) (confirmed)
+31739c41	r_pincer1	bones file (name stored next to its hash) (confirmed)
+8227d0dd	r_pincer2	bones file (name stored next to its hash) (confirmed)
+a555f9fa	r_pincer3	bones file (name stored next to its hash) (confirmed)
 1fb60c2a	r_rocketpod	game-file string
 6bddf911	r_rocketpod1	pattern rule
 ee6dc906	r_rocketpod2	pattern rule
@@ -6291,16 +7188,119 @@ ee6dc906	r_rocketpod2	pattern rule
 783f71af	r_rocketpod4	pattern rule
 080e8702	r_rocketpod5	pattern rule
 0cb44f49	r_rocketpod6	pattern rule
+7c9d5b23	r_shoulder_arm	bones file (name stored next to its hash) (confirmed)
+72396f57	r_shoulder_blade	bones file (name stored next to its hash) (confirmed)
+22881e7a	r_shoulder_twist_arm	bones file (name stored next to its hash) (confirmed)
+823d770c	r_shoulder_twist_blade	bones file (name stored next to its hash) (confirmed)
+1f2e1e69	r_tank_guard_hatch_1_lock	bones file (name stored next to its hash) (confirmed)
+a505e742	r_tank_guard_hatch_1_rotator	bones file (name stored next to its hash) (confirmed)
+d57b8f19	r_tank_guard_hatch_1_translator	bones file (name stored next to its hash) (confirmed)
+4ff8c312	r_tank_guard_hatch_2_rotator	bones file (name stored next to its hash) (confirmed)
+8d7ea432	r_tank_guard_hatch_2_translator	bones file (name stored next to its hash) (confirmed)
+de1f0c11	r_tank_guard_hatch_3_lock	bones file (name stored next to its hash) (confirmed)
+67152796	r_tank_guard_hatch_3_rotator	bones file (name stored next to its hash) (confirmed)
+004c16bc	r_tank_guard_hatch_3_translator	bones file (name stored next to its hash) (confirmed)
+5bf80650	r_tank_guard_hatch_4_rotator	bones file (name stored next to its hash) (confirmed)
+f1176dae	r_tank_guard_hatch_4_translator	bones file (name stored next to its hash) (confirmed)
 f7239d38	r_tentacle	body-part vocabulary guess
+31aec085	r_thruster_elbow	bones file (name stored next to its hash) (confirmed)
+1d86ea22	r_thruster_nozzle	bones file (name stored next to its hash) (confirmed)
+d28c8a0e	r_thumb_4	bones file (name stored next to its hash) (confirmed)
+c57e3a9f	r_toes	bones file (name stored next to its hash) (confirmed)
+dce2967a	r_track_curve_0	bones file (name stored next to its hash) (confirmed)
+8492e6fa	r_track_curve_1	bones file (name stored next to its hash) (confirmed)
+db9b0b5d	r_track_curve_10	bones file (name stored next to its hash) (confirmed)
+eefaa22d	r_track_curve_11	bones file (name stored next to its hash) (confirmed)
+838d48d7	r_track_curve_12	bones file (name stored next to its hash) (confirmed)
+27f9a5aa	r_track_curve_2	bones file (name stored next to its hash) (confirmed)
+8f4453e8	r_track_curve_3	bones file (name stored next to its hash) (confirmed)
+6c19e103	r_track_curve_4	bones file (name stored next to its hash) (confirmed)
+3f9166b2	r_track_curve_5	bones file (name stored next to its hash) (confirmed)
+47d20161	r_track_curve_6	bones file (name stored next to its hash) (confirmed)
+ce2ad7c8	r_track_curve_7	bones file (name stored next to its hash) (confirmed)
+fd68c4c7	r_track_curve_8	bones file (name stored next to its hash) (confirmed)
+6f232e1c	r_track_curve_9	bones file (name stored next to its hash) (confirmed)
+0f28501c	r_track_parent	bones file (name stored next to its hash) (confirmed)
+60205785	r_upper_cannon1	bones file (name stored next to its hash) (confirmed)
+67880b25	r_upper_cannon_tip	bones file (name stored next to its hash) (confirmed)
+8b4b65a7	r_upper_fang1	bones file (name stored next to its hash) (confirmed)
+9ab98680	r_upper_fang2	bones file (name stored next to its hash) (confirmed)
+4bf2dae6	r_upper_fang_tip	bones file (name stored next to its hash) (confirmed)
 af45a25d	r_weapon_bay	game-file string
+3fabcebf	r_wheel_01	bones file (name stored next to its hash) (confirmed)
+2d279f2c	r_wheel_01_coil_bot	bones file (name stored next to its hash) (confirmed)
+674401a3	r_wheel_01_coil_top	bones file (name stored next to its hash) (confirmed)
+9adc8656	r_wheel_01_powertrain_01	bones file (name stored next to its hash) (confirmed)
+c08bf2d0	r_wheel_01_powertrain_02	bones file (name stored next to its hash) (confirmed)
+d0ce28ac	r_wheel_01_rotate	bones file (name stored next to its hash) (confirmed)
+ce9bb9e8	r_wheel_01_steering	bones file (name stored next to its hash) (confirmed)
 20bbd19f	r_wheel_01_suspension	game-file string
+ff79c961	r_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+73ac36b5	r_wheel_01_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+08617a59	r_wheel_01_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+40f56ac8	r_wheel_02	bones file (name stored next to its hash) (confirmed)
+5e90dd35	r_wheel_02_coil_bot	bones file (name stored next to its hash) (confirmed)
+8c34844d	r_wheel_02_coil_top	bones file (name stored next to its hash) (confirmed)
+f7482963	r_wheel_02_powertrain_01	bones file (name stored next to its hash) (confirmed)
+e58e44a6	r_wheel_02_powertrain_02	bones file (name stored next to its hash) (confirmed)
+70c8e6f9	r_wheel_02_rotate	bones file (name stored next to its hash) (confirmed)
+70e509a9	r_wheel_02_steering	bones file (name stored next to its hash) (confirmed)
 150bd919	r_wheel_02_suspension	game-file string
+23a95259	r_wheel_02_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+bb461ecf	r_wheel_02_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+2d4ade0b	r_wheel_02_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+0503937a	r_wheel_03	bones file (name stored next to its hash) (confirmed)
+a0e5f207	r_wheel_03_coil_bot	bones file (name stored next to its hash) (confirmed)
+3b07e0ab	r_wheel_03_coil_top	bones file (name stored next to its hash) (confirmed)
+3177b21f	r_wheel_03_powertrain_01	bones file (name stored next to its hash) (confirmed)
+3641833b	r_wheel_03_powertrain_02	bones file (name stored next to its hash) (confirmed)
+3b3642ad	r_wheel_03_rotate	bones file (name stored next to its hash) (confirmed)
+f256e43c	r_wheel_03_steering	bones file (name stored next to its hash) (confirmed)
 e9c07ba2	r_wheel_03_suspension	game-file string
+c63cb242	r_wheel_03_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+a55addac	r_wheel_03_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+2a116012	r_wheel_03_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+19f7ca8f	r_wheel_04	bones file (name stored next to its hash) (confirmed)
+67c62e4f	r_wheel_04_coil_bot	bones file (name stored next to its hash) (confirmed)
+eb5d8ecb	r_wheel_04_coil_top	bones file (name stored next to its hash) (confirmed)
+56f5b65e	r_wheel_04_powertrain_01	bones file (name stored next to its hash) (confirmed)
+e1ed43d4	r_wheel_04_powertrain_02	bones file (name stored next to its hash) (confirmed)
+de43c9fb	r_wheel_04_rotate	bones file (name stored next to its hash) (confirmed)
+1182bb19	r_wheel_04_steering	bones file (name stored next to its hash) (confirmed)
 57e1408b	r_wheel_04_suspension	game-file string
+683c427c	r_wheel_04_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+c8f9e12d	r_wheel_04_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+9a7b8852	r_wheel_04_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+8794691c	r_wheel_05	bones file (name stored next to its hash) (confirmed)
+bc26dcee	r_wheel_05_coil_bot	bones file (name stored next to its hash) (confirmed)
+11e61471	r_wheel_05_coil_top	bones file (name stored next to its hash) (confirmed)
+06c3b1e4	r_wheel_05_powertrain_01	bones file (name stored next to its hash) (confirmed)
+9e6c64b6	r_wheel_05_powertrain_02	bones file (name stored next to its hash) (confirmed)
+5de74b4f	r_wheel_05_rotate	bones file (name stored next to its hash) (confirmed)
+737a4ba2	r_wheel_05_steering	bones file (name stored next to its hash) (confirmed)
 6f3b9952	r_wheel_05_suspension	game-file string
+2628abcc	r_wheel_05_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+a9426b66	r_wheel_05_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+97990780	r_wheel_05_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+b3e7a54e	r_wheel_06	bones file (name stored next to its hash) (confirmed)
+e108b6e7	r_wheel_06_rotate	bones file (name stored next to its hash) (confirmed)
+b05d33d0	r_wheel_06_steering	bones file (name stored next to its hash) (confirmed)
 776188c1	r_wheel_06_suspension	game-file string
+76abbdad	r_wheel_back	bones file (name stored next to its hash) (confirmed)
+d3597bfa	r_wheel_front	bones file (name stored next to its hash) (confirmed)
 fe35e713	r_wing	game-file string
 acf61cb1	r_wing_engine	zone word + side/part affix
+540fbf2f	r_wrist_arm	bones file (name stored next to its hash) (confirmed)
+37748a97	r_wrist_blade	bones file (name stored next to its hash) (confirmed)
+97669b5b	r_wrist_twist	bones file (name stored next to its hash) (confirmed)
+a01dc41b	r_wrist_twist_arm	bones file (name stored next to its hash) (confirmed)
+e955d3e3	r_wrist_twist_blade	bones file (name stored next to its hash) (confirmed)
+922561f2	rack_1_ncl1_1	bones file (name stored next to its hash) (confirmed)
+6124466b	rack_2_ncl1_1	bones file (name stored next to its hash) (confirmed)
+8425f95e	rack_3_ncl1_1	bones file (name stored next to its hash) (confirmed)
+125363f4	rack_4_ncl1_1	bones file (name stored next to its hash) (confirmed)
+8d7ca1f2	rack_set_1	bones file (name stored next to its hash) (confirmed)
+3aad9743	rack_set_2	bones file (name stored next to its hash) (confirmed)
 fd477e17	radar	game-file string
 61afeb56	radar_active	word pair from game-file strings
 7e7a9a43	radar_beacon	pattern rule
@@ -6308,6 +7308,9 @@ f64b584c	radio	pattern rule
 aa2f2889	ragdoll_death_powered_medium	thin32 rule (p<2e-04, 9.31e+05 tried)
 c7cd1021	ragdoll_death_powered_strong	thin32 rule (p<2e-04, 9.31e+05 tried)
 4f811d35	ragdoll_death_powered_weak	thin32 rule (p<2e-04, 9.31e+05 tried)
+3e5ff538	ragdolljoint_bck	bones file (name stored next to its hash) (confirmed)
+f3bac204	ragdolljoint_lft	bones file (name stored next to its hash) (confirmed)
+c8ce2e09	ragdolljoint_rgt	bones file (name stored next to its hash) (confirmed)
 379ac286	rail	game-file string
 e78586b8	railing_flag_01	thin32 rule (p<2e-05, 1e+05 tried)
 ee360e0a	raise_flag_drone_camera_click	pattern rule
@@ -6319,7 +7322,18 @@ c8beeb90	range	game-file string
 53b64bf8	ranger_cape_01	pattern rule
 2a880754	ranger_set	pattern rule
 32d9fc7f	rapid	pattern rule
+1d38ea68	rb_leg_00	bones file (name stored next to its hash) (confirmed)
+70527056	rb_leg_01	bones file (name stored next to its hash) (confirmed)
+58830b04	rb_leg_02	bones file (name stored next to its hash) (confirmed)
+e7ea7976	rb_leg_03	bones file (name stored next to its hash) (confirmed)
+dcdd8307	rb_leg_hatch	bones file (name stored next to its hash) (confirmed)
 e2826267	rb_wing	body-part vocabulary guess
+cae4c748	rb_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+1d6c5313	rb_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+2ec5cb99	rb_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+9348cdd0	rb_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+e9125904	rb_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+8cdb60bc	rb_wing_base	bones file (name stored next to its hash) (confirmed)
 bffb55f7	reactor_fl_wound	pattern rule
 0c79b4ae	ready	game-file string
 6f495296	ready_weapon	word pair from game-file strings
@@ -6403,7 +7417,21 @@ db7d0f81	reverb_tutorial_stratagempad	pattern rule
 a0b64648	reverb_tutorial_woundsimulator	pattern rule
 a2351026	revert	game-file string
 90cb584d	revive	game-file string
+a003a743	rf_leg_00	bones file (name stored next to its hash) (confirmed)
+f04d4813	rf_leg_01	bones file (name stored next to its hash) (confirmed)
+979c796b	rf_leg_02	bones file (name stored next to its hash) (confirmed)
+5cce4217	rf_leg_03	bones file (name stored next to its hash) (confirmed)
+15bcd224	rf_leg_hatch	bones file (name stored next to its hash) (confirmed)
 df53074d	rf_wing	body-part vocabulary guess
+a0be7824	rf_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+022da7b7	rf_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+1f491f98	rf_wing_02_sc1_3	bones file (name stored next to its hash) (confirmed)
+2123f973	rf_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+5449bb4c	rf_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+b009840d	rf_wing_02_sc2_3	bones file (name stored next to its hash) (confirmed)
+526f1b9a	rf_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+d8f1056f	rf_wing_02_sc3_2	bones file (name stored next to its hash) (confirmed)
+1841c4d5	rf_wing_base	bones file (name stored next to its hash) (confirmed)
 d9682d32	rgt_confetti_01	pattern rule
 1c0e16ac	rifle	game-file string
 f6bf0cdc	rifle_13mm_scattered_01	pattern rule
@@ -6437,6 +7465,7 @@ a7de41f3	right_front_door	zone word + side/part affix
 53df0bfd	right_front_leg_armor	zone word + side/part affix
 6a656d73	right_front_tracks	zone word + side/part affix
 0d84ce32	right_fx	pattern rule
+7e61573b	right_grip_pivot	bones file (name stored next to its hash) (confirmed)
 47775624	right_gun	word pair from game-file strings
 d19627fc	right_gun_weakspot	zone word + side/part affix
 b16eb64c	right_hip	body-part vocabulary guess
@@ -6449,6 +7478,7 @@ a8d86d11	right_leg	body-part vocabulary guess
 3599d319	right_rocket	body-part vocabulary guess
 2650ea8d	right_side_armor	zone word + side/part affix
 fb6dbdbe	right_speaker	body-part vocabulary guess
+86b5d6eb	right_thermal_vent	bones file (name stored next to its hash) (confirmed)
 ff6c44a0	right_thruster	pattern rule
 900f8255	right_track	body-part vocabulary guess
 56eb4767	right_upper_leg	zone word + side/part affix
@@ -6457,6 +7487,7 @@ ff6c44a0	right_thruster	pattern rule
 b20b3056	ring_vfx	pattern rule
 fc5a369e	riot_set	pattern rule
 7b083527	riot_trooper_medium	pattern rule
+39986613	ripcord	bones file (name stored next to its hash) (confirmed)
 cdaf6739	rock_chute	pattern rule
 73000962	rock_debris_01	pattern rule
 3ad066eb	rock_grinder	pattern rule
@@ -6474,8 +7505,15 @@ c1763f8a	room_inside	pattern rule
 45f05052	room_inside_factory	pattern rule
 bf26903d	room_inside_weather_device	pattern rule
 8b367d31	room_outside	pattern rule
+d055100c	rotate_back_1	bones file (name stored next to its hash) (confirmed)
+4dc8ea30	rotate_back_2	bones file (name stored next to its hash) (confirmed)
+6f845345	rotate_middle_1	bones file (name stored next to its hash) (confirmed)
+7ec635c6	rotate_middle_2	bones file (name stored next to its hash) (confirmed)
+52360a9e	rotate_middle_3	bones file (name stored next to its hash) (confirmed)
 63c14834	rotation_speed	pattern rule
 b384c200	rotator	game-file string
+a24b4056	rotator_inner_scale	bones file (name stored next to its hash) (confirmed)
+6585bb19	rotator_outer_scale	bones file (name stored next to its hash) (confirmed)
 59ce22f1	rounds_fired	pattern rule
 d7a5d63e	rounds_remaining	pattern rule
 73be7c2c	rounds_remaining_percent	pattern rule
@@ -6860,6 +7898,7 @@ e858fb8e	sfx_meters_sum_enemies	pattern rule
 7ecc63a2	shake	game-file string
 91c799c1	shallow	pattern rule
 fe3cfbc2	sheath_shouldermounted	event name confirmed by a 64-bit state/animation hit
+4aaa50c1	shell_slot	bones file (name stored next to its hash) (confirmed)
 c61ad6e5	shield	game-file string
 947532b1	shield_active	pattern rule
 f7ec3951	shield_charge_percentage	pattern rule
@@ -6911,6 +7950,12 @@ c734ce4d	shoreline_nearest_all	pattern rule
 3fc400bf	shotgun_12ga	pattern rule
 d48ef631	shotgun_8ga_scattered_01	pattern rule
 04d308b7	shoulder_mounted_camera1	thin32 rule (p<2e-05, 1e+05 tried)
+5a92f081	shutter1	bones file (name stored next to its hash) (confirmed)
+afe1dcc3	shutter2	bones file (name stored next to its hash) (confirmed)
+8a20a942	shutter3	bones file (name stored next to its hash) (confirmed)
+8e234d61	shutter4	bones file (name stored next to its hash) (confirmed)
+e0c27828	shutter5	bones file (name stored next to its hash) (confirmed)
+ffeb490b	shutter6	bones file (name stored next to its hash) (confirmed)
 aff6bb2f	shuttle_engine_loop_start	pattern rule
 7cd5201f	shuttle_engine_loop_stop	pattern rule
 07dfab76	shuttle_flies_fx	pattern rule
@@ -6937,6 +7982,7 @@ f3122418	shuttle_tutorial_takeoff_thruster_right	pattern rule
 9fe19461	shuttle_tutorial_takeoff_turn	pattern rule
 0e5930e7	side_generator	pattern rule
 545626a7	side_generator_vent	pattern rule
+548c6fb4	side_hatch_handle	bones file (name stored next to its hash) (confirmed)
 e8a18490	side_slip_velocity	pattern rule
 5012de18	side_vent	pattern rule
 6d49757f	side_vent_steam	pattern rule
@@ -7062,6 +8108,8 @@ bef7d6ed	skin_vehicle_shuttle_warbond_08_name	pattern rule
 29d44b1d	skin_vehicle_tank_warbond_tank_1_name	pattern rule
 4d99b18d	skin_vehicle_tank_warbond_tank_2_name	pattern rule
 8ad9178d	skin_vehicle_tank_warbond_tank_3_name	pattern rule
+f2a73949	sliding_arm	bones file (name stored next to its hash) (confirmed)
+2d89d738	sliding_arm_aim	bones file (name stored next to its hash) (confirmed)
 91c70f31	slope	game-file string
 176546bb	slow	pattern rule
 75bb2a14	small	pattern rule
@@ -7108,28 +8156,35 @@ f3164bfc	spawn_vfx	pattern rule
 7f3ce654	sphere_foundation_01	pattern rule
 d22d13b3	spin_rpm	game-file string
 20265d93	spine0	game-file string
+8695e078	spine0_roll	bones file (name stored next to its hash) (confirmed)
 58d886fb	spine1	game-file string
 e9dba131	spine1_back	zone word + side/part affix
 a764b21c	spine1_l_leg	body-part vocabulary guess
 b1b915a9	spine1_r_leg	body-part vocabulary guess
+732236d2	spine1_roll	bones file (name stored next to its hash) (confirmed)
 5a4bbaa2	spine2	game-file string
 3e0c5746	spine2_l_leg	body-part vocabulary guess
 25719089	spine2_r_leg	body-part vocabulary guess
+9eae4a8b	spine2_roll	bones file (name stored next to its hash) (confirmed)
 a23a1aba	spine2_submerge_vfx	pattern rule
 4508030c	spine3	game-file string
 b08f76c4	spine3_back	zone word + side/part affix
 a82f0664	spine3_l_leg	body-part vocabulary guess
 16878e65	spine3_r_leg	body-part vocabulary guess
+be811810	spine3_roll	bones file (name stored next to its hash) (confirmed)
 4c43ded7	spine3_submerge_vfx	pattern rule
 91c08b37	spine4	game-file string
 537c9dd3	spine4_back	zone word + side/part affix
 e18bd06c	spine4_l_leg	body-part vocabulary guess
 beddbb07	spine4_r_leg	body-part vocabulary guess
+015ff3da	spine4_roll	bones file (name stored next to its hash) (confirmed)
 0e53e531	spine4_submerge_vfx	pattern rule
 80f85d7b	spine5	game-file string
 68247f00	spine5_back	zone word + side/part affix
 98a3dcc7	spine5_l_leg	body-part vocabulary guess
 f67f8975	spine5_r_leg	body-part vocabulary guess
+55471b73	spine5_roll	bones file (name stored next to its hash) (confirmed)
+2f73502f	spine6_roll	bones file (name stored next to its hash) (confirmed)
 3c1ac7c8	spit_windup	pattern rule
 5e0e6356	spore_smoke_01	pattern rule
 2113ea75	sprint	game-file string
@@ -7194,6 +8249,12 @@ d7b21fb4	steam	pattern rule
 ba2896ff	still	pattern rule
 f163d17b	stim_pistol	game-file string
 6497ff52	stim_pistol_idle	thin32 rule (p<4e-04, 1.6e+06 tried)
+af9bf990	stomach01	bones file (name stored next to its hash) (confirmed)
+73201b43	stomach02	bones file (name stored next to its hash) (confirmed)
+af1da76d	stomach03	bones file (name stored next to its hash) (confirmed)
+ccddc641	stomach04	bones file (name stored next to its hash) (confirmed)
+f468563d	stomach05	bones file (name stored next to its hash) (confirmed)
+70794847	stomach06	bones file (name stored next to its hash) (confirmed)
 919d8d1e	stomach_zone	body-part vocabulary guess
 69bf6007	stone	pattern rule
 7b813368	stop__audio_input_event	pattern rule
@@ -7467,6 +8528,13 @@ c8fb6535	stratagems_sentry_autocannon_targeting	pattern rule
 616f1f29	stratagems_strafing_run_explosion	pattern rule
 00a4c80d	stratagems_strafing_run_trail_loop_start	pattern rule
 bdd982da	stratagems_strafing_run_trail_loop_stop	pattern rule
+1e4f5e74	strike_plate	bones file (name stored next to its hash) (confirmed)
+30790cdf	stripper_clip	bones file (name stored next to its hash) (confirmed)
+d8ebbfca	stripper_clip_bot_bullets	bones file (name stored next to its hash) (confirmed)
+e208bac5	stripper_clip_bullet	bones file (name stored next to its hash) (confirmed)
+73339d7c	stripper_clip_bullet_scale	bones file (name stored next to its hash) (confirmed)
+82c5dcb6	stripper_clip_scale	bones file (name stored next to its hash) (confirmed)
+98b83e45	stripper_clip_top_bullet	bones file (name stored next to its hash) (confirmed)
 ab44e70e	stun_enter_done	thin32 rule (p<2e-04, 9.31e+05 tried)
 1098cf5f	stun_exit_done	thin32 rule (p<2e-04, 9.31e+05 tried)
 1a99caeb	submerge	game-file string
@@ -7475,6 +8543,7 @@ acce2ea6	submerge_vfx	pattern rule
 adb8a058	super_warbond_15_1_set	pattern rule
 74ef82bd	super_warbond_mech_1_set	pattern rule
 20512e9a	superearth	pattern rule
+f6a5b6e2	superwarbond_13_1	bones file (name stored next to its hash) (confirmed)
 f2742393	support_air_burst_rocket_launcher_draw	pattern rule
 cffc8a09	support_air_burst_rocket_launcher_drop	pattern rule
 7536eb60	support_air_burst_rocket_launcher_firemode_select	pattern rule
@@ -7507,6 +8576,12 @@ ae05826c	support_faf_14_spear_drop	pattern rule
 11884482	support_faf_14_spear_firemode_select	pattern rule
 f40aa009	support_faf_14_spear_holster	pattern rule
 a20d3224	support_faf_14_spear_pickup	pattern rule
+d9882357	support_foot_front_l	bones file (name stored next to its hash) (confirmed)
+c1068da1	support_foot_front_r	bones file (name stored next to its hash) (confirmed)
+c152b8ad	support_foot_middle_l	bones file (name stored next to its hash) (confirmed)
+5ed7c64f	support_foot_middle_r	bones file (name stored next to its hash) (confirmed)
+f22bcaf7	support_foot_rear_l	bones file (name stored next to its hash) (confirmed)
+290adb51	support_foot_rear_r	bones file (name stored next to its hash) (confirmed)
 a9210fa2	support_g22_tactical_grenade_launcher_draw	pattern rule
 acea0771	support_g22_tactical_grenade_launcher_drop	pattern rule
 258cd9ad	support_g22_tactical_grenade_launcher_firemode_select	pattern rule
@@ -7526,6 +8601,12 @@ e7661172	support_heavy_flamer_drop	pattern rule
 2384e1b7	support_heavy_flamer_holster	pattern rule
 d0cc185b	support_heavy_flamer_hose_connect	pattern rule
 4cf56871	support_heavy_flamer_pickup	pattern rule
+c7374d43	support_housing_front_l	bones file (name stored next to its hash) (confirmed)
+fa92cef9	support_housing_front_r	bones file (name stored next to its hash) (confirmed)
+fcfea978	support_housing_middle_l	bones file (name stored next to its hash) (confirmed)
+52f46d88	support_housing_middle_r	bones file (name stored next to its hash) (confirmed)
+d370a67b	support_housing_rear_l	bones file (name stored next to its hash) (confirmed)
+5d643b00	support_housing_rear_r	bones file (name stored next to its hash) (confirmed)
 ba7da9d3	support_las_98_laser_cannon_draw	pattern rule
 dc19b330	support_las_98_laser_cannon_drop	pattern rule
 927feec1	support_las_98_laser_cannon_firemode_select	pattern rule
@@ -7769,7 +8850,26 @@ d9445735	task_scavenge_loop	thin32 rule (p<2e-04, 9.31e+05 tried)
 4613161f	task_tamper_standing	game-file string
 a0b7f736	taunt	game-file string
 b2b5da52	tch	game-file string
+7e653ece	tcs_support_pillar_01	bones file (name stored next to its hash) (confirmed)
+4b02ef46	td_arm_01	bones file (name stored next to its hash) (confirmed)
+07ea827a	td_arm_02	bones file (name stored next to its hash) (confirmed)
+b04b2314	td_arm_03	bones file (name stored next to its hash) (confirmed)
+ba877560	td_cradle	bones file (name stored next to its hash) (confirmed)
 dd880224	tech_specialist_set	pattern rule
+154f6969	teeth_L1	bones file (name stored next to its hash) (confirmed)
+1823bb7e	teeth_L2	bones file (name stored next to its hash) (confirmed)
+517b4bd3	teeth_L3	bones file (name stored next to its hash) (confirmed)
+4b1a310d	teeth_L4	bones file (name stored next to its hash) (confirmed)
+a3a6d8e8	teeth_L5	bones file (name stored next to its hash) (confirmed)
+c62aa98b	teeth_L6	bones file (name stored next to its hash) (confirmed)
+6e714c97	teeth_L7	bones file (name stored next to its hash) (confirmed)
+daf41cb1	teeth_R1	bones file (name stored next to its hash) (confirmed)
+28087ed9	teeth_R2	bones file (name stored next to its hash) (confirmed)
+e059b25a	teeth_R3	bones file (name stored next to its hash) (confirmed)
+f14b5673	teeth_R4	bones file (name stored next to its hash) (confirmed)
+181c5265	teeth_R5	bones file (name stored next to its hash) (confirmed)
+21d23179	teeth_R6	bones file (name stored next to its hash) (confirmed)
+d1ccac3d	teeth_R7	bones file (name stored next to its hash) (confirmed)
 6463c15f	temp	game-file string
 a5023836	temperature	pattern rule
 06f897c7	terminal_completed	pattern rule
@@ -7792,6 +8892,12 @@ c24c2506	test_set_intensity_060_high	pattern rule
 ba668faf	test_set_major_enemy_far	pattern rule
 40a4aa60	test_set_major_engaged_false	pattern rule
 41a9148b	test_set_major_engaged_true	pattern rule
+bb09c777	throne_arm_left_1	bones file (name stored next to its hash) (confirmed)
+3de3555e	throne_arm_left_2	bones file (name stored next to its hash) (confirmed)
+57898be8	throne_arm_left_3	bones file (name stored next to its hash) (confirmed)
+2dab9cfb	throne_arm_right_1	bones file (name stored next to its hash) (confirmed)
+e913795a	throne_arm_right_2	bones file (name stored next to its hash) (confirmed)
+5be1db0c	throne_arm_right_3	bones file (name stored next to its hash) (confirmed)
 88dd371e	throttle_off	pattern rule
 25e278f2	throttle_on	pattern rule
 f344d50b	throwing_knife_enter	pattern rule
@@ -7821,10 +8927,14 @@ ffdf6b46	thruster_trail_smoke	pattern rule
 67358fdc	tiny	pattern rule
 3ee8828c	tired	game-file string
 a208cd3a	top_done	word pair from game-file strings
+c61ed3b8	top_extend_01	bones file (name stored next to its hash) (confirmed)
+fc383fdf	top_extend_02	bones file (name stored next to its hash) (confirmed)
 b394c583	top_heat	pattern rule
 88638e96	top_left_hatch	zone word + side/part affix
 ef1f8e93	top_light1	pattern rule
 02427aba	top_light2	pattern rule
+a187a93b	top_prong_back	bones file (name stored next to its hash) (confirmed)
+63acadde	top_prong_front	bones file (name stored next to its hash) (confirmed)
 67943a63	top_right_hatch	zone word + side/part affix
 d8a90cff	top_vent	pattern rule
 eb042ccd	top_vent_steam	pattern rule
@@ -7876,6 +8986,13 @@ a2873bcf	turn_small	word pair from game-file strings
 5f042382	turn_speed	game-file string
 eafc7ee4	turn_unit	word pair from game-file strings
 372f0418	turret	game-file string
+c60f8828	turret_aim1	bones file (name stored next to its hash) (confirmed)
+4f47efd3	turret_aim2	bones file (name stored next to its hash) (confirmed)
+b0abb25b	turret_aim3	bones file (name stored next to its hash) (confirmed)
+c74e485d	turret_aim_end	bones file (name stored next to its hash) (confirmed)
+feb557f9	turret_aim_end_ncl1_1	bones file (name stored next to its hash) (confirmed)
+3e20c9d3	turret_aim_end_ncl1_2	bones file (name stored next to its hash) (confirmed)
+12ab4da9	turret_aim_end_ncl1_3	bones file (name stored next to its hash) (confirmed)
 c4f56155	tutorial	pattern rule
 8cd21628	tutorial_brash_welcome	packages2 video table id, confirmed by package+bk2 (confirmed)
 12af1ec0	tutorial_bugtunnel	pattern rule
@@ -8197,6 +9314,11 @@ d0b8a1c2	unload_one_shell	game-file string
 a8daa9cf	unload_one_shell_onehand	game-file string
 eec6c229	unload_two_shell	game-file string
 eae9ddbf	unload_two_shell_onehand	game-file string
+209ed614	upper_crown0	bones file (name stored next to its hash) (confirmed)
+f6262940	upper_crown1	bones file (name stored next to its hash) (confirmed)
+2c5d7f4b	upper_shutter_1	bones file (name stored next to its hash) (confirmed)
+c996b47c	upper_shutter_2	bones file (name stored next to its hash) (confirmed)
+41385865	upper_shutter_3	bones file (name stored next to its hash) (confirmed)
 52897546	upperbody_attack_l	game-file string
 0b7a4813	upperbody_attack_r	game-file string
 ecac10dc	valve	game-file string
@@ -8222,7 +9344,17 @@ ac38a5fc	vehicle_wheel_damage	pattern rule
 351448c0	vent_2	body-part vocabulary guess
 388414d0	vent_3	body-part vocabulary guess
 e069d934	vent_4	body-part vocabulary guess
+ad5d1815	vent_a_l	bones file (name stored next to its hash) (confirmed)
+a4399ffc	vent_a_r	bones file (name stored next to its hash) (confirmed)
+fb0c9ccb	vent_b_l	bones file (name stored next to its hash) (confirmed)
+96379697	vent_b_r	bones file (name stored next to its hash) (confirmed)
 92a7c003	vent_back_bar	body-part vocabulary guess
+f2376237	vent_c_l	bones file (name stored next to its hash) (confirmed)
+9bbdcfd1	vent_c_r	bones file (name stored next to its hash) (confirmed)
+abda682c	vent_d_l	bones file (name stored next to its hash) (confirmed)
+bb2178bd	vent_d_r	bones file (name stored next to its hash) (confirmed)
+5f6adbf5	vent_e_l	bones file (name stored next to its hash) (confirmed)
+7ef561f6	vent_e_r	bones file (name stored next to its hash) (confirmed)
 de5f926c	vent_exhaust_01	pattern rule
 90167fc0	vent_exhaust_02	pattern rule
 4715378d	vent_sarcophagus	body-part vocabulary guess
@@ -8323,6 +9455,8 @@ a7ce2874	walk_exit_done	thin32 rule (p<2e-04, 8e+05 tried)
 75faf3e6	walkway_standalone_5m	pattern rule
 4fa24ef8	war_machine_set	pattern rule
 b4dd8bd9	warbond_12_1_set	pattern rule
+cb4e275b	warbond_13_01_kits	bones file (name stored next to its hash) (confirmed)
+6f5d12fa	warbond_13_2	bones file (name stored next to its hash) (confirmed)
 de72ea14	warbond_15_1_set	pattern rule
 253f5167	warbond_15_2_set	pattern rule
 c7091831	warbond_16_1_set	pattern rule
@@ -9569,6 +10703,10 @@ cddd8a12	wield	game-file string
 1737e59b	wielded	game-file string
 ba6044eb	wind_intensity	pattern rule
 9de303a0	wind_intensity_player	pattern rule
+f213e9a1	window_01_left	bones file (name stored next to its hash) (confirmed)
+db415b58	window_01_right	bones file (name stored next to its hash) (confirmed)
+1c84d7d5	window_02_left	bones file (name stored next to its hash) (confirmed)
+2692a1f9	window_02_right	bones file (name stored next to its hash) (confirmed)
 32118b0c	windshield	game-file string
 7c8b7509	wings	game-file string
 69562a15	winter_warrior_set	pattern rule

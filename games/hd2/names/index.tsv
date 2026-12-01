@@ -38264,6 +38264,8 @@ thin32	ff805c0e	admiral_marker_standing	pattern rule
 thin32	11bd252f	aid_leap	pattern rule
 thin32	9e2aee96	aim_active	word pair from game-file strings
 thin32	e274b496	aim_add_done	thin32 rule (p<2e-04, 8e+05 tried)
+thin32	032fac4d	aim_arm_left	bones file (name stored next to its hash) (confirmed)
+thin32	fcb63da8	aim_arm_right	bones file (name stored next to its hash) (confirmed)
 thin32	d9623810	aim_block_done	thin32 rule (p<2e-04, 8e+05 tried)
 thin32	6e408b3a	aim_clear	word pair from game-file strings
 thin32	3c7929cc	aim_done	word pair from game-file strings
@@ -38273,6 +38275,7 @@ thin32	afcf718f	aim_heavy_weapon_loop	pattern rule
 thin32	4f5fb830	aim_high	word pair from game-file strings
 thin32	4a1f9ee9	aim_left	word pair from game-file strings
 thin32	31dd96cb	aim_mg_done	thin32 rule (p<4e-04, 1.6e+06 tried)
+thin32	65296e3a	aim_pilot_head	bones file (name stored next to its hash) (confirmed)
 thin32	6d543dd7	aim_right	word pair from game-file strings
 thin32	61a164a8	aim_vertical	word pair from game-file strings
 thin32	3ec20814	air_explosion	pattern rule
@@ -38318,6 +38321,14 @@ thin32	4b2dcc62	ammo_support_drone_light_set	pattern rule
 thin32	51086eb4	ammo_support_heavy_set	pattern rule
 thin32	f12e89ba	angry_enter_done	thin32 rule (p<2e-04, 1e+06 tried)
 thin32	ecd09cbc	antenna	game-file string
+thin32	4fa03677	antenna_extend_1	bones file (name stored next to its hash) (confirmed)
+thin32	7e4cfae2	antenna_extend_2	bones file (name stored next to its hash) (confirmed)
+thin32	8ae69d8d	antenna_extend_3	bones file (name stored next to its hash) (confirmed)
+thin32	c3c39e96	antenna_extend_4	bones file (name stored next to its hash) (confirmed)
+thin32	0a2f38d7	antenna_rot_1	bones file (name stored next to its hash) (confirmed)
+thin32	c3e3be4d	antenna_rot_2	bones file (name stored next to its hash) (confirmed)
+thin32	8319e88d	antenna_rot_3	bones file (name stored next to its hash) (confirmed)
+thin32	974646ae	antenna_rot_4	bones file (name stored next to its hash) (confirmed)
 thin32	573a5404	aoe_effect	pattern rule
 thin32	6d1130ce	arctic	pattern rule
 thin32	d1203bd4	arctic_mechanic_medium_set	pattern rule
@@ -38325,11 +38336,67 @@ thin32	b8fb45a2	arctic_ranger_light_set	pattern rule
 thin32	0410637e	arctic_vista_generic_01	pattern rule
 thin32	4116ec99	arctic_vista_peak_01	pattern rule
 thin32	612ee2a5	arctic_warrior_heavy_set	pattern rule
+thin32	c5207999	arm_1_end	bones file (name stored next to its hash) (confirmed)
+thin32	77dfab6d	arm_1_end_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	45e07e84	arm_1_end_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	1fac5a93	arm_1_mid	bones file (name stored next to its hash) (confirmed)
+thin32	079c32d2	arm_1_mid_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	bb8ea397	arm_1_mid_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	60fa4676	arm_1_mid_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	8ddda61c	arm_1_mid_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	d31778f4	arm_1_start	bones file (name stored next to its hash) (confirmed)
+thin32	1b62102b	arm_1_start_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	bdf7e652	arm_1_start_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	60d44bde	arm_1_start_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+thin32	ef2f145a	arm_1_start_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	01d54dbe	arm_1_start_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	5396ef11	arm_2_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	ad705e47	arm_2_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	a22a56c9	arm_2_end	bones file (name stored next to its hash) (confirmed)
+thin32	6d8ced56	arm_2_end_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	c26473b8	arm_2_end_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	33fcfc60	arm_2_mid	bones file (name stored next to its hash) (confirmed)
+thin32	636f2b93	arm_2_mid_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	8a25f64a	arm_2_mid_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	6030cdfc	arm_2_mid_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+thin32	c325c919	arm_2_mid_damage_broad_4	bones file (name stored next to its hash) (confirmed)
+thin32	c2d04cec	arm_2_mid_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	0e9444d4	arm_2_mid_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	0d720d1c	arm_2_mid_damage_sharp_3	bones file (name stored next to its hash) (confirmed)
+thin32	3ac92613	arm_2_start	bones file (name stored next to its hash) (confirmed)
+thin32	dc3d777a	arm_2_start_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	78fd24e3	arm_2_start_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	7de1fb90	arm_2_start_damage_sharp_3	bones file (name stored next to its hash) (confirmed)
+thin32	f1db7c4c	arm_3_end	bones file (name stored next to its hash) (confirmed)
+thin32	261581be	arm_3_end_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	23d5c06b	arm_3_mid	bones file (name stored next to its hash) (confirmed)
+thin32	2694fad3	arm_3_mid_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	6a853208	arm_3_mid_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	7f197a49	arm_3_mid_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+thin32	3d7bcde3	arm_3_mid_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	556febe4	arm_3_mid_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	5449f3a1	arm_3_start	bones file (name stored next to its hash) (confirmed)
+thin32	d56e1d7f	arm_3_start_damage_broad_1	bones file (name stored next to its hash) (confirmed)
+thin32	7a4e3349	arm_3_start_damage_broad_2	bones file (name stored next to its hash) (confirmed)
+thin32	45a7aeea	arm_3_start_damage_broad_3	bones file (name stored next to its hash) (confirmed)
+thin32	46b634c5	arm_3_start_damage_sharp_1	bones file (name stored next to its hash) (confirmed)
+thin32	1c7b7a2b	arm_3_start_damage_sharp_2	bones file (name stored next to its hash) (confirmed)
+thin32	cf8c8dbd	arm_base_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	f278490d	arm_base_translator	bones file (name stored next to its hash) (confirmed)
+thin32	f5aa4cc0	arm_extention_1	bones file (name stored next to its hash) (confirmed)
+thin32	6b1207e7	arm_extention_2	bones file (name stored next to its hash) (confirmed)
+thin32	f5807bc1	arm_extention_2_squish	bones file (name stored next to its hash) (confirmed)
+thin32	f4ebce84	arm_extention_3	bones file (name stored next to its hash) (confirmed)
+thin32	b313b029	arm_extention_4	bones file (name stored next to its hash) (confirmed)
+thin32	1eb27bd9	arm_extention_5	bones file (name stored next to its hash) (confirmed)
 thin32	2fd99085	arm_grenade	word pair from game-file strings
 thin32	edcc9243	arm_l	body-part vocabulary guess
 thin32	1880288e	arm_left	word pair from game-file strings
 thin32	b5801bf7	arm_r	body-part vocabulary guess
 thin32	b6f2baf5	arm_right	word pair from game-file strings
+thin32	1c58df98	arm_support_1	bones file (name stored next to its hash) (confirmed)
+thin32	67675a21	arm_support_2	bones file (name stored next to its hash) (confirmed)
+thin32	7d93db16	arm_support_base	bones file (name stored next to its hash) (confirmed)
 thin32	1f9bfa78	armor_ammo_support_drone_light_hd_pristine	kit codename = thin32, armor+helmet pair both hit: (armor|helmet)_<folder>_hd_<pristine|veteran> (confirmed)
 thin32	d3461392	armor_ammo_support_heavy_hd_pristine	kit codename = thin32, armor+helmet pair both hit: (armor|helmet)_<folder>_hd_<pristine|veteran> (confirmed)
 thin32	dae4a744	armor_battle_hardened_medium_hd_pristine	kit codename = thin32, armor+helmet pair both hit: (armor|helmet)_<folder>_hd_<pristine|veteran> (confirmed)
@@ -38461,6 +38528,12 @@ thin32	878d3df8	assisted_reload_lasercannon_wielder	thin32 rule (p<2e-04, 8e+05 
 thin32	e6bc6fc7	assisted_reload_recoilless_loader	game-file string
 thin32	2bb30ac9	assisted_reload_recoilless_wielder	game-file string
 thin32	bcca4d5d	attach_backpack	game-file string
+thin32	c7bba4ea	attach_cobweb	bones file (name stored next to its hash) (confirmed)
+thin32	096a43ed	attach_gun_left_muzzle	bones file (name stored next to its hash) (confirmed)
+thin32	a87c4b25	attach_gun_right_muzzle	bones file (name stored next to its hash) (confirmed)
+thin32	64a7d75d	attach_mag_01	bones file (name stored next to its hash) (confirmed)
+thin32	8cfba8a8	attach_mag_02	bones file (name stored next to its hash) (confirmed)
+thin32	8a4e83ad	attach_mag_03	bones file (name stored next to its hash) (confirmed)
 thin32	b28e596c	attack	game-file string
 thin32	1d33e0e3	attack_breakoff	game-file string
 thin32	ad009ea3	attack_left_windup	game-file string
@@ -38487,6 +38560,13 @@ thin32	2398e2b2	auto_cannon_reload_mag_in	pattern rule
 thin32	a7383f69	auto_cannon_reload_mag_in_assist	pattern rule
 thin32	8962d09c	auto_cannon_reload_mag_in_empty	pattern rule
 thin32	715a9717	autocannon	game-file string
+thin32	2e33c6e7	aux_system_box	bones file (name stored next to its hash) (confirmed)
+thin32	3c53ef53	aux_tank_1	bones file (name stored next to its hash) (confirmed)
+thin32	64b38028	aux_tank_1_translate	bones file (name stored next to its hash) (confirmed)
+thin32	e5c2c47d	aux_tank_2	bones file (name stored next to its hash) (confirmed)
+thin32	d589fcde	aux_tank_2_translate	bones file (name stored next to its hash) (confirmed)
+thin32	7db5f9cf	aux_tank_3	bones file (name stored next to its hash) (confirmed)
+thin32	984134d7	aux_tank_3_translate	bones file (name stored next to its hash) (confirmed)
 thin32	5116f6ad	avatar_acc_no	pattern rule
 thin32	4de5fc2f	avatar_acc_yes	pattern rule
 thin32	6fb535ae	avatar_acceleration	pattern rule
@@ -38591,7 +38671,9 @@ thin32	c815b857	banner_warbond_tank_1	pattern rule
 thin32	b84034ef	banner_warbond_tank_2	pattern rule
 thin32	b24c362e	banner_warbond_trench_1	pattern rule
 thin32	0669be82	banner_warbond_trench_2	pattern rule
+thin32	560a2b4a	barrel_01_pitch	bones file (name stored next to its hash) (confirmed)
 thin32	21b3f3ea	base_buffer_done	thin32 rule (p<2e-04, 8e+05 tried)
+thin32	399549f9	base_collision_adj	bones file (name stored next to its hash) (confirmed)
 thin32	b1f633c5	base_done	word pair from game-file strings
 thin32	f0e0660a	base_end	word pair from game-file strings
 thin32	93a25cb6	base_gas	pattern rule
@@ -38609,6 +38691,14 @@ thin32	e30b389e	beam_dead	pattern rule
 thin32	86556b44	beam_dead_vfx	pattern rule
 thin32	892d0ac1	beam_impact_distance	pattern rule
 thin32	890c997c	beamer	body-part vocabulary guess
+thin32	0fd0ea34	beamer_champion_pack_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	41e7bd7b	beamer_champion_pack_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	ff6c20f0	beamer_champion_pack_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	7222777e	beamer_champion_pack_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	1f8c2f3a	beamer_champion_pack_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	b49a81e7	beamer_champion_pack_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	71d9a3ac	beamer_champion_pack_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	9827a7bc	beamer_champion_pack_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
 thin32	c41a5a75	beat_l_foot	thin32 rule (confirmed)
 thin32	4df6a50f	beat_r_foot	thin32 rule (confirmed)
 thin32	f31d7e35	beer_bottle_01	pattern rule
@@ -38616,7 +38706,28 @@ thin32	dca5961d	belly_light	pattern rule
 thin32	e916924a	big_boom	pattern rule
 thin32	481cfa7d	big_building	pattern rule
 thin32	403f5ca0	big_exhaust	pattern rule
+thin32	5fbcd8ff	bipod_leg_l_01	bones file (name stored next to its hash) (confirmed)
+thin32	c4a8c9d0	bipod_leg_r_01	bones file (name stored next to its hash) (confirmed)
+thin32	6f2c148b	bl_knee_01	bones file (name stored next to its hash) (confirmed)
+thin32	fc573edc	bl_knee_02	bones file (name stored next to its hash) (confirmed)
 thin32	b2c92ae0	black_hole	pattern rule
+thin32	2ae51642	blade_curve_01	bones file (name stored next to its hash) (confirmed)
+thin32	961503ec	blade_curve_02	bones file (name stored next to its hash) (confirmed)
+thin32	85317738	blade_curve_03	bones file (name stored next to its hash) (confirmed)
+thin32	048b4eff	blade_curve_04	bones file (name stored next to its hash) (confirmed)
+thin32	611f4d8b	blade_curve_05	bones file (name stored next to its hash) (confirmed)
+thin32	ea86d210	blade_curve_06	bones file (name stored next to its hash) (confirmed)
+thin32	9df0ebc5	blade_curve_07	bones file (name stored next to its hash) (confirmed)
+thin32	f9ab8c11	blade_curve_08	bones file (name stored next to its hash) (confirmed)
+thin32	50522101	blade_curve_09	bones file (name stored next to its hash) (confirmed)
+thin32	2a54a1d5	blade_curve_10	bones file (name stored next to its hash) (confirmed)
+thin32	cd0ab50e	blade_curve_11	bones file (name stored next to its hash) (confirmed)
+thin32	84a102cc	blade_curve_12	bones file (name stored next to its hash) (confirmed)
+thin32	e1350157	blade_curve_13	bones file (name stored next to its hash) (confirmed)
+thin32	9fc1c277	blade_curve_14	bones file (name stored next to its hash) (confirmed)
+thin32	065c25b2	blade_curve_15	bones file (name stored next to its hash) (confirmed)
+thin32	f4369281	blade_curve_16	bones file (name stored next to its hash) (confirmed)
+thin32	432dc3ec	blade_curve_17	bones file (name stored next to its hash) (confirmed)
 thin32	71eda9c1	bleed	game-file string
 thin32	f92f06d6	bleeding	pattern rule
 thin32	57d7d4bb	bleeding_major_01	pattern rule
@@ -38657,8 +38768,18 @@ thin32	8c6319ec	bomb_run_warning	pattern rule
 thin32	924d58a6	bonnet	body-part vocabulary guess
 thin32	9b115563	boss	game-file string
 thin32	8a474214	boss_back	game-file string
+thin32	a6df7441	boss_extra	bones file (name stored next to its hash) (confirmed)
 thin32	73757f26	boss_head	zone word + side/part affix
+thin32	d5208d66	bottom_extend_01	bones file (name stored next to its hash) (confirmed)
+thin32	db247005	bottom_extend_02	bones file (name stored next to its hash) (confirmed)
+thin32	4e727318	bottom_prong	bones file (name stored next to its hash) (confirmed)
+thin32	74225ee6	bottom_prong_back	bones file (name stored next to its hash) (confirmed)
+thin32	2e02ee4f	bottom_prong_front	bones file (name stored next to its hash) (confirmed)
 thin32	1410f16f	bottom_wing	body-part vocabulary guess
+thin32	5459bbdf	bounding_box_proxy	bones file (name stored next to its hash) (confirmed)
+thin32	71a96497	br_knee_01	bones file (name stored next to its hash) (confirmed)
+thin32	541fae0e	br_knee_02	bones file (name stored next to its hash) (confirmed)
+thin32	6891a026	br_thigh	bones file (name stored next to its hash) (confirmed)
 thin32	45fa1230	brace	game-file string
 thin32	116f0582	brace_enter_done	thin32 rule (p<2e-04, 8e+05 tried)
 thin32	1dc25fbd	brace_exit_done	thin32 rule (p<2e-04, 8e+05 tried)
@@ -38714,7 +38835,25 @@ thin32	797b003f	bullet_10_scale	adjacent-field edit (datalib) (p<9e-08, 400 trie
 thin32	dbe17cf4	bullet_11_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 thin32	b852c74e	bullet_12_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 thin32	374499a7	bullet_13_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+thin32	ed9137f1	bullet_1_projectile_scale	bones file (name stored next to its hash) (confirmed)
+thin32	451f2b0d	bullet_1_scale	bones file (name stored next to its hash) (confirmed)
+thin32	5628e504	bullet_2_projectile_scale	bones file (name stored next to its hash) (confirmed)
+thin32	2398aee7	bullet_2_scale	bones file (name stored next to its hash) (confirmed)
+thin32	5e40b756	bullet_3_projectile_scale	bones file (name stored next to its hash) (confirmed)
+thin32	e16b79a2	bullet_3_scale	bones file (name stored next to its hash) (confirmed)
+thin32	c1380151	bullet_4_projectile_scale	bones file (name stored next to its hash) (confirmed)
+thin32	da9057f5	bullet_4_scale	bones file (name stored next to its hash) (confirmed)
+thin32	d92790fd	bullet_5_projectile_scale	bones file (name stored next to its hash) (confirmed)
+thin32	7dce0876	bullet_5_scale	bones file (name stored next to its hash) (confirmed)
+thin32	2a55b8fa	bullet_6_projectile_scale	bones file (name stored next to its hash) (confirmed)
+thin32	3fb40b75	bullet_6_scale	bones file (name stored next to its hash) (confirmed)
 thin32	3dbafbf2	bullet_crack_attenuator	pattern rule
+thin32	99971250	bullet_scale_1	bones file (name stored next to its hash) (confirmed)
+thin32	3417ea15	bullet_scale_2	bones file (name stored next to its hash) (confirmed)
+thin32	61973ece	bullet_scale_3	bones file (name stored next to its hash) (confirmed)
+thin32	0dc35982	bullet_scale_4	bones file (name stored next to its hash) (confirmed)
+thin32	fc63429a	bullet_scale_5	bones file (name stored next to its hash) (confirmed)
+thin32	dd72e985	bullet_scale_6	bones file (name stored next to its hash) (confirmed)
 thin32	5df2bdc8	bureau_terminal_logo_sign	pattern rule
 thin32	243df9bb	burning_tanks	pattern rule
 thin32	cb31560f	burrow_attack	pattern rule
@@ -38722,7 +38861,88 @@ thin32	31747b20	burrow_peek	pattern rule
 thin32	41d84381	burrowed	pattern rule
 thin32	e0d1a7e6	burrowed_idle	pattern rule
 thin32	ef52f199	butt_lower	body-part vocabulary guess
+thin32	79510eeb	c4_charge_scale	bones file (name stored next to its hash) (confirmed)
+thin32	97db7779	c4_charges	bones file (name stored next to its hash) (confirmed)
+thin32	21e05cbe	c4_charges_backpack	bones file (name stored next to its hash) (confirmed)
+thin32	aab9a29e	c_arm_left_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	d24647e5	c_arm_left_2_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	cf37a478	c_arm_left_2_2_hull	bones file (name stored next to its hash) (confirmed)
+thin32	8bf91d3e	c_arm_left_2_3_hull	bones file (name stored next to its hash) (confirmed)
+thin32	54e15ffe	c_arm_left_3_box	bones file (name stored next to its hash) (confirmed)
+thin32	1c38a4a9	c_arm_left_cell_hull	bones file (name stored next to its hash) (confirmed)
+thin32	95dba5c1	c_arm_right_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	adee3aca	c_arm_right_2_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	f504c964	c_arm_right_cell_hull	bones file (name stored next to its hash) (confirmed)
+thin32	bce8db39	c_back_door_block	bones file (name stored next to its hash) (confirmed)
+thin32	780fcb25	c_back_panel	bones file (name stored next to its hash) (confirmed)
 thin32	2b047266	c_back_weakspot	zone word + side/part affix
+thin32	f7149616	c_basket_0	bones file (name stored next to its hash) (confirmed)
+thin32	77ad5805	c_basket_1	bones file (name stored next to its hash) (confirmed)
+thin32	f3eabbc3	c_basket_lid_0	bones file (name stored next to its hash) (confirmed)
+thin32	2029a6a2	c_basket_lid_1	bones file (name stored next to its hash) (confirmed)
+thin32	1b5b1668	c_basket_weakspot_0	bones file (name stored next to its hash) (confirmed)
+thin32	06af852c	c_basket_weakspot_1	bones file (name stored next to its hash) (confirmed)
+thin32	3177c70d	c_bl_box	bones file (name stored next to its hash) (confirmed)
+thin32	b5c0bbf3	c_body_collision_head	bones file (name stored next to its hash) (confirmed)
+thin32	1f76897c	c_body_collision_spine0	bones file (name stored next to its hash) (confirmed)
+thin32	e95a0efa	c_body_collision_spine2	bones file (name stored next to its hash) (confirmed)
+thin32	40809c6c	c_body_collision_spine4	bones file (name stored next to its hash) (confirmed)
+thin32	c0bc7396	c_boss_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	490fc9e4	c_boss_armor_left_hull	bones file (name stored next to its hash) (confirmed)
+thin32	8565b27a	c_boss_armor_right_hull	bones file (name stored next to its hash) (confirmed)
+thin32	b74c2cf5	c_boss_head_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	9e54ce6d	c_boss_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	b8628ddb	c_boss_roll_front	bones file (name stored next to its hash) (confirmed)
+thin32	8f148b79	c_boss_weakspot_left_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	27288ae3	c_boss_weakspot_right_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	b8edd747	c_bot_vog_large_01	bones file (name stored next to its hash) (confirmed)
+thin32	506fcd37	c_bot_vog_large_02	bones file (name stored next to its hash) (confirmed)
+thin32	d1314393	c_bound_volume	bones file (name stored next to its hash) (confirmed)
+thin32	d3f35e45	c_br_box	bones file (name stored next to its hash) (confirmed)
+thin32	2747d3e0	c_chest_metal	bones file (name stored next to its hash) (confirmed)
+thin32	cd7994bd	c_collar_left_1_sphere	bones file (name stored next to its hash) (confirmed)
+thin32	b042ec81	c_collar_left_2_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	9887156f	c_collar_left_3_sphere	bones file (name stored next to its hash) (confirmed)
+thin32	c482cdd3	c_collar_right_1_sphere	bones file (name stored next to its hash) (confirmed)
+thin32	5b91357c	c_collar_right_2_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	b891e8b2	c_collar_right_3_sphere	bones file (name stored next to its hash) (confirmed)
+thin32	b39bf301	c_cy_freighter_ship_cullingvolume	bones file (name stored next to its hash) (confirmed)
+thin32	31a50bb9	c_cyborg_organic_assembly_site_04	bones file (name stored next to its hash) (confirmed)
+thin32	db709ab5	c_cyborg_organic_assembly_site_12	bones file (name stored next to its hash) (confirmed)
+thin32	fbcada37	c_cyborg_organic_assembly_site_13	bones file (name stored next to its hash) (confirmed)
+thin32	37fd3d9d	c_cyborg_organic_assembly_site_14	bones file (name stored next to its hash) (confirmed)
+thin32	b36616cb	c_cyborg_organic_assembly_site_15	bones file (name stored next to its hash) (confirmed)
+thin32	498c15e7	c_cyborg_organic_assembly_site_16	bones file (name stored next to its hash) (confirmed)
+thin32	ef3b93e9	c_cyborg_organic_assembly_site_17	bones file (name stored next to its hash) (confirmed)
+thin32	a10dedf2	c_cyborg_organic_assembly_site_18	bones file (name stored next to its hash) (confirmed)
+thin32	6c2f62f1	c_cyborg_organic_assembly_site_19	bones file (name stored next to its hash) (confirmed)
+thin32	26e996ce	c_cyborg_organic_assembly_site_20	bones file (name stored next to its hash) (confirmed)
+thin32	31b33902	c_cyborg_organic_assembly_site_21	bones file (name stored next to its hash) (confirmed)
+thin32	8c93987b	c_cyborg_organic_assembly_site_22	bones file (name stored next to its hash) (confirmed)
+thin32	0fd7059a	c_cyborg_organic_assembly_site_23	bones file (name stored next to its hash) (confirmed)
+thin32	7d71b227	c_cyborg_organic_assembly_site_24	bones file (name stored next to its hash) (confirmed)
+thin32	c152e088	c_cyborg_organic_assembly_site_25	bones file (name stored next to its hash) (confirmed)
+thin32	225aeb17	c_cyborg_organic_assembly_site_26	bones file (name stored next to its hash) (confirmed)
+thin32	cfaa3b20	c_cyborg_organic_assembly_site_27	bones file (name stored next to its hash) (confirmed)
+thin32	8ad1d2b8	c_cyborg_organic_assembly_site_28	bones file (name stored next to its hash) (confirmed)
+thin32	2f8d1e41	c_cyborg_organic_assembly_site_29	bones file (name stored next to its hash) (confirmed)
+thin32	823a3996	c_cyborg_organic_assembly_site_30	bones file (name stored next to its hash) (confirmed)
+thin32	26b3fb95	c_cyborg_organic_assembly_site_31	bones file (name stored next to its hash) (confirmed)
+thin32	f003bcce	c_cyborg_organic_assembly_site_32	bones file (name stored next to its hash) (confirmed)
+thin32	b5444e2e	c_door_damage1	bones file (name stored next to its hash) (confirmed)
+thin32	ce9b979d	c_door_damage2	bones file (name stored next to its hash) (confirmed)
+thin32	ae981168	c_fl_box	bones file (name stored next to its hash) (confirmed)
+thin32	ca70b87e	c_fr_box	bones file (name stored next to its hash) (confirmed)
+thin32	f687076f	c_fuel_tank	bones file (name stored next to its hash) (confirmed)
+thin32	1435c433	c_hand_left_left_finger_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	8923ab54	c_hand_left_left_finger_2_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	1b53c0e3	c_hand_left_right_finger_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	22158e1a	c_hand_left_right_finger_2_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	a73a805a	c_hand_left_thumb_left_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	3b3c5858	c_hand_left_thumb_left_2_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	2f86bbeb	c_hand_left_thumb_right_1_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	a291e0ff	c_hand_left_thumb_right_2_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	26d7a027	c_head_metal	bones file (name stored next to its hash) (confirmed)
 thin32	f9039e67	c_hex_01	body-part vocabulary guess
 thin32	e653acb7	c_hex_02	body-part vocabulary guess
 thin32	fd3d6afa	c_hex_03	body-part vocabulary guess
@@ -38741,16 +38961,151 @@ thin32	41985a57	c_hex_16	body-part vocabulary guess
 thin32	1fd87731	c_hex_17	body-part vocabulary guess
 thin32	3312c913	c_hex_18	body-part vocabulary guess
 thin32	21a27dfa	c_hex_19	body-part vocabulary guess
+thin32	753f2179	c_hip_back_capsule	bones file (name stored next to its hash) (confirmed)
+thin32	670475f6	c_hull1_left	bones file (name stored next to its hash) (confirmed)
+thin32	765b0932	c_hull1_right	bones file (name stored next to its hash) (confirmed)
+thin32	bbc6fe43	c_hull27	bones file (name stored next to its hash) (confirmed)
+thin32	fe9a674c	c_hull28	bones file (name stored next to its hash) (confirmed)
+thin32	7a4dce48	c_hull29	bones file (name stored next to its hash) (confirmed)
+thin32	b6cde35f	c_hull30	bones file (name stored next to its hash) (confirmed)
+thin32	7c364c50	c_hull31	bones file (name stored next to its hash) (confirmed)
+thin32	70041628	c_hull32	bones file (name stored next to its hash) (confirmed)
+thin32	a3158135	c_hull33	bones file (name stored next to its hash) (confirmed)
+thin32	842415da	c_hull34	bones file (name stored next to its hash) (confirmed)
+thin32	7f58df38	c_hull35	bones file (name stored next to its hash) (confirmed)
+thin32	a121553d	c_hull36	bones file (name stored next to its hash) (confirmed)
+thin32	1fc12ca8	c_hull37	bones file (name stored next to its hash) (confirmed)
+thin32	baf511bc	c_hull38	bones file (name stored next to its hash) (confirmed)
+thin32	82bf17c4	c_hull39	bones file (name stored next to its hash) (confirmed)
+thin32	1e2de194	c_hull40	bones file (name stored next to its hash) (confirmed)
+thin32	2ec3d85e	c_hull_01	bones file (name stored next to its hash) (confirmed)
+thin32	aa6b7400	c_hull_02	bones file (name stored next to its hash) (confirmed)
+thin32	91638db4	c_hull_bottom_front_left	bones file (name stored next to its hash) (confirmed)
+thin32	98a466e7	c_hull_bottom_front_right	bones file (name stored next to its hash) (confirmed)
+thin32	57396621	c_hull_bottom_left	bones file (name stored next to its hash) (confirmed)
+thin32	95220975	c_hull_bottom_right	bones file (name stored next to its hash) (confirmed)
+thin32	985fc05e	c_hull_extras	bones file (name stored next to its hash) (confirmed)
+thin32	cd29c88e	c_icbm_base_cutter	bones file (name stored next to its hash) (confirmed)
+thin32	7f9ace83	c_icbm_grating_floor_01	bones file (name stored next to its hash) (confirmed)
+thin32	036f67b0	c_icbm_lock_01	bones file (name stored next to its hash) (confirmed)
+thin32	0e03b97a	c_icbm_lock_02	bones file (name stored next to its hash) (confirmed)
+thin32	3c32b386	c_icbm_lock_03	bones file (name stored next to its hash) (confirmed)
+thin32	9f33f053	c_icbm_lock_04	bones file (name stored next to its hash) (confirmed)
+thin32	0a117a37	c_inner_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	28a784f8	c_inner_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	f8ef7a84	c_inside_ring_01	bones file (name stored next to its hash) (confirmed)
+thin32	21d0de64	c_l_foot_metal	bones file (name stored next to its hash) (confirmed)
+thin32	7d4b916b	c_l_forearm_metal	bones file (name stored next to its hash) (confirmed)
+thin32	a006a19a	c_l_hand_metal	bones file (name stored next to its hash) (confirmed)
+thin32	65f99ad8	c_l_head	bones file (name stored next to its hash) (confirmed)
+thin32	07603ad7	c_l_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	09d34b59	c_l_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	d701886a	c_l_knee_metal	bones file (name stored next to its hash) (confirmed)
+thin32	ac6301ad	c_l_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	75983af3	c_l_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	afb09451	c_l_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	6e42f9ae	c_l_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	f5aec9f5	c_l_pincer0	bones file (name stored next to its hash) (confirmed)
+thin32	035cbfb9	c_l_pincer1	bones file (name stored next to its hash) (confirmed)
+thin32	625b05bb	c_l_pincer2	bones file (name stored next to its hash) (confirmed)
+thin32	3e386f22	c_l_thigh_metal	bones file (name stored next to its hash) (confirmed)
 thin32	a7b1b135	c_landing	pattern rule
+thin32	640c7900	c_left_back_track_bar	bones file (name stored next to its hash) (confirmed)
+thin32	76a151fa	c_left_back_track_knee	bones file (name stored next to its hash) (confirmed)
+thin32	70d97277	c_left_back_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	54221db6	c_left_front_block	bones file (name stored next to its hash) (confirmed)
+thin32	192a5fc0	c_left_front_track_bar	bones file (name stored next to its hash) (confirmed)
+thin32	f69836a2	c_left_front_track_knee	bones file (name stored next to its hash) (confirmed)
+thin32	c004f804	c_left_front_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	83a87c14	c_left_head_flap	bones file (name stored next to its hash) (confirmed)
+thin32	b1abad0e	c_left_side_panel	bones file (name stored next to its hash) (confirmed)
+thin32	1bba0852	c_left_top_block	bones file (name stored next to its hash) (confirmed)
+thin32	fef4707c	c_leg4	bones file (name stored next to its hash) (confirmed)
+thin32	0f7d07ca	c_leg6	bones file (name stored next to its hash) (confirmed)
+thin32	2eb3581c	c_leg8	bones file (name stored next to its hash) (confirmed)
+thin32	67aa48b1	c_leg_back_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	969b5f44	c_leg_back_3_hull	bones file (name stored next to its hash) (confirmed)
+thin32	8d599a67	c_leg_left_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	f4511061	c_leg_left_3_hull	bones file (name stored next to its hash) (confirmed)
+thin32	2da17b0d	c_leg_right_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	b828b32f	c_leg_right_3_hull	bones file (name stored next to its hash) (confirmed)
+thin32	b9b36ac3	c_lid_1_navmesh	bones file (name stored next to its hash) (confirmed)
+thin32	6324f24c	c_lid_2_navmesh	bones file (name stored next to its hash) (confirmed)
+thin32	024c7aca	c_lid_3_navmesh	bones file (name stored next to its hash) (confirmed)
+thin32	012dca2a	c_lid_4_navmesh	bones file (name stored next to its hash) (confirmed)
+thin32	37f616b4	c_lid_dynamic_cutter	bones file (name stored next to its hash) (confirmed)
+thin32	28f16cd1	c_lid_dynamic_cutter_02	bones file (name stored next to its hash) (confirmed)
+thin32	911bcb35	c_lower_crown0	bones file (name stored next to its hash) (confirmed)
+thin32	e00d559b	c_middle_wing_left1	bones file (name stored next to its hash) (confirmed)
+thin32	47f52013	c_middle_wing_left2	bones file (name stored next to its hash) (confirmed)
+thin32	cc817e77	c_middle_wing_right1	bones file (name stored next to its hash) (confirmed)
+thin32	5ed5a904	c_middle_wing_right2	bones file (name stored next to its hash) (confirmed)
+thin32	931f5145	c_neck_metal	bones file (name stored next to its hash) (confirmed)
 thin32	419a0d41	c_occlusion_slice_03	pattern rule
+thin32	b59dbacb	c_pelvis_metal	bones file (name stored next to its hash) (confirmed)
+thin32	1e24e9e1	c_player_01	bones file (name stored next to its hash) (confirmed)
+thin32	574f2559	c_player_blocker_1	bones file (name stored next to its hash) (confirmed)
+thin32	2d37d8a3	c_player_blocker_2	bones file (name stored next to its hash) (confirmed)
+thin32	743c9892	c_r_foot_metal	bones file (name stored next to its hash) (confirmed)
+thin32	fcab1e98	c_r_forearm_metal	bones file (name stored next to its hash) (confirmed)
+thin32	af508119	c_r_head	bones file (name stored next to its hash) (confirmed)
+thin32	d91bfe21	c_r_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	727eb65f	c_r_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	e5f8de35	c_r_knee_metal	bones file (name stored next to its hash) (confirmed)
+thin32	051da162	c_r_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	e02b2966	c_r_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	7331fb6b	c_r_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	be90631c	c_r_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	e008732f	c_r_pincer0	bones file (name stored next to its hash) (confirmed)
+thin32	0a8bf205	c_r_pincer1	bones file (name stored next to its hash) (confirmed)
+thin32	0d9edbc9	c_r_pincer2	bones file (name stored next to its hash) (confirmed)
+thin32	f2312efd	c_r_thigh_metal	bones file (name stored next to its hash) (confirmed)
+thin32	d691236b	c_rbot_factory_line_02	bones file (name stored next to its hash) (confirmed)
+thin32	12405733	c_right_back_track_bar	bones file (name stored next to its hash) (confirmed)
+thin32	178dd05f	c_right_back_track_knee	bones file (name stored next to its hash) (confirmed)
+thin32	105f12e0	c_right_back_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	8709f332	c_right_front_block	bones file (name stored next to its hash) (confirmed)
+thin32	796c1669	c_right_front_track_bar	bones file (name stored next to its hash) (confirmed)
+thin32	115ff032	c_right_front_track_knee	bones file (name stored next to its hash) (confirmed)
+thin32	11758975	c_right_front_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	ea2cdc68	c_right_head_flap	bones file (name stored next to its hash) (confirmed)
+thin32	29087f04	c_right_side_panel	bones file (name stored next to its hash) (confirmed)
+thin32	89d22707	c_right_top_block	bones file (name stored next to its hash) (confirmed)
 thin32	ef0e9214	c_rock_debris_01	pattern rule
+thin32	b05b4f75	c_seat_1_weakspot_sphere	bones file (name stored next to its hash) (confirmed)
+thin32	89fa04e8	c_shield_node_1_hull	bones file (name stored next to its hash) (confirmed)
+thin32	6f3c16b9	c_shield_node_2_hull	bones file (name stored next to its hash) (confirmed)
+thin32	73234aa7	c_shield_node_3_hull	bones file (name stored next to its hash) (confirmed)
+thin32	7aff501e	c_spine0_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	f4538d00	c_spine0_roll_front	bones file (name stored next to its hash) (confirmed)
+thin32	1929ee50	c_spine1_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	d8726392	c_spine1_roll_front	bones file (name stored next to its hash) (confirmed)
+thin32	f344fd3f	c_spine2_metal	bones file (name stored next to its hash) (confirmed)
+thin32	a2027047	c_spine2_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	3f99e862	c_spine2_roll_front	bones file (name stored next to its hash) (confirmed)
+thin32	e3baf403	c_spine3_metal	bones file (name stored next to its hash) (confirmed)
+thin32	53df31c3	c_spine3_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	a0b23352	c_spine3_roll_front	bones file (name stored next to its hash) (confirmed)
+thin32	f6713f0c	c_spine4_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	3c936e2b	c_spine4_roll_front	bones file (name stored next to its hash) (confirmed)
 thin32	8668a205	c_spine5	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+thin32	1988e178	c_spine5_roll_back	bones file (name stored next to its hash) (confirmed)
+thin32	5a10d372	c_spine5_roll_front	bones file (name stored next to its hash) (confirmed)
+thin32	bc01b5fd	c_spine_plate_1	bones file (name stored next to its hash) (confirmed)
+thin32	312d55bb	c_spine_plate_2	bones file (name stored next to its hash) (confirmed)
+thin32	573a0652	c_spine_plate_3	bones file (name stored next to its hash) (confirmed)
+thin32	20fe5d14	c_supply_rack	bones file (name stored next to its hash) (confirmed)
+thin32	1bd79ccc	c_tower_01	bones file (name stored next to its hash) (confirmed)
+thin32	32ea383a	c_triggervolume	bones file (name stored next to its hash) (confirmed)
+thin32	45871fc1	c_upper_crown0	bones file (name stored next to its hash) (confirmed)
+thin32	a8196ea4	c_vest_metal	bones file (name stored next to its hash) (confirmed)
 thin32	15428a1e	call_over	word pair from game-file strings
 thin32	16e7e8f8	camera_flash	pattern rule
 thin32	4b2839f6	cannon_left_damaged	pattern rule
 thin32	e64e2c65	cannon_left_dead	pattern rule
 thin32	b23f9b6b	cannon_right_damaged	pattern rule
 thin32	bc7fe96d	cannon_right_dead	pattern rule
+thin32	e29c7a4a	cannon_tip	bones file (name stored next to its hash) (confirmed)
 thin32	70bdc003	canopy	body-part vocabulary guess
 thin32	9216a51a	cape_18_name	kit display-name keys: thin32 of <set id>_name (cape_NN, armorset_<codename>)
 thin32	1454cd4f	cape_19_name	kit display-name keys: thin32 of <set id>_name (cape_NN, armorset_<codename>)
@@ -38841,6 +39196,10 @@ thin32	b3401dad	carry_grenade_embers	pattern rule
 thin32	e7988456	cave	pattern rule
 thin32	00d33624	cave_rocks	pattern rule
 thin32	aa6045cc	cave_stalagmites_large_gloom_growth	pattern rule
+thin32	8361d246	cent_antena_1	bones file (name stored next to its hash) (confirmed)
+thin32	a60ce13b	cent_antena_2	bones file (name stored next to its hash) (confirmed)
+thin32	58489ac2	cent_antena_3	bones file (name stored next to its hash) (confirmed)
+thin32	eac23622	cent_antena_4	bones file (name stored next to its hash) (confirmed)
 thin32	38f8623e	center_steam	pattern rule
 thin32	485e4434	central_core_drill_alarm	pattern rule
 thin32	393865a6	central_core_drill_gravel_loop	pattern rule
@@ -38892,6 +39251,9 @@ thin32	f7f56fe6	charge_amount	pattern rule
 thin32	29a2fb96	charge_end	word pair from game-file strings
 thin32	1cb3201a	charge_hit	word pair from game-file strings
 thin32	86eec6b5	charge_left	pattern rule
+thin32	4e513c1f	charge_lever_01	bones file (name stored next to its hash) (confirmed)
+thin32	c33b3a29	charge_lever_02	bones file (name stored next to its hash) (confirmed)
+thin32	64039303	charge_lever_base	bones file (name stored next to its hash) (confirmed)
 thin32	67ee31a9	charge_rate	word pair from game-file strings
 thin32	5cec88b6	charge_right	pattern rule
 thin32	248586f9	charge_start_1	pattern rule
@@ -38900,6 +39262,19 @@ thin32	8dce45c0	charge_up	pattern rule
 thin32	ba51df68	charger_enter_done	thin32 rule (p<2e-04, 1e+06 tried)
 thin32	57caf71c	chargeup_left	pattern rule
 thin32	83b43489	chargeup_right	pattern rule
+thin32	e1bbde86	charging_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	2d1a3108	charging_arm_1_extender	bones file (name stored next to its hash) (confirmed)
+thin32	6d11d578	charging_arm_1_lock	bones file (name stored next to its hash) (confirmed)
+thin32	babb98d3	charging_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	d68d3e7d	charging_arm_2_extender	bones file (name stored next to its hash) (confirmed)
+thin32	e7eb4342	charging_arm_2_lock	bones file (name stored next to its hash) (confirmed)
+thin32	219645f9	charging_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	ee33c788	charging_arm_3_extender	bones file (name stored next to its hash) (confirmed)
+thin32	12004f9d	charging_arm_3_lock	bones file (name stored next to its hash) (confirmed)
+thin32	3f286d2d	charging_arm_4	bones file (name stored next to its hash) (confirmed)
+thin32	282b3bfa	charging_arm_4_extender	bones file (name stored next to its hash) (confirmed)
+thin32	6dab860f	charging_arm_4_lock	bones file (name stored next to its hash) (confirmed)
+thin32	312a48ca	charging_pin	bones file (name stored next to its hash) (confirmed)
 thin32	45a01cbd	chem_trooper_set	pattern rule
 thin32	37ef0820	chest	game-file string
 thin32	49bad379	chest_left	body-part vocabulary guess
@@ -39159,6 +39534,7 @@ thin32	0b806f7a	cutscene_tutorial_intro_01	thin32 rule (p<2e-04, 9e+05 tried)
 thin32	02ee0600	cutscene_tutorial_outro_01	thin32 rule (p<2e-04, 9e+05 tried)
 thin32	19ecb803	cutscene_variation	pattern rule
 thin32	5c3cfb59	cutscene_variation_hellpod_launch	pattern rule
+thin32	2c581f45	cy_freighter_space_battle	bones file (name stored next to its hash) (confirmed)
 thin32	d523c6d4	cy_mining_drill	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	b5968d19	cy_orbital_cannon_base_01	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	c0cbdc4e	cyborg_elite	pattern rule
@@ -39171,6 +39547,7 @@ thin32	8d683c88	cycle	game-file string
 thin32	22827f89	cycle_bolt_action_rifle_simo	event name confirmed by a 64-bit state/animation hit
 thin32	db265647	cyclingtime	pattern rule
 thin32	bd58c007	cylinder_rewind	game-file string
+thin32	f8318257	damagables	bones file (name stored next to its hash) (confirmed)
 thin32	77404c4b	damage_01	pattern rule
 thin32	7f8cde4b	damage_02	pattern rule
 thin32	6584f9dc	damage_03	pattern rule
@@ -39338,6 +39715,18 @@ thin32	cb8db491	destr_spore_light	pattern rule
 thin32	c9c61159	destr_table_small_impact	pattern rule
 thin32	42f29da2	destroyed	game-file string
 thin32	c43b74f0	destroyed_done	word pair from game-file strings
+thin32	464eb652	destroyer_guns	bones file (name stored next to its hash) (confirmed)
+thin32	b5d877fa	destroyer_guns_lvl_0	bones file (name stored next to its hash) (confirmed)
+thin32	dda15a63	destroyer_guns_lvl_1_left	bones file (name stored next to its hash) (confirmed)
+thin32	0c160b6c	destroyer_guns_lvl_1_right	bones file (name stored next to its hash) (confirmed)
+thin32	92155bb8	destroyer_guns_lvl_2_left	bones file (name stored next to its hash) (confirmed)
+thin32	26405ab2	destroyer_guns_lvl_2_right	bones file (name stored next to its hash) (confirmed)
+thin32	d7b9aaba	destroyer_guns_lvl_3_left	bones file (name stored next to its hash) (confirmed)
+thin32	c06b3b10	destroyer_guns_lvl_3_right	bones file (name stored next to its hash) (confirmed)
+thin32	892e4545	destroyer_guns_lvl_4	bones file (name stored next to its hash) (confirmed)
+thin32	9614350a	destroyer_guns_lvl_5	bones file (name stored next to its hash) (confirmed)
+thin32	a0c9b693	destroyer_guns_lvl_6_left	bones file (name stored next to its hash) (confirmed)
+thin32	1057f149	destroyer_guns_lvl_6_right	bones file (name stored next to its hash) (confirmed)
 thin32	d14f10b8	destroyer_stratagem_fire	pattern rule
 thin32	388ba672	destroyer_stratagem_fire_stop	pattern rule
 thin32	77185515	destruction	pattern rule
@@ -39377,6 +39766,7 @@ thin32	80e91101	drill_muzzle	pattern rule
 thin32	3b2dd075	drill_oil	pattern rule
 thin32	cd17b9bd	drill_overheat_cooldown	pattern rule
 thin32	9bb13a0b	drilling	game-file string
+thin32	089b3350	driver_hatch_handle	bones file (name stored next to its hash) (confirmed)
 thin32	7c409924	drone_flamethrower_fire_loop_play	pattern rule
 thin32	ebc28c36	drone_flamethrower_fire_loop_stop	pattern rule
 thin32	ab0390ed	drone_flamethrower_spray_init	pattern rule
@@ -40910,7 +41300,9 @@ thin32	42f7a5cb	federation_set	pattern rule
 thin32	6e72f493	federation_variant_01	pattern rule
 thin32	6d682f79	federation_variant_set	pattern rule
 thin32	cb9acd86	feed	game-file string
+thin32	e90b0925	feed_bullet_scale	bones file (name stored next to its hash) (confirmed)
 thin32	7807cdcb	feeding	game-file string
+thin32	5605f3ed	feedlift	bones file (name stored next to its hash) (confirmed)
 thin32	6a32ab92	female_civilian_corpse_01	pattern rule
 thin32	52e6c278	female_industrial_corpse_01	pattern rule
 thin32	3a20063d	fin_front	word pair from game-file strings
@@ -40938,6 +41330,8 @@ thin32	208212ec	fire_stim_pistol	thin32 rule (p<4e-04, 1.6e+06 tried)
 thin32	c1138de4	fire_stop	game-file string
 thin32	918c0ec9	fire_turret_done	thin32 rule (p<4e-04, 1.6e+06 tried)
 thin32	8e061ab8	fire_vfx	pattern rule
+thin32	a6585cd3	fl_knee_01	bones file (name stored next to its hash) (confirmed)
+thin32	3523339d	fl_knee_02	bones file (name stored next to its hash) (confirmed)
 thin32	0eb888b7	flame	pattern rule
 thin32	6bbbded7	flamethrower	game-file string
 thin32	d1e7c469	flare	pattern rule
@@ -40948,8 +41342,32 @@ thin32	71853bec	fly	game-file string
 thin32	4f20d0a1	flying	game-file string
 thin32	bd8bfbfe	foliage	pattern rule
 thin32	6b7a2238	foliage_exit_done	thin32 rule (p<2e-04, 8e+05 tried)
+thin32	70cf0fda	foot_back_toe_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	cd6e1b49	foot_back_toe_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	6357d1c5	foot_back_toe_left_front_1	bones file (name stored next to its hash) (confirmed)
+thin32	d42d2289	foot_back_toe_left_front_2	bones file (name stored next to its hash) (confirmed)
+thin32	4c6dd2a6	foot_back_toe_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	9487c0b7	foot_back_toe_right_2	bones file (name stored next to its hash) (confirmed)
+thin32	aa160611	foot_back_toe_right_front_1	bones file (name stored next to its hash) (confirmed)
+thin32	8f85eb06	foot_back_toe_right_front_2	bones file (name stored next to its hash) (confirmed)
 thin32	d3c62779	foot_l_fakeIK	game-file string
+thin32	9e65f81d	foot_left_toe_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	d21e09d1	foot_left_toe_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	430be5cf	foot_left_toe_left_front_1	bones file (name stored next to its hash) (confirmed)
+thin32	be9f0996	foot_left_toe_left_front_2	bones file (name stored next to its hash) (confirmed)
+thin32	129b34d5	foot_left_toe_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	c7085f84	foot_left_toe_right_2	bones file (name stored next to its hash) (confirmed)
+thin32	8a569004	foot_left_toe_right_front_1	bones file (name stored next to its hash) (confirmed)
+thin32	800374a6	foot_left_toe_right_front_2	bones file (name stored next to its hash) (confirmed)
 thin32	3af8aa70	foot_r_fakeIK	game-file string
+thin32	030510c5	foot_right_toe_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	5131d87b	foot_right_toe_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	e95f5ff7	foot_right_toe_left_front_1	bones file (name stored next to its hash) (confirmed)
+thin32	aadd52a3	foot_right_toe_left_front_2	bones file (name stored next to its hash) (confirmed)
+thin32	9487bfb5	foot_right_toe_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	6baf28b2	foot_right_toe_right_2	bones file (name stored next to its hash) (confirmed)
+thin32	529730ce	foot_right_toe_right_front_1	bones file (name stored next to its hash) (confirmed)
+thin32	e4482241	foot_right_toe_right_front_2	bones file (name stored next to its hash) (confirmed)
 thin32	d02b2b72	footstep	game-file string
 thin32	1ac9b11b	force_pull_vfx	pattern rule
 thin32	9b7ac70a	force_run	word pair from game-file strings
@@ -40970,6 +41388,9 @@ thin32	446836bf	forest_tree_01_tiling_bark_02_Mat4	thin32 rule (p<2e-05, 1e+05 t
 thin32	6c9f4f06	forest_vista_generic_01	pattern rule
 thin32	0c9a3b6f	forward_slip_velocity	pattern rule
 thin32	68dec9d2	found_target	word pair from game-file strings
+thin32	d0db16a9	fr_knee_01	bones file (name stored next to its hash) (confirmed)
+thin32	75e05d03	fr_knee_02	bones file (name stored next to its hash) (confirmed)
+thin32	90d91d27	fr_thigh	bones file (name stored next to its hash) (confirmed)
 thin32	b366ad1c	free_willy_burrowed_high	game-file string
 thin32	e775455c	free_willy_burrowed_low	game-file string
 thin32	60d7ee14	free_willy_emerged	game-file string
@@ -40977,6 +41398,8 @@ thin32	65fe36dc	front	game-file string
 thin32	3c74707e	front_armor	word pair from game-file strings
 thin32	54eb633f	front_body	game-file string
 thin32	636447b3	front_fx	pattern rule
+thin32	6a1116f0	front_grip_hinge_01	bones file (name stored next to its hash) (confirmed)
+thin32	30abddee	front_grip_hinge_02	bones file (name stored next to its hash) (confirmed)
 thin32	a4066517	front_handle	game-file string
 thin32	a1af2723	front_left_landed	pattern rule
 thin32	6f790fd8	front_left_thruster	body-part vocabulary guess
@@ -41157,7 +41580,18 @@ thin32	9df68327	fx_vent	pattern rule
 thin32	3e087491	fx_vent_explode	pattern rule
 thin32	4b9563c2	fx_warning_flash	pattern rule
 thin32	984fbeee	fx_wounded	pattern rule
+thin32	eb39116a	g__sniper_rifle_duo_backpack	bones file (name stored next to its hash) (confirmed)
+thin32	6537c863	g__sniper_rifle_duo_backpack_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	dff1dd21	g__sniper_rifle_duo_backpack_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	b48711bc	g__sniper_rifle_duo_backpack_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	0cb39fa4	g__sniper_rifle_duo_backpack_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	ffe8bee2	g__sniper_rifle_duo_backpack_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	aad5763c	g__sniper_rifle_duo_backpack_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	bb62182d	g__sniper_rifle_duo_backpack_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	9f26471c	g__sniper_rifle_duo_backpack_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
 thin32	69299d5d	g_admiral_marker_standing	pattern rule
+thin32	430b99a5	g_assault_rifle_risk_magazine_standard_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	a94a089d	g_backscreen	bones file (name stored next to its hash) (confirmed)
 thin32	aaf56825	g_battery_carry_2h	pattern rule
 thin32	56d96420	g_battery_carry_2h_LOD1	pattern rule
 thin32	18589f05	g_battery_carry_2h_LOD2	pattern rule
@@ -41167,8 +41601,30 @@ thin32	5ed4a9f8	g_beer_bottle_01	pattern rule
 thin32	adc6f256	g_beer_bottle_01_LOD1	pattern rule
 thin32	02af1977	g_beer_bottle_01_LOD2	pattern rule
 thin32	952887cd	g_beer_bottle_01_shadow	pattern rule
+thin32	4a997934	g_body_shadow1	bones file (name stored next to its hash) (confirmed)
+thin32	28b8b950	g_body_shadow_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	95b76641	g_body_shadow_LOD5	bones file (name stored next to its hash) (confirmed)
+thin32	32b19b91	g_body_shadow_LOD6	bones file (name stored next to its hash) (confirmed)
 thin32	4774502f	g_bomb_500kg_shadow	pattern rule
 thin32	d202bad0	g_bureau_terminal_logo_sign	pattern rule
+thin32	e91252ba	g_c4_charges	bones file (name stored next to its hash) (confirmed)
+thin32	32985cca	g_c4_charges_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	7db847d8	g_c4_charges_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	e6df3b69	g_c4_charges_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	66ae5e4d	g_c4_charges_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	2f3ff5dc	g_c4_charges_backpack	bones file (name stored next to its hash) (confirmed)
+thin32	65f7bab9	g_c4_charges_backpack_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	2b338f9b	g_c4_charges_backpack_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	c9cee06f	g_c4_charges_backpack_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	fad1472e	g_c4_charges_backpack_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	83103290	g_c4_charges_backpack_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	e31d9ccd	g_c4_charges_backpack_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	d78d9fa5	g_c4_charges_backpack_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	9cfb2b9b	g_c4_charges_backpack_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	6c623806	g_c4_charges_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	15036f8d	g_c4_charges_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	367d13b5	g_c4_charges_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	442bdf62	g_c4_charges_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
 thin32	1e6006a9	g_cache_box_gold	pattern rule
 thin32	e9c918d6	g_cache_box_gold_LOD1	pattern rule
 thin32	fb45ddf8	g_cache_box_gold_LOD2	pattern rule
@@ -41186,6 +41642,11 @@ thin32	29f759a4	g_crossbow_magazine_explosive_LOD2	pattern rule
 thin32	5347a9c7	g_crossbow_magazine_explosive_shadow	pattern rule
 thin32	f4831d23	g_crossbow_magazine_explosive_shadow_LOD1	pattern rule
 thin32	91ddf605	g_culling_mesh	pattern rule
+thin32	78676ec2	g_cyborg_space_freighter_ship_small_01	bones file (name stored next to its hash) (confirmed)
+thin32	4a5d446a	g_cyborg_spawner_jammer_damaged_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	7119d651	g_cyborg_spawner_jammer_damaged_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	e6578fd2	g_cyborg_spawner_jammer_damaged_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	85e5fd87	g_cyborg_spawner_jammer_damaged_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
 thin32	e7656c55	g_duo_sniper_scope	pattern rule
 thin32	2df8e114	g_duo_sniper_scope_LOD1	pattern rule
 thin32	00c3ccc5	g_duo_sniper_scope_shadow	pattern rule
@@ -41204,9 +41665,26 @@ thin32	aaf3b255	g_hologram_bug_swarm	pattern rule
 thin32	28eeb7ce	g_hologram_democracy_station	pattern rule
 thin32	7dc3e132	g_hologram_sphere_backdrop	pattern rule
 thin32	01c43c80	g_hornet_pistol_projectile	pattern rule
+thin32	cd42b70c	g_icbm_grating_floor_01	bones file (name stored next to its hash) (confirmed)
+thin32	9536f8a3	g_icbm_grating_floor_01_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	c12b510a	g_icbm_grating_floor_01_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	05e6629c	g_icbm_grating_floor_01_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	38ddb970	g_icbm_grating_floor_01_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	5d0d161c	g_icbm_grating_floor_01_LOD5	bones file (name stored next to its hash) (confirmed)
+thin32	5194aacd	g_icbm_small_lights_01	bones file (name stored next to its hash) (confirmed)
+thin32	0a46ee25	g_icbm_small_lights_01_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	d4be2150	g_icbm_small_lights_01_LOD2	bones file (name stored next to its hash) (confirmed)
 thin32	fce31609	g_icicle_tiny_02	pattern rule
 thin32	e7ab7438	g_icicle_tiny_02_LOD1	pattern rule
 thin32	934e899d	g_icicle_tiny_02_LOD2	pattern rule
+thin32	ed606754	g_il_encounter_ship_invasion	bones file (name stored next to its hash) (confirmed)
+thin32	1bcedee7	g_inside_ring_01	bones file (name stored next to its hash) (confirmed)
+thin32	fff47148	g_inside_ring_01_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	88b24791	g_inside_ring_01_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	034ddaf6	g_inside_ring_01_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	d3761f92	g_inside_ring_01_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	d22baf2a	g_inside_ring_01_LOD5	bones file (name stored next to its hash) (confirmed)
+thin32	09b11f4a	g_jumping_mine_shadow	bones file (name stored next to its hash) (confirmed)
 thin32	fab89caf	g_l_engine_wreck	pattern rule
 thin32	dc6e5856	g_leg_l_female	pattern rule
 thin32	fd82a1cc	g_leg_l_female_LOD1	pattern rule
@@ -41239,6 +41717,10 @@ thin32	559ac318	g_magazine_heatsink_laser_smg_blaster_fastcooldown	pattern rule
 thin32	8883ecde	g_magazine_heatsink_laser_smg_blaster_fastcooldown_LOD1	pattern rule
 thin32	3c581280	g_magazine_heatsink_laser_smg_blaster_fastcooldown_LOD2	pattern rule
 thin32	36de90b8	g_magazine_heatsink_laser_smg_blaster_fastcooldown_shadow	pattern rule
+thin32	cc17e129	g_magazine_heatsink_laser_smg_blaster_standard	bones file (name stored next to its hash) (confirmed)
+thin32	f737704f	g_magazine_heatsink_laser_smg_blaster_standard_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	1744413b	g_magazine_heatsink_laser_smg_blaster_standard_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	4cf25941	g_magazine_heatsink_laser_smg_blaster_standard_shadow	bones file (name stored next to its hash) (confirmed)
 thin32	7423e956	g_map_bug_egg_01	pattern rule
 thin32	c29f4d33	g_map_bug_pillar_huge	pattern rule
 thin32	d7e25e8f	g_map_bug_pillar_large	pattern rule
@@ -41254,10 +41736,14 @@ thin32	3ff085d8	g_map_rock_01	pattern rule
 thin32	ce0fbc95	g_map_rock_02	pattern rule
 thin32	ad4a4991	g_map_rock_03	pattern rule
 thin32	35add963	g_map_savanna_tree_01	pattern rule
+thin32	778f62a3	g_mini_missile_LOD4	bones file (name stored next to its hash) (confirmed)
 thin32	2371abcb	g_mission_screen_01	pattern rule
 thin32	33058023	g_neutral_vista_volcano_01	pattern rule
 thin32	55230136	g_oasis_vista_mountains_02	pattern rule
 thin32	46e86c8c	g_oasis_vista_mountains_03	pattern rule
+thin32	a18de60f	g_optics_ironsight_long_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	5818e400	g_optics_lowpower_scope_legacy_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	5e6dbf22	g_playground_playhouse_shadow	bones file (name stored next to its hash) (confirmed)
 thin32	46063648	g_r_engine_wreck	pattern rule
 thin32	4a6aeb0b	g_rifle_5mm_scattered_01	pattern rule
 thin32	2b31b810	g_rifle_short_8mm	pattern rule
@@ -41306,6 +41792,18 @@ thin32	9a48758f	g_statue_broken_04_LOD2	pattern rule
 thin32	fbdf1277	g_statue_broken_04_LOD3	pattern rule
 thin32	58d5e186	g_statue_broken_04_shadow	pattern rule
 thin32	1b445580	g_statue_broken_04_shadow_LOD1	pattern rule
+thin32	2b2765fc	g_tank_cannon_01	bones file (name stored next to its hash) (confirmed)
+thin32	12e88158	g_tank_cannon_damaged	bones file (name stored next to its hash) (confirmed)
+thin32	5128ae58	g_tank_storm_guided_missile_silo	bones file (name stored next to its hash) (confirmed)
+thin32	6574dfa2	g_tank_storm_guided_missile_silo_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	244941e0	g_tank_storm_guided_missile_silo_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	120c2493	g_tank_storm_guided_missile_silo_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	facaa396	g_tank_storm_guided_missile_silo_LOD4	bones file (name stored next to its hash) (confirmed)
+thin32	fe549dba	g_tank_storm_guided_missile_silo_shadow	bones file (name stored next to its hash) (confirmed)
+thin32	1247ecd7	g_tank_storm_guided_missile_silo_shadow_LOD1	bones file (name stored next to its hash) (confirmed)
+thin32	ca650e78	g_tank_storm_guided_missile_silo_shadow_LOD2	bones file (name stored next to its hash) (confirmed)
+thin32	04bb7187	g_tank_storm_guided_missile_silo_shadow_LOD3	bones file (name stored next to its hash) (confirmed)
+thin32	dc9898b8	g_tank_storm_smoke_shadow	bones file (name stored next to its hash) (confirmed)
 thin32	d0caec77	g_under_construction_sign_01	pattern rule
 thin32	e41b3c7a	g_under_construction_sign_01_LOD1	pattern rule
 thin32	944444c0	g_under_construction_sign_01_LOD2	pattern rule
@@ -41443,6 +41941,8 @@ thin32	192e3752	grassland_alien_tree_set_02_bark_Mat	thin32 rule (p<5e-04, 2e+06
 thin32	fcef0207	grassland_alien_tree_set_02_stem_Mat	thin32 rule (p<5e-04, 2e+06 tried)
 thin32	a2cd8a8e	grassland_regular_bush_atlas_02_Mat	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	ddece412	gravel	pattern rule
+thin32	555a2e79	greeblies_l	bones file (name stored next to its hash) (confirmed)
+thin32	0ea14e4a	greeblies_r	bones file (name stored next to its hash) (confirmed)
 thin32	35b92135	grenade_20mm_casing	pattern rule
 thin32	ddf2ffdd	grenade_arc_charge_loop_start	pattern rule
 thin32	9fd20056	grenade_arc_charge_loop_stop	pattern rule
@@ -41476,13 +41976,40 @@ thin32	7cc46c97	grenade_sticky_deploy	pattern rule
 thin32	97585a0f	grenade_thermite_loop_play	pattern rule
 thin32	121c37b4	grenade_thermite_loop_stop	pattern rule
 thin32	7343bbc3	greybox_kit_turret	pattern rule
+thin32	a6f091b6	grindr_left	bones file (name stored next to its hash) (confirmed)
+thin32	a7c69b88	grindr_right	bones file (name stored next to its hash) (confirmed)
+thin32	cf0ff9b6	grip_hinge_01	bones file (name stored next to its hash) (confirmed)
+thin32	137f5d37	grip_hinge_02	bones file (name stored next to its hash) (confirmed)
 thin32	4d265a78	ground	game-file string
 thin32	2a9cfee7	ground_effect	pattern rule
 thin32	9c6727ef	ground_effect_intensity	pattern rule
 thin32	d87dd901	ground_explosion	pattern rule
 thin32	28df1cef	ground_steam	pattern rule
 thin32	358ec292	guarding	game-file string
+thin32	3dfa148c	guided_missile_silo	bones file (name stored next to its hash) (confirmed)
 thin32	23cc0657	gun	game-file string
+thin32	487291da	gun_bit_0	bones file (name stored next to its hash) (confirmed)
+thin32	f33d8d92	gun_bit_1	bones file (name stored next to its hash) (confirmed)
+thin32	a21d5785	gun_bit_2	bones file (name stored next to its hash) (confirmed)
+thin32	2ddbccde	gun_bit_3	bones file (name stored next to its hash) (confirmed)
+thin32	ac97ead7	gun_left_base	bones file (name stored next to its hash) (confirmed)
+thin32	b72d891b	gun_left_cable_1	bones file (name stored next to its hash) (confirmed)
+thin32	0660f584	gun_left_cable_2	bones file (name stored next to its hash) (confirmed)
+thin32	8cc40b1f	gun_left_cable_3	bones file (name stored next to its hash) (confirmed)
+thin32	7a8c33c7	gun_left_cell_1	bones file (name stored next to its hash) (confirmed)
+thin32	61148faf	gun_left_cell_2	bones file (name stored next to its hash) (confirmed)
+thin32	75ea26b8	gun_left_cell_3	bones file (name stored next to its hash) (confirmed)
+thin32	3f244a44	gun_left_cover_lower	bones file (name stored next to its hash) (confirmed)
+thin32	28e3c619	gun_left_cover_upper	bones file (name stored next to its hash) (confirmed)
+thin32	e3bd4672	gun_right_base	bones file (name stored next to its hash) (confirmed)
+thin32	0bbebc60	gun_right_cable_1	bones file (name stored next to its hash) (confirmed)
+thin32	edbfa6f1	gun_right_cable_2	bones file (name stored next to its hash) (confirmed)
+thin32	8c0d1873	gun_right_cable_3	bones file (name stored next to its hash) (confirmed)
+thin32	ebc00b76	gun_right_cell_1	bones file (name stored next to its hash) (confirmed)
+thin32	bc300e27	gun_right_cell_2	bones file (name stored next to its hash) (confirmed)
+thin32	79c6a5b4	gun_right_cell_3	bones file (name stored next to its hash) (confirmed)
+thin32	d3f17e29	gun_right_cover_lower	bones file (name stored next to its hash) (confirmed)
+thin32	74c36eae	gun_right_cover_upper	bones file (name stored next to its hash) (confirmed)
 thin32	61fdd6fa	gunner	game-file string
 thin32	c950e341	gunshield	body-part vocabulary guess
 thin32	187445a8	habs_concrete_tile_01	thin32 rule (p<2e-05, 1e+05 tried)
@@ -41490,6 +42017,22 @@ thin32	5091fcf1	habs_fence_rural_01_debris_03	adjacent-field edit (datalib) (p<9
 thin32	feda4e13	habs_fence_rural_01_debris_04	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 thin32	e1214850	habs_fence_rural_01_debris_05	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 thin32	1bd4e6ba	habs_fence_rural_01_debris_06	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+thin32	2113b683	hand_left_left_finger_1	bones file (name stored next to its hash) (confirmed)
+thin32	043c0efb	hand_left_left_finger_2	bones file (name stored next to its hash) (confirmed)
+thin32	6b766d78	hand_left_right_finger_1	bones file (name stored next to its hash) (confirmed)
+thin32	d7ad00f8	hand_left_right_finger_2	bones file (name stored next to its hash) (confirmed)
+thin32	90f1c16e	hand_left_thumb_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	9ff978c7	hand_left_thumb_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	c2b6eeec	hand_left_thumb_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	6db821a9	hand_left_thumb_right_2	bones file (name stored next to its hash) (confirmed)
+thin32	6277a46b	hand_right_left_finger_1	bones file (name stored next to its hash) (confirmed)
+thin32	c2e7ae2b	hand_right_left_finger_2	bones file (name stored next to its hash) (confirmed)
+thin32	af44aa2d	hand_right_right_finger_1	bones file (name stored next to its hash) (confirmed)
+thin32	f4708c5d	hand_right_right_finger_2	bones file (name stored next to its hash) (confirmed)
+thin32	944d8dfe	hand_right_thumb_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	af30023c	hand_right_thumb_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	8f901737	hand_right_thumb_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	7f9ec8fc	hand_right_thumb_right_2	bones file (name stored next to its hash) (confirmed)
 thin32	8a2101f9	handle_left	word pair from game-file strings
 thin32	845a7e01	handle_right	word pair from game-file strings
 thin32	b862a605	hangar_crewdoors	thin32 rule (p<2e-05, 1e+05 tried)
@@ -42246,6 +42789,8 @@ thin32	103ed24e	hologram_sphere_backdrop	pattern rule
 thin32	037033b2	horizontal_acceleration	pattern rule
 thin32	40ec2d8c	horn_glow	pattern rule
 thin32	b5bb642f	hornet_pistol_projectile	pattern rule
+thin32	c346451c	hose_jiggle_01	bones file (name stored next to its hash) (confirmed)
+thin32	b58fca71	hose_jiggle_02	bones file (name stored next to its hash) (confirmed)
 thin32	086c5672	hover	game-file string
 thin32	8235d596	hover_height	pattern rule
 thin32	9e233de4	hover_speed_horizontal	pattern rule
@@ -42431,6 +42976,9 @@ thin32	43164373	infiltrator_light_set	pattern rule
 thin32	41c22dc3	infiltrator_light_variation_set	pattern rule
 thin32	a03f54a2	initialShadingGroup1	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	2381fc5c	inner_body	body-part vocabulary guess
+thin32	3d32e3e0	inner_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	32f97571	inner_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	dc22b827	inner_lower_jaw2	bones file (name stored next to its hash) (confirmed)
 thin32	4011bc64	inner_torso	body-part vocabulary guess
 thin32	8c59b174	inside	pattern rule
 thin32	1a2ecc5d	inside_faction_shield	pattern rule
@@ -42457,18 +43005,80 @@ thin32	44e3a165	jump_finished	thin32 rule (p<4e-04, 1.6e+06 tried)
 thin32	211226fe	jumping_mine_standard	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	5087c023	l_arm_destroyed	pattern rule
 thin32	5c6c7396	l_back_leg	zone word + side/part affix
+thin32	6393fd67	l_back_track_arm	bones file (name stored next to its hash) (confirmed)
+thin32	1526a306	l_back_track_cover	bones file (name stored next to its hash) (confirmed)
+thin32	17a8b3c9	l_back_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+thin32	39cceaa4	l_back_track_flap	bones file (name stored next to its hash) (confirmed)
+thin32	e1fd19fa	l_back_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	83acd6fa	l_back_tracks_susp	bones file (name stored next to its hash) (confirmed)
+thin32	2db1206a	l_blade_tip	bones file (name stored next to its hash) (confirmed)
+thin32	432f7c79	l_box_0	bones file (name stored next to its hash) (confirmed)
+thin32	73ceb77c	l_box_1	bones file (name stored next to its hash) (confirmed)
+thin32	4d188846	l_box_2	bones file (name stored next to its hash) (confirmed)
 thin32	c3b3a30a	l_clamp1_tip	pattern rule
 thin32	6567941f	l_clamp2_tip	pattern rule
 thin32	1221e28e	l_clamp3_tip	pattern rule
 thin32	7515ccfa	l_clamp4_tip	pattern rule
 thin32	2acd8f93	l_clamp5_tip	pattern rule
 thin32	95d6b697	l_clamp6_tip	pattern rule
+thin32	fbb50d52	l_clavicle_arm	bones file (name stored next to its hash) (confirmed)
+thin32	9c0dc18b	l_clavicle_attach	bones file (name stored next to its hash) (confirmed)
+thin32	222239e8	l_clavicle_blade	bones file (name stored next to its hash) (confirmed)
 thin32	69183e86	l_claw	game-file string
+thin32	b3099eb9	l_elbow_arm	bones file (name stored next to its hash) (confirmed)
+thin32	38a9bdc2	l_elbow_blade	bones file (name stored next to its hash) (confirmed)
 thin32	4f9b390e	l_engine	game-file string
 thin32	bd936607	l_engine_wreck	pattern rule
 thin32	d89f5d3c	l_exhaust	pattern rule
 thin32	6c397143	l_exhaust_idle	pattern rule
+thin32	0baf7de8	l_eyelid_down	bones file (name stored next to its hash) (confirmed)
+thin32	6cfcae82	l_eyelid_up	bones file (name stored next to its hash) (confirmed)
+thin32	24ca2906	l_fingers_1	bones file (name stored next to its hash) (confirmed)
+thin32	789ce158	l_fingers_2	bones file (name stored next to its hash) (confirmed)
+thin32	970ca218	l_fingers_3	bones file (name stored next to its hash) (confirmed)
+thin32	e7d2ed2a	l_fingers_4	bones file (name stored next to its hash) (confirmed)
+thin32	11a3eede	l_foot_front_support	bones file (name stored next to its hash) (confirmed)
 thin32	00169c12	l_front_leg	game-file string
+thin32	f0c2d0f9	l_front_track_cover	bones file (name stored next to its hash) (confirmed)
+thin32	d9a0043b	l_front_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+thin32	cda69a2d	l_front_track_flap	bones file (name stored next to its hash) (confirmed)
+thin32	d441fe58	l_front_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	8a29e648	l_front_tracks_arm	bones file (name stored next to its hash) (confirmed)
+thin32	1aeb726a	l_front_tracks_susp	bones file (name stored next to its hash) (confirmed)
+thin32	55830487	l_hand_index_1	bones file (name stored next to its hash) (confirmed)
+thin32	246a65f6	l_hand_index_2	bones file (name stored next to its hash) (confirmed)
+thin32	7c40b1e8	l_hand_index_3	bones file (name stored next to its hash) (confirmed)
+thin32	f8c957af	l_hand_long_1	bones file (name stored next to its hash) (confirmed)
+thin32	45c29400	l_hand_long_2	bones file (name stored next to its hash) (confirmed)
+thin32	309cd1d6	l_hand_long_3	bones file (name stored next to its hash) (confirmed)
+thin32	5f8ca471	l_hand_pinky_1	bones file (name stored next to its hash) (confirmed)
+thin32	7e7cfd86	l_hand_pinky_2	bones file (name stored next to its hash) (confirmed)
+thin32	bb482202	l_hand_pinky_3	bones file (name stored next to its hash) (confirmed)
+thin32	786b6323	l_hand_ring_1	bones file (name stored next to its hash) (confirmed)
+thin32	8e4509b7	l_hand_ring_2	bones file (name stored next to its hash) (confirmed)
+thin32	d8add003	l_hand_ring_3	bones file (name stored next to its hash) (confirmed)
+thin32	70ac075b	l_hand_thumb_1	bones file (name stored next to its hash) (confirmed)
+thin32	9cac4d88	l_hand_thumb_2	bones file (name stored next to its hash) (confirmed)
+thin32	aeb19fd3	l_hand_thumb_3	bones file (name stored next to its hash) (confirmed)
+thin32	1f6e7b06	l_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	592cd913	l_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	33dfc899	l_inner_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+thin32	689c8d06	l_leg0	bones file (name stored next to its hash) (confirmed)
+thin32	f40db556	l_leg5	bones file (name stored next to its hash) (confirmed)
+thin32	588b1bd8	l_leg6	bones file (name stored next to its hash) (confirmed)
+thin32	9d4cae1b	l_lower_fang1	bones file (name stored next to its hash) (confirmed)
+thin32	88223acf	l_lower_fang2	bones file (name stored next to its hash) (confirmed)
+thin32	0bc7ced3	l_lower_fang_tip	bones file (name stored next to its hash) (confirmed)
+thin32	d2a2f011	l_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	5611c246	l_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	48bc5bd7	l_outer_lower_jaw2	bones file (name stored next to its hash) (confirmed)
+thin32	a30a0490	l_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	08826900	l_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	885f37b3	l_outer_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+thin32	aaf317f6	l_pincer0	bones file (name stored next to its hash) (confirmed)
+thin32	dfadfb14	l_pincer1	bones file (name stored next to its hash) (confirmed)
+thin32	0febfae5	l_pincer2	bones file (name stored next to its hash) (confirmed)
+thin32	05acd450	l_pincer3	bones file (name stored next to its hash) (confirmed)
 thin32	b7681bdc	l_rocketpod	game-file string
 thin32	2080db59	l_rocketpod1	pattern rule
 thin32	4e3268dc	l_rocketpod2	pattern rule
@@ -42476,16 +43086,112 @@ thin32	27fac35a	l_rocketpod3	pattern rule
 thin32	703eef2a	l_rocketpod4	pattern rule
 thin32	fae09205	l_rocketpod5	pattern rule
 thin32	d0257b5a	l_rocketpod6	pattern rule
+thin32	5b3ee462	l_shoulder_arm	bones file (name stored next to its hash) (confirmed)
+thin32	0d9bdd82	l_shoulder_blade	bones file (name stored next to its hash) (confirmed)
+thin32	ff1a39ef	l_shoulder_twist_arm	bones file (name stored next to its hash) (confirmed)
+thin32	be1fc0ca	l_shoulder_twist_blade	bones file (name stored next to its hash) (confirmed)
+thin32	ef19b829	l_tank_guard_hatch_1_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	ecf97d0b	l_tank_guard_hatch_1_translator	bones file (name stored next to its hash) (confirmed)
+thin32	c57fe60f	l_tank_guard_hatch_2_lock	bones file (name stored next to its hash) (confirmed)
+thin32	6f87a7d2	l_tank_guard_hatch_2_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	cbd1ad21	l_tank_guard_hatch_2_translator	bones file (name stored next to its hash) (confirmed)
+thin32	75b51aa8	l_tank_guard_hatch_3_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	cc274855	l_tank_guard_hatch_3_translator	bones file (name stored next to its hash) (confirmed)
+thin32	db6208d1	l_tank_guard_hatch_4_lock	bones file (name stored next to its hash) (confirmed)
+thin32	d2eef5a8	l_tank_guard_hatch_4_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	30bec1a8	l_tank_guard_hatch_4_translator	bones file (name stored next to its hash) (confirmed)
 thin32	f56ece6b	l_tentacle	body-part vocabulary guess
+thin32	36855e2c	l_thruster_elbow	bones file (name stored next to its hash) (confirmed)
+thin32	e146530a	l_thruster_nozzle	bones file (name stored next to its hash) (confirmed)
+thin32	dab99a10	l_thumb_4	bones file (name stored next to its hash) (confirmed)
+thin32	9d3d6f9d	l_toes	bones file (name stored next to its hash) (confirmed)
+thin32	25dbe08a	l_track_curve_0	bones file (name stored next to its hash) (confirmed)
+thin32	15eb8a37	l_track_curve_1	bones file (name stored next to its hash) (confirmed)
+thin32	4ccf374a	l_track_curve_10	bones file (name stored next to its hash) (confirmed)
+thin32	44ebcee9	l_track_curve_11	bones file (name stored next to its hash) (confirmed)
+thin32	180ae858	l_track_curve_12	bones file (name stored next to its hash) (confirmed)
+thin32	d08dd5f0	l_track_curve_2	bones file (name stored next to its hash) (confirmed)
+thin32	6af17379	l_track_curve_3	bones file (name stored next to its hash) (confirmed)
+thin32	6f73289b	l_track_curve_4	bones file (name stored next to its hash) (confirmed)
+thin32	60ace14d	l_track_curve_5	bones file (name stored next to its hash) (confirmed)
+thin32	c47911dc	l_track_curve_6	bones file (name stored next to its hash) (confirmed)
+thin32	b488bb89	l_track_curve_7	bones file (name stored next to its hash) (confirmed)
+thin32	095b3754	l_track_curve_8	bones file (name stored next to its hash) (confirmed)
+thin32	a294c5d8	l_track_curve_9	bones file (name stored next to its hash) (confirmed)
+thin32	1c9e8b38	l_track_parent	bones file (name stored next to its hash) (confirmed)
+thin32	0e2df9c5	l_upper_cannon1	bones file (name stored next to its hash) (confirmed)
+thin32	f7d0e333	l_upper_cannon_tip	bones file (name stored next to its hash) (confirmed)
+thin32	6d242773	l_upper_fang1	bones file (name stored next to its hash) (confirmed)
+thin32	17d182b3	l_upper_fang2	bones file (name stored next to its hash) (confirmed)
+thin32	f2c1f8a9	l_upper_fang_tip	bones file (name stored next to its hash) (confirmed)
 thin32	7b85fedb	l_weapon_bay	game-file string
+thin32	8ca4bac8	l_wheel_01	bones file (name stored next to its hash) (confirmed)
+thin32	9934dcfd	l_wheel_01_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	847fe44c	l_wheel_01_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	dc5f935e	l_wheel_01_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	7a7a2bc9	l_wheel_01_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	40470c7d	l_wheel_01_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	b3e9dd26	l_wheel_01_steering	bones file (name stored next to its hash) (confirmed)
 thin32	04fed5a0	l_wheel_01_suspension	game-file string
+thin32	ece6ccbe	l_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	6910f1a9	l_wheel_01_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	7a2b148d	l_wheel_01_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	1cb721c9	l_wheel_02	bones file (name stored next to its hash) (confirmed)
+thin32	ea4824b1	l_wheel_02_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	38c0bf78	l_wheel_02_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	5aa89370	l_wheel_02_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	de566eb7	l_wheel_02_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	314c2204	l_wheel_02_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	ccf333a3	l_wheel_02_steering	bones file (name stored next to its hash) (confirmed)
 thin32	f43cdaf8	l_wheel_02_suspension	game-file string
+thin32	2899a830	l_wheel_02_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	d9e12bec	l_wheel_02_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	33e5b7b7	l_wheel_02_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	2411bc28	l_wheel_03	bones file (name stored next to its hash) (confirmed)
+thin32	7529696f	l_wheel_03_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	eb6f614b	l_wheel_03_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	16d9c121	l_wheel_03_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	d8af5bb8	l_wheel_03_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	503c2c9b	l_wheel_03_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	25b6b011	l_wheel_03_steering	bones file (name stored next to its hash) (confirmed)
 thin32	1136938d	l_wheel_03_suspension	game-file string
+thin32	2302f29d	l_wheel_03_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	b1359f68	l_wheel_03_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	01b017ea	l_wheel_03_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	ce0fe601	l_wheel_04	bones file (name stored next to its hash) (confirmed)
+thin32	ffb7f559	l_wheel_04_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	8858852d	l_wheel_04_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	e3bd899f	l_wheel_04_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	d18daf7c	l_wheel_04_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	ce1f1859	l_wheel_04_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	f9c4ae4c	l_wheel_04_steering	bones file (name stored next to its hash) (confirmed)
 thin32	dc66fbfe	l_wheel_04_suspension	game-file string
+thin32	56130125	l_wheel_04_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	33f25c57	l_wheel_04_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	5c254895	l_wheel_04_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	ab8aef3c	l_wheel_05	bones file (name stored next to its hash) (confirmed)
+thin32	7d9b3cf3	l_wheel_05_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	00bda162	l_wheel_05_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	7b235a0a	l_wheel_05_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	13f3ff8b	l_wheel_05_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	ab429514	l_wheel_05_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	7abe51d9	l_wheel_05_steering	bones file (name stored next to its hash) (confirmed)
 thin32	66e87ce8	l_wheel_05_suspension	game-file string
+thin32	61c477f2	l_wheel_05_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	6af5e907	l_wheel_05_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	95bfcb01	l_wheel_05_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	532fb539	l_wheel_06	bones file (name stored next to its hash) (confirmed)
+thin32	e867c090	l_wheel_06_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	0b3912a9	l_wheel_06_steering	bones file (name stored next to its hash) (confirmed)
 thin32	66e8ee73	l_wheel_06_suspension	game-file string
+thin32	a37b6528	l_wheel_back	bones file (name stored next to its hash) (confirmed)
+thin32	114103e8	l_wheel_front	bones file (name stored next to its hash) (confirmed)
 thin32	ad65241a	l_wing	game-file string
 thin32	6c022acb	l_wing_engine	zone word + side/part affix
+thin32	8ba586f1	l_wrist_arm	bones file (name stored next to its hash) (confirmed)
+thin32	df175351	l_wrist_blade	bones file (name stored next to its hash) (confirmed)
+thin32	c1781b20	l_wrist_twist_arm	bones file (name stored next to its hash) (confirmed)
+thin32	ad4a2652	l_wrist_twist_blade	bones file (name stored next to its hash) (confirmed)
 thin32	33cf47bf	lambert2	thin32 rule (p<5e-04, 2e+06 tried)
 thin32	60344960	lambert3	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	c2ffb354	lambert4	thin32 rule (p<2e-05, 1e+05 tried)
@@ -42572,7 +43278,18 @@ thin32	b688d18b	latch_2	body-part vocabulary guess
 thin32	a6c6a767	launch_01	pattern rule
 thin32	8f63f0d5	launch_smoke	pattern rule
 thin32	4c6cf1d9	lav_mg_enter_done	thin32 rule (p<2e-04, 8e+05 tried)
+thin32	de564a9f	lb_leg_00	bones file (name stored next to its hash) (confirmed)
+thin32	a218924d	lb_leg_01	bones file (name stored next to its hash) (confirmed)
+thin32	a81b9a47	lb_leg_02	bones file (name stored next to its hash) (confirmed)
+thin32	5edbe2d8	lb_leg_03	bones file (name stored next to its hash) (confirmed)
+thin32	926582d7	lb_leg_hatch	bones file (name stored next to its hash) (confirmed)
 thin32	5a6ef16c	lb_wing	body-part vocabulary guess
+thin32	22fc5f73	lb_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+thin32	3623a412	lb_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+thin32	ded1be04	lb_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+thin32	2bfa5502	lb_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+thin32	083d2f15	lb_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+thin32	220047a7	lb_wing_base	bones file (name stored next to its hash) (confirmed)
 thin32	20136dd4	leak_heavy	pattern rule
 thin32	62132226	leak_light_01	pattern rule
 thin32	95175d0c	leak_light_02	pattern rule
@@ -42595,6 +43312,7 @@ thin32	2d1b545d	left_front_leg	body-part vocabulary guess
 thin32	a6323908	left_front_leg_armor	zone word + side/part affix
 thin32	b84c18c6	left_front_tracks	zone word + side/part affix
 thin32	f0de2075	left_fx	pattern rule
+thin32	e06533cd	left_grip_pivot	bones file (name stored next to its hash) (confirmed)
 thin32	7bdec47b	left_gun	word pair from game-file strings
 thin32	0d324590	left_gun_weakspot	zone word + side/part affix
 thin32	ed51bd02	left_hip	body-part vocabulary guess
@@ -42607,6 +43325,7 @@ thin32	30a051a9	left_rear_door	zone word + side/part affix
 thin32	98e444b4	left_rocket	body-part vocabulary guess
 thin32	d9471ea9	left_side_armor	zone word + side/part affix
 thin32	024513ef	left_speaker	body-part vocabulary guess
+thin32	f0e761c9	left_thermal_vent	bones file (name stored next to its hash) (confirmed)
 thin32	d5b83cf1	left_thruster	pattern rule
 thin32	474c6747	left_track	body-part vocabulary guess
 thin32	39d12e37	left_tracks	body-part vocabulary guess
@@ -42628,9 +43347,25 @@ thin32	a52a9ce3	level_00	pattern rule
 thin32	dbb72cc8	level_01	pattern rule
 thin32	bd6542fd	level_02	pattern rule
 thin32	68520941	level_03	pattern rule
+thin32	8ff305d4	lf_leg_00	bones file (name stored next to its hash) (confirmed)
+thin32	08371668	lf_leg_01	bones file (name stored next to its hash) (confirmed)
+thin32	3947b6b4	lf_leg_02	bones file (name stored next to its hash) (confirmed)
+thin32	54c0b9fb	lf_leg_03	bones file (name stored next to its hash) (confirmed)
+thin32	e7307070	lf_leg_hatch	bones file (name stored next to its hash) (confirmed)
 thin32	8b17bc6c	lf_wing	body-part vocabulary guess
+thin32	b96a7b8e	lf_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+thin32	0d5bc073	lf_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+thin32	f2a57ea1	lf_wing_02_sc1_3	bones file (name stored next to its hash) (confirmed)
+thin32	e99a3734	lf_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+thin32	20d444ee	lf_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+thin32	0e424b95	lf_wing_02_sc2_3	bones file (name stored next to its hash) (confirmed)
+thin32	bce048f1	lf_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+thin32	67b6cab1	lf_wing_02_sc3_2	bones file (name stored next to its hash) (confirmed)
+thin32	6c288500	lf_wing_base	bones file (name stored next to its hash) (confirmed)
 thin32	09115800	lft_confetti_01	pattern rule
 thin32	85d3d589	liberator	game-file string
+thin32	b755bac3	lid_blocker_aim	bones file (name stored next to its hash) (confirmed)
+thin32	f9159f7a	lid_boss	bones file (name stored next to its hash) (confirmed)
 thin32	8f3ac726	lid_drill	pattern rule
 thin32	7dd7224f	light	pattern rule
 thin32	16a62b32	light_01	pattern rule
@@ -42660,6 +43395,8 @@ thin32	a6f8491b	loadout_layer_on	pattern rule
 thin32	a3552f36	localplayer	pattern rule
 thin32	4d70afaa	lock	pattern rule
 thin32	0c28c859	lock_open_smoke	pattern rule
+thin32	5c186245	locking_arm	bones file (name stored next to its hash) (confirmed)
+thin32	36d27b50	locking_arm_aimref	bones file (name stored next to its hash) (confirmed)
 thin32	d8a58654	locomotion_back_update	thin32 rule (p<2e-04, 1e+06 tried)
 thin32	0df7a7d9	locomotion_limp_left	thin32 rule (p<2e-04, 9.31e+05 tried)
 thin32	de0a2d05	locomotion_limp_right	thin32 rule (p<2e-04, 9.31e+05 tried)
@@ -42667,6 +43404,12 @@ thin32	cb4da938	logistics_officer_marker_standing	pattern rule
 thin32	8c9c410e	loop	game-file string
 thin32	039906b4	low	pattern rule
 thin32	e08454f8	lower_back_zone	zone word + side/part affix
+thin32	0319ca6d	lower_crown0	bones file (name stored next to its hash) (confirmed)
+thin32	3fbf8625	lower_crown1	bones file (name stored next to its hash) (confirmed)
+thin32	94a2416e	lower_shutter_1	bones file (name stored next to its hash) (confirmed)
+thin32	4630d1a0	lower_shutter_2	bones file (name stored next to its hash) (confirmed)
+thin32	0dcc9ae2	lower_shutter_3	bones file (name stored next to its hash) (confirmed)
+thin32	1133e64d	lower_spine2_cull	bones file (name stored next to its hash) (confirmed)
 thin32	4750f8aa	lunar_new_year_1_set	pattern rule
 thin32	131cc519	m_Strider	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	5289b054	m_Strider_Gloom	thin32 rule (p<2e-05, 1e+05 tried)
@@ -42844,6 +43587,16 @@ thin32	a13a134f	m_moor_hazard_puffy_mushroom_02	thin32 rule (p<2e-05, 1e+05 trie
 thin32	acb6c681	m_mounted_turret_liberator	thin32 rule (p<2e-04, 1e+06 tried)
 thin32	6debe005	m_neutral_vista_volcano_01	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	ff390c5e	m_northern_rock_generic_medium_06	thin32 rule (p<2e-05, 1e+05 tried)
+thin32	12a8ef16	m_nozzle_flap_01	bones file (name stored next to its hash) (confirmed)
+thin32	6ccd7894	m_nozzle_flap_02	bones file (name stored next to its hash) (confirmed)
+thin32	6993f2df	m_nozzle_flap_03	bones file (name stored next to its hash) (confirmed)
+thin32	094f93e9	m_nozzle_flap_04	bones file (name stored next to its hash) (confirmed)
+thin32	8a728dc2	m_nozzle_flap_05	bones file (name stored next to its hash) (confirmed)
+thin32	92c90040	m_nozzle_flap_06	bones file (name stored next to its hash) (confirmed)
+thin32	8316e4f5	m_nozzle_flap_07	bones file (name stored next to its hash) (confirmed)
+thin32	94bb0b62	m_nozzle_flap_08	bones file (name stored next to its hash) (confirmed)
+thin32	22bec8ca	m_nozzle_flap_09	bones file (name stored next to its hash) (confirmed)
+thin32	154986dd	m_nozzle_flap_10	bones file (name stored next to its hash) (confirmed)
 thin32	97c528d6	m_objectives_tile_01	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	65880639	m_objectives_tile_01_animated	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	fb629cd9	m_objectives_tile_metal_01_animated	thin32 rule (p<2e-05, 1e+05 tried)
@@ -42920,6 +43673,7 @@ thin32	4d39bb0a	m_tcs_tower_03	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	6852808e	m_tech_specialist_helmet	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	cf192fa2	m_tech_specialist_shoulderpad	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	4880ad31	m_tentacle	body-part vocabulary guess
+thin32	0903ed5a	m_thruster_nozzle	bones file (name stored next to its hash) (confirmed)
 thin32	5c433560	m_tile_metal	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	d4ea2279	m_tile_metal_bronze_01	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	1ea45b95	m_tutorial_cape_room_wall	thin32 rule (p<2e-05, 1e+05 tried)
@@ -42954,8 +43708,10 @@ thin32	ad912a5a	magazine_ground_impact_medium	pattern rule
 thin32	f3bdd7ce	magazine_ground_impact_plasma_blaster_battery	pattern rule
 thin32	89adf6c4	magazine_heatsink_laser_smg_blaster_extended	pattern rule
 thin32	862042a3	magazine_heatsink_laser_smg_blaster_fastcooldown	pattern rule
+thin32	42941cc9	magazine_heatsink_laser_smg_blaster_standard	bones file (name stored next to its hash) (confirmed)
 thin32	2260c1ee	magma	pattern rule
 thin32	bcd79185	magma_ravine	pattern rule
+thin32	99f1744a	magrelease	bones file (name stored next to its hash) (confirmed)
 thin32	cb5735be	main_body	word pair from game-file strings
 thin32	5465dc30	main_health	body-part vocabulary guess
 thin32	14cb2adb	main_menu_ambience_play	pattern rule
@@ -43042,6 +43798,9 @@ thin32	42413e28	menu_settings_yes	pattern rule
 thin32	76afebca	metal_thick	pattern rule
 thin32	2e975f6c	metal_thin	pattern rule
 thin32	ff0cda6d	mid	pattern rule
+thin32	25048119	middle_cannon_root	bones file (name stored next to its hash) (confirmed)
+thin32	8d489fc6	middle_lower_cannon1	bones file (name stored next to its hash) (confirmed)
+thin32	8689f147	middle_lower_cannon_tip	bones file (name stored next to its hash) (confirmed)
 thin32	e2251d89	military_generic_set	pattern rule
 thin32	fbbc8b0b	mine_gas_explosion	pattern rule
 thin32	66ef6dcb	mine_incendiary_explosion	pattern rule
@@ -43067,6 +43826,14 @@ thin32	b2ca5a78	minigun_loop_fire_stop	pattern rule
 thin32	942ad3eb	minor_damage	pattern rule
 thin32	61be2db0	missile_04_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
 thin32	7c40ee50	missile_05_scale	adjacent-field edit (datalib) (p<9e-08, 400 tried)
+thin32	53655bd8	missile_fin_01	bones file (name stored next to its hash) (confirmed)
+thin32	2600666e	missile_fin_02	bones file (name stored next to its hash) (confirmed)
+thin32	a7ee82c2	missile_fin_03	bones file (name stored next to its hash) (confirmed)
+thin32	7d30215e	missile_fin_04	bones file (name stored next to its hash) (confirmed)
+thin32	40c82990	missile_fin_rear_01	bones file (name stored next to its hash) (confirmed)
+thin32	68a61996	missile_fin_rear_02	bones file (name stored next to its hash) (confirmed)
+thin32	ae1efac0	missile_fin_rear_03	bones file (name stored next to its hash) (confirmed)
+thin32	636e06cb	missile_fin_rear_04	bones file (name stored next to its hash) (confirmed)
 thin32	d452a329	missile_silo_open_lid_stop	pattern rule
 thin32	37ef9da9	missile_silo_present_rocket_loop	pattern rule
 thin32	57476024	missile_silo_present_rocket_stop	pattern rule
@@ -43077,6 +43844,9 @@ thin32	f9329de2	mission_completed	pattern rule
 thin32	2242c0f8	mission_control	pattern rule
 thin32	ae83648a	mission_failed	pattern rule
 thin32	3907db5f	mission_screen_01	pattern rule
+thin32	ec08e470	missle	bones file (name stored next to its hash) (confirmed)
+thin32	30eb33cf	missle_fin_01	bones file (name stored next to its hash) (confirmed)
+thin32	fcda76ce	missle_fin_02	bones file (name stored next to its hash) (confirmed)
 thin32	21c48646	moor	pattern rule
 thin32	f29ceaa0	moor_pinetree_set_atlas_Mat	thin32 rule (p<5e-04, 2e+06 tried)
 thin32	c6a0586c	moor_pinetree_set_bark_Mat	thin32 rule (p<5e-04, 2e+06 tried)
@@ -43280,6 +44050,30 @@ thin32	7f04ee80	muzzle_small_left	pattern rule
 thin32	5cc1bd04	muzzle_small_right	pattern rule
 thin32	a1840af4	near	pattern rule
 thin32	f43a9ea0	nearest_major_enemy	pattern rule
+thin32	114fe162	nebulizer_1_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	d518d4a5	nebulizer_1_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	139efe05	nebulizer_1_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	f5e210bc	nebulizer_1_end	bones file (name stored next to its hash) (confirmed)
+thin32	1871c011	nebulizer_2_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	ec161de1	nebulizer_2_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	b28b7249	nebulizer_2_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	82c7ba63	nebulizer_2_end	bones file (name stored next to its hash) (confirmed)
+thin32	737bb5d4	nebulizer_3_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	2e9b286b	nebulizer_3_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	28f0a7f4	nebulizer_3_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	4ce95854	nebulizer_3_end	bones file (name stored next to its hash) (confirmed)
+thin32	29503d96	nebulizer_4_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	fbd904e6	nebulizer_4_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	2d319e4a	nebulizer_4_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	2d1960d4	nebulizer_4_end	bones file (name stored next to its hash) (confirmed)
+thin32	afe47269	nebulizer_5_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	3f419d90	nebulizer_5_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	5a3bce47	nebulizer_5_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	fbf5af77	nebulizer_5_end	bones file (name stored next to its hash) (confirmed)
+thin32	541f1a34	nebulizer_6_arm_1	bones file (name stored next to its hash) (confirmed)
+thin32	10acc884	nebulizer_6_arm_2	bones file (name stored next to its hash) (confirmed)
+thin32	9d950879	nebulizer_6_arm_3	bones file (name stored next to its hash) (confirmed)
+thin32	c35391c5	nebulizer_6_end	bones file (name stored next to its hash) (confirmed)
 thin32	e9ecca21	neck	game-file string
 thin32	2f63af4b	neck_armor	body-part vocabulary guess
 thin32	a346612a	neck_body	body-part vocabulary guess
@@ -43928,12 +44722,23 @@ thin32	3cc85094	offset_hit_react_head	pattern rule
 thin32	96da43c9	offset_mouth_idle	pattern rule
 thin32	8f61f8e7	offset_shakes_fast	pattern rule
 thin32	f947b470	offset_shakes_slow	pattern rule
+thin32	8b87726c	oil_pump_01	bones file (name stored next to its hash) (confirmed)
+thin32	e76e7f12	oil_pump_02	bones file (name stored next to its hash) (confirmed)
 thin32	224d3e28	oil_pump_engine_start	pattern rule
 thin32	0ef3c2ed	oil_pump_engine_stop	pattern rule
 thin32	129012d1	oil_pump_loop_revert	pattern rule
 thin32	569e3f51	oil_pump_start_normal	pattern rule
 thin32	d1cb7c01	oil_pump_start_normal_revert	pattern rule
 thin32	6e9e49b9	oil_pump_valve_enter_done	thin32 rule (p<2e-04, 8e+05 tried)
+thin32	9be03296	oil_rig_drill_angle_adjustment	bones file (name stored next to its hash) (confirmed)
+thin32	38dc4e76	oil_rig_errector_01	bones file (name stored next to its hash) (confirmed)
+thin32	2e2a88d2	oil_rig_errector_02	bones file (name stored next to its hash) (confirmed)
+thin32	e76ca448	oil_rig_platform_errector	bones file (name stored next to its hash) (confirmed)
+thin32	87aeee80	oil_rig_platform_errector_housing	bones file (name stored next to its hash) (confirmed)
+thin32	d24ec696	oil_rig_tower_angle_piston_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	36d94f7c	oil_rig_tower_angle_piston_bot_02	bones file (name stored next to its hash) (confirmed)
+thin32	7286801b	oil_rig_tower_angle_piston_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	4bf4678c	oil_rig_tower_angle_piston_top_02	bones file (name stored next to its hash) (confirmed)
 thin32	3f51bf9e	oil_spray_fx	pattern rule
 thin32	1695a274	oil_spray_large	pattern rule
 thin32	bec8bd7a	oilrig_brake_play	pattern rule
@@ -44012,12 +44817,25 @@ thin32	4e025da6	pillar_3_ready	game-file string
 thin32	854dfbf5	pillar_charge_aborted	game-file string
 thin32	6c758a9f	pillar_charge_start	game-file string
 thin32	23128279	pilot	game-file string
+thin32	752fbb0c	pilot_arm_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	2741b436	pilot_arm_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	411f7ec9	pilot_arm_left_3	bones file (name stored next to its hash) (confirmed)
+thin32	b0a05db5	pilot_arm_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	eb6bd1e4	pilot_arm_right_2	bones file (name stored next to its hash) (confirmed)
+thin32	4f7682e8	pilot_arm_right_3	bones file (name stored next to its hash) (confirmed)
+thin32	b5c6db55	pilot_boss	bones file (name stored next to its hash) (confirmed)
 thin32	cdeb8fa2	pilot_seat	body-part vocabulary guess
 thin32	7c69c9f9	pilot_seat_weakspot	zone word + side/part affix
 thin32	4899d336	pipe_steam	pattern rule
 thin32	bd55aafc	pipe_steam_large	pattern rule
 thin32	ccf501c7	pistol	game-file string
 thin32	82a7ae3c	pistol_9mm_scattered_01	pattern rule
+thin32	6b621961	piston_elbow_1	bones file (name stored next to its hash) (confirmed)
+thin32	67889677	piston_elbow_2	bones file (name stored next to its hash) (confirmed)
+thin32	09a15ab8	piston_elbow_3	bones file (name stored next to its hash) (confirmed)
+thin32	bbc88cb8	piston_top_1	bones file (name stored next to its hash) (confirmed)
+thin32	8ee4c8e6	piston_top_2	bones file (name stored next to its hash) (confirmed)
+thin32	cad13374	piston_top_3	bones file (name stored next to its hash) (confirmed)
 thin32	e2c45bdd	planet	pattern rule
 thin32	411d6ed4	planet_blackhole	pattern rule
 thin32	03a86ac8	planet_destroyed	pattern rule
@@ -44085,6 +44903,18 @@ thin32	4ee7eb3e	portal_deactivate	pattern rule
 thin32	29ab5796	portal_idle	pattern rule
 thin32	72018e72	portal_spawn	pattern rule
 thin32	8cebefca	power_off	word pair from game-file strings
+thin32	af44530a	power_piston_1	bones file (name stored next to its hash) (confirmed)
+thin32	fc75c689	power_piston_2	bones file (name stored next to its hash) (confirmed)
+thin32	7ef3e30d	power_piston_3	bones file (name stored next to its hash) (confirmed)
+thin32	824735a8	power_piston_4	bones file (name stored next to its hash) (confirmed)
+thin32	d7533d18	power_piston_5	bones file (name stored next to its hash) (confirmed)
+thin32	6aef36ed	power_piston_6	bones file (name stored next to its hash) (confirmed)
+thin32	08db19aa	power_piston_flerp_1	bones file (name stored next to its hash) (confirmed)
+thin32	b8e36820	power_piston_flerp_2	bones file (name stored next to its hash) (confirmed)
+thin32	400c23bb	power_piston_flerp_3	bones file (name stored next to its hash) (confirmed)
+thin32	5841a7f0	power_piston_flerp_4	bones file (name stored next to its hash) (confirmed)
+thin32	e40d59d0	power_piston_flerp_5	bones file (name stored next to its hash) (confirmed)
+thin32	e3cd832e	power_piston_flerp_6	bones file (name stored next to its hash) (confirmed)
 thin32	ee822805	powered	game-file string
 thin32	46532757	pre_death	word pair from game-file strings
 thin32	909737e3	pre_emerge_vfx	pattern rule
@@ -44214,6 +45044,11 @@ thin32	53ac5b48	primary_volley_gun_holster	pattern rule
 thin32	640afa97	primary_whisper_draw	pattern rule
 thin32	4031180f	primary_whisper_firemode_select	pattern rule
 thin32	948a2d01	primary_whisper_holster	pattern rule
+thin32	cd6775db	priming_cylinder_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	d83c3f71	priming_pillar_1	bones file (name stored next to its hash) (confirmed)
+thin32	356a1a96	priming_pillar_2	bones file (name stored next to its hash) (confirmed)
+thin32	502f4e84	priming_pillar_3	bones file (name stored next to its hash) (confirmed)
+thin32	f6d6aa10	priming_pillar_4	bones file (name stored next to its hash) (confirmed)
 thin32	e0c04479	primordial	pattern rule
 thin32	f6069f7f	primordial_shrubbery_Mat	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	611bf308	projectile_120mm_strike_incoming	pattern rule
@@ -44271,18 +45106,80 @@ thin32	a8459693	proud_enter_done	thin32 rule (p<2e-04, 1e+06 tried)
 thin32	90dc9ff9	puke_vfx	pattern rule
 thin32	87ec692c	r_arm_destroyed	pattern rule
 thin32	128be2bc	r_back_leg	zone word + side/part affix
+thin32	966e305e	r_back_track_cover	bones file (name stored next to its hash) (confirmed)
+thin32	c76cce80	r_back_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+thin32	4cf8f169	r_back_track_flap	bones file (name stored next to its hash) (confirmed)
+thin32	75452cad	r_back_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	48da5047	r_back_tracks_arm	bones file (name stored next to its hash) (confirmed)
+thin32	01bc64dd	r_back_tracks_susp	bones file (name stored next to its hash) (confirmed)
+thin32	df3f39dd	r_blade_tip	bones file (name stored next to its hash) (confirmed)
+thin32	53f3318e	r_box_0	bones file (name stored next to its hash) (confirmed)
+thin32	8774eabc	r_box_1	bones file (name stored next to its hash) (confirmed)
+thin32	b365220a	r_box_2	bones file (name stored next to its hash) (confirmed)
 thin32	53605b9c	r_clamp1_tip	pattern rule
 thin32	c1f8f827	r_clamp2_tip	pattern rule
 thin32	b83d21dd	r_clamp3_tip	pattern rule
 thin32	fa97dbc2	r_clamp4_tip	pattern rule
 thin32	be634219	r_clamp5_tip	pattern rule
 thin32	17202bd4	r_clamp6_tip	pattern rule
+thin32	1abe6d98	r_clavicle_arm	bones file (name stored next to its hash) (confirmed)
+thin32	f9ee4709	r_clavicle_attach	bones file (name stored next to its hash) (confirmed)
+thin32	641f15a5	r_clavicle_blade	bones file (name stored next to its hash) (confirmed)
 thin32	264a33ac	r_claw	game-file string
+thin32	ca5656d2	r_elbow_arm	bones file (name stored next to its hash) (confirmed)
+thin32	37b1f876	r_elbow_blade	bones file (name stored next to its hash) (confirmed)
 thin32	3a492993	r_engine	game-file string
 thin32	88562ec3	r_engine_wreck	pattern rule
 thin32	85eb23b9	r_exhaust	pattern rule
 thin32	b3d66526	r_exhaust_idle	pattern rule
+thin32	aaa1b7b6	r_eyelid_down	bones file (name stored next to its hash) (confirmed)
+thin32	55698574	r_eyelid_up	bones file (name stored next to its hash) (confirmed)
+thin32	89b02798	r_fingers_1	bones file (name stored next to its hash) (confirmed)
+thin32	64bb52d1	r_fingers_2	bones file (name stored next to its hash) (confirmed)
+thin32	6ab6410a	r_fingers_3	bones file (name stored next to its hash) (confirmed)
+thin32	e94e96b4	r_fingers_4	bones file (name stored next to its hash) (confirmed)
+thin32	41314456	r_foot_front_support	bones file (name stored next to its hash) (confirmed)
 thin32	29af68b1	r_front_leg	zone word + side/part affix
+thin32	67eacb8c	r_front_track_cover	bones file (name stored next to its hash) (confirmed)
+thin32	87ad05c9	r_front_track_cover_susp	bones file (name stored next to its hash) (confirmed)
+thin32	14b1bc70	r_front_track_flap	bones file (name stored next to its hash) (confirmed)
+thin32	71516656	r_front_tracks	bones file (name stored next to its hash) (confirmed)
+thin32	cb60c7df	r_front_tracks_arm	bones file (name stored next to its hash) (confirmed)
+thin32	5d1c2fd4	r_front_tracks_susp	bones file (name stored next to its hash) (confirmed)
+thin32	341d71dd	r_hand_index_1	bones file (name stored next to its hash) (confirmed)
+thin32	3e9acd0d	r_hand_index_2	bones file (name stored next to its hash) (confirmed)
+thin32	680f76d9	r_hand_index_3	bones file (name stored next to its hash) (confirmed)
+thin32	849443c2	r_hand_long_1	bones file (name stored next to its hash) (confirmed)
+thin32	156027d6	r_hand_long_2	bones file (name stored next to its hash) (confirmed)
+thin32	1859827a	r_hand_long_3	bones file (name stored next to its hash) (confirmed)
+thin32	d3b7e348	r_hand_pinky_1	bones file (name stored next to its hash) (confirmed)
+thin32	e825e787	r_hand_pinky_2	bones file (name stored next to its hash) (confirmed)
+thin32	cbbf4c00	r_hand_pinky_3	bones file (name stored next to its hash) (confirmed)
+thin32	ac69881c	r_hand_ring_1	bones file (name stored next to its hash) (confirmed)
+thin32	7a47f7ae	r_hand_ring_2	bones file (name stored next to its hash) (confirmed)
+thin32	ca65e27c	r_hand_ring_3	bones file (name stored next to its hash) (confirmed)
+thin32	f7a4e685	r_hand_thumb_1	bones file (name stored next to its hash) (confirmed)
+thin32	cae043b2	r_hand_thumb_2	bones file (name stored next to its hash) (confirmed)
+thin32	3f6af1c5	r_hand_thumb_3	bones file (name stored next to its hash) (confirmed)
+thin32	2119ace7	r_inner_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	fd629e26	r_inner_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	d7c20ff5	r_inner_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+thin32	295d219c	r_leg0	bones file (name stored next to its hash) (confirmed)
+thin32	675f6080	r_leg5	bones file (name stored next to its hash) (confirmed)
+thin32	db91eee3	r_leg6	bones file (name stored next to its hash) (confirmed)
+thin32	626ae4a5	r_lower_fang1	bones file (name stored next to its hash) (confirmed)
+thin32	5207c206	r_lower_fang2	bones file (name stored next to its hash) (confirmed)
+thin32	73faaf82	r_lower_fang_tip	bones file (name stored next to its hash) (confirmed)
+thin32	38a4a370	r_outer_lower_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	505ef8da	r_outer_lower_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	915304d0	r_outer_lower_jaw2	bones file (name stored next to its hash) (confirmed)
+thin32	9fee6630	r_outer_upper_jaw0	bones file (name stored next to its hash) (confirmed)
+thin32	f40d5dae	r_outer_upper_jaw1	bones file (name stored next to its hash) (confirmed)
+thin32	26221228	r_outer_upper_jaw2	bones file (name stored next to its hash) (confirmed)
+thin32	10fd4151	r_pincer0	bones file (name stored next to its hash) (confirmed)
+thin32	31739c41	r_pincer1	bones file (name stored next to its hash) (confirmed)
+thin32	8227d0dd	r_pincer2	bones file (name stored next to its hash) (confirmed)
+thin32	a555f9fa	r_pincer3	bones file (name stored next to its hash) (confirmed)
 thin32	1fb60c2a	r_rocketpod	game-file string
 thin32	6bddf911	r_rocketpod1	pattern rule
 thin32	ee6dc906	r_rocketpod2	pattern rule
@@ -44290,16 +45187,119 @@ thin32	39c6eae6	r_rocketpod3	pattern rule
 thin32	783f71af	r_rocketpod4	pattern rule
 thin32	080e8702	r_rocketpod5	pattern rule
 thin32	0cb44f49	r_rocketpod6	pattern rule
+thin32	7c9d5b23	r_shoulder_arm	bones file (name stored next to its hash) (confirmed)
+thin32	72396f57	r_shoulder_blade	bones file (name stored next to its hash) (confirmed)
+thin32	22881e7a	r_shoulder_twist_arm	bones file (name stored next to its hash) (confirmed)
+thin32	823d770c	r_shoulder_twist_blade	bones file (name stored next to its hash) (confirmed)
+thin32	1f2e1e69	r_tank_guard_hatch_1_lock	bones file (name stored next to its hash) (confirmed)
+thin32	a505e742	r_tank_guard_hatch_1_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	d57b8f19	r_tank_guard_hatch_1_translator	bones file (name stored next to its hash) (confirmed)
+thin32	4ff8c312	r_tank_guard_hatch_2_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	8d7ea432	r_tank_guard_hatch_2_translator	bones file (name stored next to its hash) (confirmed)
+thin32	de1f0c11	r_tank_guard_hatch_3_lock	bones file (name stored next to its hash) (confirmed)
+thin32	67152796	r_tank_guard_hatch_3_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	004c16bc	r_tank_guard_hatch_3_translator	bones file (name stored next to its hash) (confirmed)
+thin32	5bf80650	r_tank_guard_hatch_4_rotator	bones file (name stored next to its hash) (confirmed)
+thin32	f1176dae	r_tank_guard_hatch_4_translator	bones file (name stored next to its hash) (confirmed)
 thin32	f7239d38	r_tentacle	body-part vocabulary guess
+thin32	31aec085	r_thruster_elbow	bones file (name stored next to its hash) (confirmed)
+thin32	1d86ea22	r_thruster_nozzle	bones file (name stored next to its hash) (confirmed)
+thin32	d28c8a0e	r_thumb_4	bones file (name stored next to its hash) (confirmed)
+thin32	c57e3a9f	r_toes	bones file (name stored next to its hash) (confirmed)
+thin32	dce2967a	r_track_curve_0	bones file (name stored next to its hash) (confirmed)
+thin32	8492e6fa	r_track_curve_1	bones file (name stored next to its hash) (confirmed)
+thin32	db9b0b5d	r_track_curve_10	bones file (name stored next to its hash) (confirmed)
+thin32	eefaa22d	r_track_curve_11	bones file (name stored next to its hash) (confirmed)
+thin32	838d48d7	r_track_curve_12	bones file (name stored next to its hash) (confirmed)
+thin32	27f9a5aa	r_track_curve_2	bones file (name stored next to its hash) (confirmed)
+thin32	8f4453e8	r_track_curve_3	bones file (name stored next to its hash) (confirmed)
+thin32	6c19e103	r_track_curve_4	bones file (name stored next to its hash) (confirmed)
+thin32	3f9166b2	r_track_curve_5	bones file (name stored next to its hash) (confirmed)
+thin32	47d20161	r_track_curve_6	bones file (name stored next to its hash) (confirmed)
+thin32	ce2ad7c8	r_track_curve_7	bones file (name stored next to its hash) (confirmed)
+thin32	fd68c4c7	r_track_curve_8	bones file (name stored next to its hash) (confirmed)
+thin32	6f232e1c	r_track_curve_9	bones file (name stored next to its hash) (confirmed)
+thin32	0f28501c	r_track_parent	bones file (name stored next to its hash) (confirmed)
+thin32	60205785	r_upper_cannon1	bones file (name stored next to its hash) (confirmed)
+thin32	67880b25	r_upper_cannon_tip	bones file (name stored next to its hash) (confirmed)
+thin32	8b4b65a7	r_upper_fang1	bones file (name stored next to its hash) (confirmed)
+thin32	9ab98680	r_upper_fang2	bones file (name stored next to its hash) (confirmed)
+thin32	4bf2dae6	r_upper_fang_tip	bones file (name stored next to its hash) (confirmed)
 thin32	af45a25d	r_weapon_bay	game-file string
+thin32	3fabcebf	r_wheel_01	bones file (name stored next to its hash) (confirmed)
+thin32	2d279f2c	r_wheel_01_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	674401a3	r_wheel_01_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	9adc8656	r_wheel_01_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	c08bf2d0	r_wheel_01_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	d0ce28ac	r_wheel_01_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	ce9bb9e8	r_wheel_01_steering	bones file (name stored next to its hash) (confirmed)
 thin32	20bbd19f	r_wheel_01_suspension	game-file string
+thin32	ff79c961	r_wheel_01_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	73ac36b5	r_wheel_01_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	08617a59	r_wheel_01_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	40f56ac8	r_wheel_02	bones file (name stored next to its hash) (confirmed)
+thin32	5e90dd35	r_wheel_02_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	8c34844d	r_wheel_02_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	f7482963	r_wheel_02_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	e58e44a6	r_wheel_02_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	70c8e6f9	r_wheel_02_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	70e509a9	r_wheel_02_steering	bones file (name stored next to its hash) (confirmed)
 thin32	150bd919	r_wheel_02_suspension	game-file string
+thin32	23a95259	r_wheel_02_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	bb461ecf	r_wheel_02_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	2d4ade0b	r_wheel_02_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	0503937a	r_wheel_03	bones file (name stored next to its hash) (confirmed)
+thin32	a0e5f207	r_wheel_03_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	3b07e0ab	r_wheel_03_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	3177b21f	r_wheel_03_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	3641833b	r_wheel_03_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	3b3642ad	r_wheel_03_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	f256e43c	r_wheel_03_steering	bones file (name stored next to its hash) (confirmed)
 thin32	e9c07ba2	r_wheel_03_suspension	game-file string
+thin32	c63cb242	r_wheel_03_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	a55addac	r_wheel_03_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	2a116012	r_wheel_03_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	19f7ca8f	r_wheel_04	bones file (name stored next to its hash) (confirmed)
+thin32	67c62e4f	r_wheel_04_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	eb5d8ecb	r_wheel_04_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	56f5b65e	r_wheel_04_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	e1ed43d4	r_wheel_04_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	de43c9fb	r_wheel_04_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	1182bb19	r_wheel_04_steering	bones file (name stored next to its hash) (confirmed)
 thin32	57e1408b	r_wheel_04_suspension	game-file string
+thin32	683c427c	r_wheel_04_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	c8f9e12d	r_wheel_04_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	9a7b8852	r_wheel_04_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	8794691c	r_wheel_05	bones file (name stored next to its hash) (confirmed)
+thin32	bc26dcee	r_wheel_05_coil_bot	bones file (name stored next to its hash) (confirmed)
+thin32	11e61471	r_wheel_05_coil_top	bones file (name stored next to its hash) (confirmed)
+thin32	06c3b1e4	r_wheel_05_powertrain_01	bones file (name stored next to its hash) (confirmed)
+thin32	9e6c64b6	r_wheel_05_powertrain_02	bones file (name stored next to its hash) (confirmed)
+thin32	5de74b4f	r_wheel_05_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	737a4ba2	r_wheel_05_steering	bones file (name stored next to its hash) (confirmed)
 thin32	6f3b9952	r_wheel_05_suspension	game-file string
+thin32	2628abcc	r_wheel_05_wishbone_bot_01	bones file (name stored next to its hash) (confirmed)
+thin32	a9426b66	r_wheel_05_wishbone_top_01	bones file (name stored next to its hash) (confirmed)
+thin32	97990780	r_wheel_05_wishbone_top_02	bones file (name stored next to its hash) (confirmed)
+thin32	b3e7a54e	r_wheel_06	bones file (name stored next to its hash) (confirmed)
+thin32	e108b6e7	r_wheel_06_rotate	bones file (name stored next to its hash) (confirmed)
+thin32	b05d33d0	r_wheel_06_steering	bones file (name stored next to its hash) (confirmed)
 thin32	776188c1	r_wheel_06_suspension	game-file string
+thin32	76abbdad	r_wheel_back	bones file (name stored next to its hash) (confirmed)
+thin32	d3597bfa	r_wheel_front	bones file (name stored next to its hash) (confirmed)
 thin32	fe35e713	r_wing	game-file string
 thin32	acf61cb1	r_wing_engine	zone word + side/part affix
+thin32	540fbf2f	r_wrist_arm	bones file (name stored next to its hash) (confirmed)
+thin32	37748a97	r_wrist_blade	bones file (name stored next to its hash) (confirmed)
+thin32	97669b5b	r_wrist_twist	bones file (name stored next to its hash) (confirmed)
+thin32	a01dc41b	r_wrist_twist_arm	bones file (name stored next to its hash) (confirmed)
+thin32	e955d3e3	r_wrist_twist_blade	bones file (name stored next to its hash) (confirmed)
+thin32	922561f2	rack_1_ncl1_1	bones file (name stored next to its hash) (confirmed)
+thin32	6124466b	rack_2_ncl1_1	bones file (name stored next to its hash) (confirmed)
+thin32	8425f95e	rack_3_ncl1_1	bones file (name stored next to its hash) (confirmed)
+thin32	125363f4	rack_4_ncl1_1	bones file (name stored next to its hash) (confirmed)
+thin32	8d7ca1f2	rack_set_1	bones file (name stored next to its hash) (confirmed)
+thin32	3aad9743	rack_set_2	bones file (name stored next to its hash) (confirmed)
 thin32	fd477e17	radar	game-file string
 thin32	61afeb56	radar_active	word pair from game-file strings
 thin32	7e7a9a43	radar_beacon	pattern rule
@@ -44307,6 +45307,9 @@ thin32	f64b584c	radio	pattern rule
 thin32	aa2f2889	ragdoll_death_powered_medium	thin32 rule (p<2e-04, 9.31e+05 tried)
 thin32	c7cd1021	ragdoll_death_powered_strong	thin32 rule (p<2e-04, 9.31e+05 tried)
 thin32	4f811d35	ragdoll_death_powered_weak	thin32 rule (p<2e-04, 9.31e+05 tried)
+thin32	3e5ff538	ragdolljoint_bck	bones file (name stored next to its hash) (confirmed)
+thin32	f3bac204	ragdolljoint_lft	bones file (name stored next to its hash) (confirmed)
+thin32	c8ce2e09	ragdolljoint_rgt	bones file (name stored next to its hash) (confirmed)
 thin32	379ac286	rail	game-file string
 thin32	e78586b8	railing_flag_01	thin32 rule (p<2e-05, 1e+05 tried)
 thin32	ee360e0a	raise_flag_drone_camera_click	pattern rule
@@ -44318,7 +45321,18 @@ thin32	c8beeb90	range	game-file string
 thin32	53b64bf8	ranger_cape_01	pattern rule
 thin32	2a880754	ranger_set	pattern rule
 thin32	32d9fc7f	rapid	pattern rule
+thin32	1d38ea68	rb_leg_00	bones file (name stored next to its hash) (confirmed)
+thin32	70527056	rb_leg_01	bones file (name stored next to its hash) (confirmed)
+thin32	58830b04	rb_leg_02	bones file (name stored next to its hash) (confirmed)
+thin32	e7ea7976	rb_leg_03	bones file (name stored next to its hash) (confirmed)
+thin32	dcdd8307	rb_leg_hatch	bones file (name stored next to its hash) (confirmed)
 thin32	e2826267	rb_wing	body-part vocabulary guess
+thin32	cae4c748	rb_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+thin32	1d6c5313	rb_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+thin32	2ec5cb99	rb_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+thin32	9348cdd0	rb_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+thin32	e9125904	rb_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+thin32	8cdb60bc	rb_wing_base	bones file (name stored next to its hash) (confirmed)
 thin32	bffb55f7	reactor_fl_wound	pattern rule
 thin32	0c79b4ae	ready	game-file string
 thin32	6f495296	ready_weapon	word pair from game-file strings
@@ -44402,7 +45416,21 @@ thin32	1ffcc1b5	reverb_tutorial_weapon_cage	pattern rule
 thin32	a0b64648	reverb_tutorial_woundsimulator	pattern rule
 thin32	a2351026	revert	game-file string
 thin32	90cb584d	revive	game-file string
+thin32	a003a743	rf_leg_00	bones file (name stored next to its hash) (confirmed)
+thin32	f04d4813	rf_leg_01	bones file (name stored next to its hash) (confirmed)
+thin32	979c796b	rf_leg_02	bones file (name stored next to its hash) (confirmed)
+thin32	5cce4217	rf_leg_03	bones file (name stored next to its hash) (confirmed)
+thin32	15bcd224	rf_leg_hatch	bones file (name stored next to its hash) (confirmed)
 thin32	df53074d	rf_wing	body-part vocabulary guess
+thin32	a0be7824	rf_wing_02_sc1_1	bones file (name stored next to its hash) (confirmed)
+thin32	022da7b7	rf_wing_02_sc1_2	bones file (name stored next to its hash) (confirmed)
+thin32	1f491f98	rf_wing_02_sc1_3	bones file (name stored next to its hash) (confirmed)
+thin32	2123f973	rf_wing_02_sc2_1	bones file (name stored next to its hash) (confirmed)
+thin32	5449bb4c	rf_wing_02_sc2_2	bones file (name stored next to its hash) (confirmed)
+thin32	b009840d	rf_wing_02_sc2_3	bones file (name stored next to its hash) (confirmed)
+thin32	526f1b9a	rf_wing_02_sc3_1	bones file (name stored next to its hash) (confirmed)
+thin32	d8f1056f	rf_wing_02_sc3_2	bones file (name stored next to its hash) (confirmed)
+thin32	1841c4d5	rf_wing_base	bones file (name stored next to its hash) (confirmed)
 thin32	d9682d32	rgt_confetti_01	pattern rule
 thin32	1c0e16ac	rifle	game-file string
 thin32	f6bf0cdc	rifle_13mm_scattered_01	pattern rule
@@ -44436,6 +45464,7 @@ thin32	723920ed	right_front_leg	body-part vocabulary guess
 thin32	53df0bfd	right_front_leg_armor	zone word + side/part affix
 thin32	6a656d73	right_front_tracks	zone word + side/part affix
 thin32	0d84ce32	right_fx	pattern rule
+thin32	7e61573b	right_grip_pivot	bones file (name stored next to its hash) (confirmed)
 thin32	47775624	right_gun	word pair from game-file strings
 thin32	d19627fc	right_gun_weakspot	zone word + side/part affix
 thin32	b16eb64c	right_hip	body-part vocabulary guess
@@ -44448,6 +45477,7 @@ thin32	6c73e136	right_rear_door	zone word + side/part affix
 thin32	3599d319	right_rocket	body-part vocabulary guess
 thin32	2650ea8d	right_side_armor	zone word + side/part affix
 thin32	fb6dbdbe	right_speaker	body-part vocabulary guess
+thin32	86b5d6eb	right_thermal_vent	bones file (name stored next to its hash) (confirmed)
 thin32	ff6c44a0	right_thruster	pattern rule
 thin32	900f8255	right_track	body-part vocabulary guess
 thin32	56eb4767	right_upper_leg	zone word + side/part affix
@@ -44456,6 +45486,7 @@ thin32	0b0a93c0	right_wing	game-file string
 thin32	b20b3056	ring_vfx	pattern rule
 thin32	fc5a369e	riot_set	pattern rule
 thin32	7b083527	riot_trooper_medium	pattern rule
+thin32	39986613	ripcord	bones file (name stored next to its hash) (confirmed)
 thin32	cdaf6739	rock_chute	pattern rule
 thin32	73000962	rock_debris_01	pattern rule
 thin32	3ad066eb	rock_grinder	pattern rule
@@ -44473,8 +45504,15 @@ thin32	c1763f8a	room_inside	pattern rule
 thin32	45f05052	room_inside_factory	pattern rule
 thin32	bf26903d	room_inside_weather_device	pattern rule
 thin32	8b367d31	room_outside	pattern rule
+thin32	d055100c	rotate_back_1	bones file (name stored next to its hash) (confirmed)
+thin32	4dc8ea30	rotate_back_2	bones file (name stored next to its hash) (confirmed)
+thin32	6f845345	rotate_middle_1	bones file (name stored next to its hash) (confirmed)
+thin32	7ec635c6	rotate_middle_2	bones file (name stored next to its hash) (confirmed)
+thin32	52360a9e	rotate_middle_3	bones file (name stored next to its hash) (confirmed)
 thin32	63c14834	rotation_speed	pattern rule
 thin32	b384c200	rotator	game-file string
+thin32	a24b4056	rotator_inner_scale	bones file (name stored next to its hash) (confirmed)
+thin32	6585bb19	rotator_outer_scale	bones file (name stored next to its hash) (confirmed)
 thin32	59ce22f1	rounds_fired	pattern rule
 thin32	d7a5d63e	rounds_remaining	pattern rule
 thin32	73be7c2c	rounds_remaining_percent	pattern rule
@@ -44859,6 +45897,7 @@ thin32	1a4d9a2d	sfx_meters_sum_weapons	pattern rule
 thin32	7ecc63a2	shake	game-file string
 thin32	91c799c1	shallow	pattern rule
 thin32	fe3cfbc2	sheath_shouldermounted	event name confirmed by a 64-bit state/animation hit
+thin32	4aaa50c1	shell_slot	bones file (name stored next to its hash) (confirmed)
 thin32	c61ad6e5	shield	game-file string
 thin32	947532b1	shield_active	pattern rule
 thin32	f7ec3951	shield_charge_percentage	pattern rule
@@ -44910,6 +45949,12 @@ thin32	5b69206f	shotgun_10ga	pattern rule
 thin32	3fc400bf	shotgun_12ga	pattern rule
 thin32	d48ef631	shotgun_8ga_scattered_01	pattern rule
 thin32	04d308b7	shoulder_mounted_camera1	thin32 rule (p<2e-05, 1e+05 tried)
+thin32	5a92f081	shutter1	bones file (name stored next to its hash) (confirmed)
+thin32	afe1dcc3	shutter2	bones file (name stored next to its hash) (confirmed)
+thin32	8a20a942	shutter3	bones file (name stored next to its hash) (confirmed)
+thin32	8e234d61	shutter4	bones file (name stored next to its hash) (confirmed)
+thin32	e0c27828	shutter5	bones file (name stored next to its hash) (confirmed)
+thin32	ffeb490b	shutter6	bones file (name stored next to its hash) (confirmed)
 thin32	aff6bb2f	shuttle_engine_loop_start	pattern rule
 thin32	7cd5201f	shuttle_engine_loop_stop	pattern rule
 thin32	07dfab76	shuttle_flies_fx	pattern rule
@@ -44936,6 +45981,7 @@ thin32	f3122418	shuttle_tutorial_takeoff_thruster_right	pattern rule
 thin32	9fe19461	shuttle_tutorial_takeoff_turn	pattern rule
 thin32	0e5930e7	side_generator	pattern rule
 thin32	545626a7	side_generator_vent	pattern rule
+thin32	548c6fb4	side_hatch_handle	bones file (name stored next to its hash) (confirmed)
 thin32	e8a18490	side_slip_velocity	pattern rule
 thin32	5012de18	side_vent	pattern rule
 thin32	6d49757f	side_vent_steam	pattern rule
@@ -45061,6 +46107,8 @@ thin32	958030a7	skin_vehicle_shuttle_warbond_trench_name	pattern rule
 thin32	29d44b1d	skin_vehicle_tank_warbond_tank_1_name	pattern rule
 thin32	4d99b18d	skin_vehicle_tank_warbond_tank_2_name	pattern rule
 thin32	8ad9178d	skin_vehicle_tank_warbond_tank_3_name	pattern rule
+thin32	f2a73949	sliding_arm	bones file (name stored next to its hash) (confirmed)
+thin32	2d89d738	sliding_arm_aim	bones file (name stored next to its hash) (confirmed)
 thin32	91c70f31	slope	game-file string
 thin32	176546bb	slow	pattern rule
 thin32	75bb2a14	small	pattern rule
@@ -45107,28 +46155,35 @@ thin32	2c1c82c8	speed	pattern rule
 thin32	7f3ce654	sphere_foundation_01	pattern rule
 thin32	d22d13b3	spin_rpm	game-file string
 thin32	20265d93	spine0	game-file string
+thin32	8695e078	spine0_roll	bones file (name stored next to its hash) (confirmed)
 thin32	58d886fb	spine1	game-file string
 thin32	e9dba131	spine1_back	zone word + side/part affix
 thin32	a764b21c	spine1_l_leg	body-part vocabulary guess
 thin32	b1b915a9	spine1_r_leg	body-part vocabulary guess
+thin32	732236d2	spine1_roll	bones file (name stored next to its hash) (confirmed)
 thin32	5a4bbaa2	spine2	game-file string
 thin32	3e0c5746	spine2_l_leg	body-part vocabulary guess
 thin32	25719089	spine2_r_leg	body-part vocabulary guess
+thin32	9eae4a8b	spine2_roll	bones file (name stored next to its hash) (confirmed)
 thin32	a23a1aba	spine2_submerge_vfx	pattern rule
 thin32	4508030c	spine3	game-file string
 thin32	b08f76c4	spine3_back	zone word + side/part affix
 thin32	a82f0664	spine3_l_leg	body-part vocabulary guess
 thin32	16878e65	spine3_r_leg	body-part vocabulary guess
+thin32	be811810	spine3_roll	bones file (name stored next to its hash) (confirmed)
 thin32	4c43ded7	spine3_submerge_vfx	pattern rule
 thin32	91c08b37	spine4	game-file string
 thin32	537c9dd3	spine4_back	zone word + side/part affix
 thin32	e18bd06c	spine4_l_leg	body-part vocabulary guess
 thin32	beddbb07	spine4_r_leg	body-part vocabulary guess
+thin32	015ff3da	spine4_roll	bones file (name stored next to its hash) (confirmed)
 thin32	0e53e531	spine4_submerge_vfx	pattern rule
 thin32	80f85d7b	spine5	game-file string
 thin32	68247f00	spine5_back	zone word + side/part affix
 thin32	98a3dcc7	spine5_l_leg	body-part vocabulary guess
 thin32	f67f8975	spine5_r_leg	body-part vocabulary guess
+thin32	55471b73	spine5_roll	bones file (name stored next to its hash) (confirmed)
+thin32	2f73502f	spine6_roll	bones file (name stored next to its hash) (confirmed)
 thin32	3c1ac7c8	spit_windup	pattern rule
 thin32	5e0e6356	spore_smoke_01	pattern rule
 thin32	2113ea75	sprint	game-file string
@@ -45193,6 +46248,12 @@ thin32	37d53e91	stereooutputformat_on	pattern rule
 thin32	ba2896ff	still	pattern rule
 thin32	f163d17b	stim_pistol	game-file string
 thin32	6497ff52	stim_pistol_idle	thin32 rule (p<4e-04, 1.6e+06 tried)
+thin32	af9bf990	stomach01	bones file (name stored next to its hash) (confirmed)
+thin32	73201b43	stomach02	bones file (name stored next to its hash) (confirmed)
+thin32	af1da76d	stomach03	bones file (name stored next to its hash) (confirmed)
+thin32	ccddc641	stomach04	bones file (name stored next to its hash) (confirmed)
+thin32	f468563d	stomach05	bones file (name stored next to its hash) (confirmed)
+thin32	70794847	stomach06	bones file (name stored next to its hash) (confirmed)
 thin32	919d8d1e	stomach_zone	body-part vocabulary guess
 thin32	69bf6007	stone	pattern rule
 thin32	7b813368	stop__audio_input_event	pattern rule
@@ -45466,6 +46527,13 @@ thin32	90b08ef9	stratagems_sentry_static_field_explosion	pattern rule
 thin32	616f1f29	stratagems_strafing_run_explosion	pattern rule
 thin32	00a4c80d	stratagems_strafing_run_trail_loop_start	pattern rule
 thin32	bdd982da	stratagems_strafing_run_trail_loop_stop	pattern rule
+thin32	1e4f5e74	strike_plate	bones file (name stored next to its hash) (confirmed)
+thin32	30790cdf	stripper_clip	bones file (name stored next to its hash) (confirmed)
+thin32	d8ebbfca	stripper_clip_bot_bullets	bones file (name stored next to its hash) (confirmed)
+thin32	e208bac5	stripper_clip_bullet	bones file (name stored next to its hash) (confirmed)
+thin32	73339d7c	stripper_clip_bullet_scale	bones file (name stored next to its hash) (confirmed)
+thin32	82c5dcb6	stripper_clip_scale	bones file (name stored next to its hash) (confirmed)
+thin32	98b83e45	stripper_clip_top_bullet	bones file (name stored next to its hash) (confirmed)
 thin32	ab44e70e	stun_enter_done	thin32 rule (p<2e-04, 9.31e+05 tried)
 thin32	1098cf5f	stun_exit_done	thin32 rule (p<2e-04, 9.31e+05 tried)
 thin32	1a99caeb	submerge	game-file string
@@ -45474,6 +46542,7 @@ thin32	70de4b69	submerged	game-file string
 thin32	adb8a058	super_warbond_15_1_set	pattern rule
 thin32	74ef82bd	super_warbond_mech_1_set	pattern rule
 thin32	20512e9a	superearth	pattern rule
+thin32	f6a5b6e2	superwarbond_13_1	bones file (name stored next to its hash) (confirmed)
 thin32	f2742393	support_air_burst_rocket_launcher_draw	pattern rule
 thin32	cffc8a09	support_air_burst_rocket_launcher_drop	pattern rule
 thin32	7536eb60	support_air_burst_rocket_launcher_firemode_select	pattern rule
@@ -45506,6 +46575,12 @@ thin32	ae05826c	support_faf_14_spear_drop	pattern rule
 thin32	11884482	support_faf_14_spear_firemode_select	pattern rule
 thin32	f40aa009	support_faf_14_spear_holster	pattern rule
 thin32	a20d3224	support_faf_14_spear_pickup	pattern rule
+thin32	d9882357	support_foot_front_l	bones file (name stored next to its hash) (confirmed)
+thin32	c1068da1	support_foot_front_r	bones file (name stored next to its hash) (confirmed)
+thin32	c152b8ad	support_foot_middle_l	bones file (name stored next to its hash) (confirmed)
+thin32	5ed7c64f	support_foot_middle_r	bones file (name stored next to its hash) (confirmed)
+thin32	f22bcaf7	support_foot_rear_l	bones file (name stored next to its hash) (confirmed)
+thin32	290adb51	support_foot_rear_r	bones file (name stored next to its hash) (confirmed)
 thin32	a9210fa2	support_g22_tactical_grenade_launcher_draw	pattern rule
 thin32	acea0771	support_g22_tactical_grenade_launcher_drop	pattern rule
 thin32	258cd9ad	support_g22_tactical_grenade_launcher_firemode_select	pattern rule
@@ -45525,6 +46600,12 @@ thin32	2564b3a2	support_heavy_flamer_firemode_select	pattern rule
 thin32	2384e1b7	support_heavy_flamer_holster	pattern rule
 thin32	d0cc185b	support_heavy_flamer_hose_connect	pattern rule
 thin32	4cf56871	support_heavy_flamer_pickup	pattern rule
+thin32	c7374d43	support_housing_front_l	bones file (name stored next to its hash) (confirmed)
+thin32	fa92cef9	support_housing_front_r	bones file (name stored next to its hash) (confirmed)
+thin32	fcfea978	support_housing_middle_l	bones file (name stored next to its hash) (confirmed)
+thin32	52f46d88	support_housing_middle_r	bones file (name stored next to its hash) (confirmed)
+thin32	d370a67b	support_housing_rear_l	bones file (name stored next to its hash) (confirmed)
+thin32	5d643b00	support_housing_rear_r	bones file (name stored next to its hash) (confirmed)
 thin32	ba7da9d3	support_las_98_laser_cannon_draw	pattern rule
 thin32	dc19b330	support_las_98_laser_cannon_drop	pattern rule
 thin32	927feec1	support_las_98_laser_cannon_firemode_select	pattern rule
@@ -45768,7 +46849,26 @@ thin32	46ad86c7	task_tamper_crouching	game-file string
 thin32	4613161f	task_tamper_standing	game-file string
 thin32	a0b7f736	taunt	game-file string
 thin32	b2b5da52	tch	game-file string
+thin32	7e653ece	tcs_support_pillar_01	bones file (name stored next to its hash) (confirmed)
+thin32	4b02ef46	td_arm_01	bones file (name stored next to its hash) (confirmed)
+thin32	07ea827a	td_arm_02	bones file (name stored next to its hash) (confirmed)
+thin32	b04b2314	td_arm_03	bones file (name stored next to its hash) (confirmed)
+thin32	ba877560	td_cradle	bones file (name stored next to its hash) (confirmed)
 thin32	dd880224	tech_specialist_set	pattern rule
+thin32	154f6969	teeth_L1	bones file (name stored next to its hash) (confirmed)
+thin32	1823bb7e	teeth_L2	bones file (name stored next to its hash) (confirmed)
+thin32	517b4bd3	teeth_L3	bones file (name stored next to its hash) (confirmed)
+thin32	4b1a310d	teeth_L4	bones file (name stored next to its hash) (confirmed)
+thin32	a3a6d8e8	teeth_L5	bones file (name stored next to its hash) (confirmed)
+thin32	c62aa98b	teeth_L6	bones file (name stored next to its hash) (confirmed)
+thin32	6e714c97	teeth_L7	bones file (name stored next to its hash) (confirmed)
+thin32	daf41cb1	teeth_R1	bones file (name stored next to its hash) (confirmed)
+thin32	28087ed9	teeth_R2	bones file (name stored next to its hash) (confirmed)
+thin32	e059b25a	teeth_R3	bones file (name stored next to its hash) (confirmed)
+thin32	f14b5673	teeth_R4	bones file (name stored next to its hash) (confirmed)
+thin32	181c5265	teeth_R5	bones file (name stored next to its hash) (confirmed)
+thin32	21d23179	teeth_R6	bones file (name stored next to its hash) (confirmed)
+thin32	d1ccac3d	teeth_R7	bones file (name stored next to its hash) (confirmed)
 thin32	6463c15f	temp	game-file string
 thin32	a5023836	temperature	pattern rule
 thin32	06f897c7	terminal_completed	pattern rule
@@ -45791,6 +46891,12 @@ thin32	2aba1b9f	test_set_major_enemy_close	pattern rule
 thin32	ba668faf	test_set_major_enemy_far	pattern rule
 thin32	40a4aa60	test_set_major_engaged_false	pattern rule
 thin32	41a9148b	test_set_major_engaged_true	pattern rule
+thin32	bb09c777	throne_arm_left_1	bones file (name stored next to its hash) (confirmed)
+thin32	3de3555e	throne_arm_left_2	bones file (name stored next to its hash) (confirmed)
+thin32	57898be8	throne_arm_left_3	bones file (name stored next to its hash) (confirmed)
+thin32	2dab9cfb	throne_arm_right_1	bones file (name stored next to its hash) (confirmed)
+thin32	e913795a	throne_arm_right_2	bones file (name stored next to its hash) (confirmed)
+thin32	5be1db0c	throne_arm_right_3	bones file (name stored next to its hash) (confirmed)
 thin32	88dd371e	throttle_off	pattern rule
 thin32	25e278f2	throttle_on	pattern rule
 thin32	f344d50b	throwing_knife_enter	pattern rule
@@ -45820,10 +46926,14 @@ thin32	ffdf6b46	thruster_trail_smoke	pattern rule
 thin32	67358fdc	tiny	pattern rule
 thin32	3ee8828c	tired	game-file string
 thin32	a208cd3a	top_done	word pair from game-file strings
+thin32	c61ed3b8	top_extend_01	bones file (name stored next to its hash) (confirmed)
+thin32	fc383fdf	top_extend_02	bones file (name stored next to its hash) (confirmed)
 thin32	b394c583	top_heat	pattern rule
 thin32	88638e96	top_left_hatch	zone word + side/part affix
 thin32	ef1f8e93	top_light1	pattern rule
 thin32	02427aba	top_light2	pattern rule
+thin32	a187a93b	top_prong_back	bones file (name stored next to its hash) (confirmed)
+thin32	63acadde	top_prong_front	bones file (name stored next to its hash) (confirmed)
 thin32	67943a63	top_right_hatch	zone word + side/part affix
 thin32	d8a90cff	top_vent	pattern rule
 thin32	eb042ccd	top_vent_steam	pattern rule
@@ -45875,6 +46985,13 @@ thin32	a2873bcf	turn_small	word pair from game-file strings
 thin32	5f042382	turn_speed	game-file string
 thin32	eafc7ee4	turn_unit	word pair from game-file strings
 thin32	372f0418	turret	game-file string
+thin32	c60f8828	turret_aim1	bones file (name stored next to its hash) (confirmed)
+thin32	4f47efd3	turret_aim2	bones file (name stored next to its hash) (confirmed)
+thin32	b0abb25b	turret_aim3	bones file (name stored next to its hash) (confirmed)
+thin32	c74e485d	turret_aim_end	bones file (name stored next to its hash) (confirmed)
+thin32	feb557f9	turret_aim_end_ncl1_1	bones file (name stored next to its hash) (confirmed)
+thin32	3e20c9d3	turret_aim_end_ncl1_2	bones file (name stored next to its hash) (confirmed)
+thin32	12ab4da9	turret_aim_end_ncl1_3	bones file (name stored next to its hash) (confirmed)
 thin32	c4f56155	tutorial	pattern rule
 thin32	8cd21628	tutorial_brash_welcome	packages2 video table id, confirmed by package+bk2 (confirmed)
 thin32	12af1ec0	tutorial_bugtunnel	pattern rule
@@ -46196,6 +47313,11 @@ thin32	d0b8a1c2	unload_one_shell	game-file string
 thin32	a8daa9cf	unload_one_shell_onehand	game-file string
 thin32	eec6c229	unload_two_shell	game-file string
 thin32	eae9ddbf	unload_two_shell_onehand	game-file string
+thin32	209ed614	upper_crown0	bones file (name stored next to its hash) (confirmed)
+thin32	f6262940	upper_crown1	bones file (name stored next to its hash) (confirmed)
+thin32	2c5d7f4b	upper_shutter_1	bones file (name stored next to its hash) (confirmed)
+thin32	c996b47c	upper_shutter_2	bones file (name stored next to its hash) (confirmed)
+thin32	41385865	upper_shutter_3	bones file (name stored next to its hash) (confirmed)
 thin32	52897546	upperbody_attack_l	game-file string
 thin32	0b7a4813	upperbody_attack_r	game-file string
 thin32	ecac10dc	valve	game-file string
@@ -46221,7 +47343,17 @@ thin32	2741ccfc	vent_1	body-part vocabulary guess
 thin32	351448c0	vent_2	body-part vocabulary guess
 thin32	388414d0	vent_3	body-part vocabulary guess
 thin32	e069d934	vent_4	body-part vocabulary guess
+thin32	ad5d1815	vent_a_l	bones file (name stored next to its hash) (confirmed)
+thin32	a4399ffc	vent_a_r	bones file (name stored next to its hash) (confirmed)
+thin32	fb0c9ccb	vent_b_l	bones file (name stored next to its hash) (confirmed)
+thin32	96379697	vent_b_r	bones file (name stored next to its hash) (confirmed)
 thin32	92a7c003	vent_back_bar	body-part vocabulary guess
+thin32	f2376237	vent_c_l	bones file (name stored next to its hash) (confirmed)
+thin32	9bbdcfd1	vent_c_r	bones file (name stored next to its hash) (confirmed)
+thin32	abda682c	vent_d_l	bones file (name stored next to its hash) (confirmed)
+thin32	bb2178bd	vent_d_r	bones file (name stored next to its hash) (confirmed)
+thin32	5f6adbf5	vent_e_l	bones file (name stored next to its hash) (confirmed)
+thin32	7ef561f6	vent_e_r	bones file (name stored next to its hash) (confirmed)
 thin32	de5f926c	vent_exhaust_01	pattern rule
 thin32	90167fc0	vent_exhaust_02	pattern rule
 thin32	4715378d	vent_sarcophagus	body-part vocabulary guess
@@ -46322,6 +47454,8 @@ thin32	a7ce2874	walk_exit_done	thin32 rule (p<2e-04, 8e+05 tried)
 thin32	75faf3e6	walkway_standalone_5m	pattern rule
 thin32	4fa24ef8	war_machine_set	pattern rule
 thin32	b4dd8bd9	warbond_12_1_set	pattern rule
+thin32	cb4e275b	warbond_13_01_kits	bones file (name stored next to its hash) (confirmed)
+thin32	6f5d12fa	warbond_13_2	bones file (name stored next to its hash) (confirmed)
 thin32	de72ea14	warbond_15_1_set	pattern rule
 thin32	253f5167	warbond_15_2_set	pattern rule
 thin32	c7091831	warbond_16_1_set	pattern rule
@@ -47568,6 +48702,10 @@ thin32	cddd8a12	wield	game-file string
 thin32	1737e59b	wielded	game-file string
 thin32	ba6044eb	wind_intensity	pattern rule
 thin32	9de303a0	wind_intensity_player	pattern rule
+thin32	f213e9a1	window_01_left	bones file (name stored next to its hash) (confirmed)
+thin32	db415b58	window_01_right	bones file (name stored next to its hash) (confirmed)
+thin32	1c84d7d5	window_02_left	bones file (name stored next to its hash) (confirmed)
+thin32	2692a1f9	window_02_right	bones file (name stored next to its hash) (confirmed)
 thin32	32118b0c	windshield	game-file string
 thin32	7c8b7509	wings	game-file string
 thin32	69562a15	winter_warrior_set	pattern rule
