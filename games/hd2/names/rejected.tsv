@@ -1,0 +1,68 @@
+# kind	hash	name	reason  (names removed from index.tsv and kept out of it by mine_strings.drop_rejected)
+thin32	028f729f	wwwVcccV	chance match: not an identifier the game would use; was: game-file string
+thin32	0a7103e3	bqqzte	chance match: not an identifier the game would use; was: game-file string
+thin32	0b50b497	how_show	chance match: the public list names this hash loaded_container; was: word pair from game-file strings
+thin32	0ff2a74e	f2f_DataTemplate	chance match: the public list names this hash spin_start; was: word pair from game-file strings
+thin32	15b3c47f	N1xv	chance match: not an identifier the game would use; was: game-file string
+thin32	17a33a97	k12d5	chance match: not an identifier the game would use; was: game-file string
+thin32	17c45651	rG4i1	chance match: not an identifier the game would use; was: game-file string
+thin32	17cab9e5	N54d	chance match: not an identifier the game would use; was: game-file string
+thin32	1b47a959	ykzb	chance match: the public list names this hash reset_locomotion_left; was: game-file string
+thin32	1e3c90b6	j33lz	chance match: not an identifier the game would use; was: game-file string
+thin32	2b43582f	SrWrn	chance match: the public list names this hash guard_idle; was: game-file string
+thin32	2cd21851	j00_ich	chance match: the public list names this hash right_tracks; was: word pair from game-file strings
+thin32	2f78e429	yborg__dash__set	unconfirmed: no second source, dropped on review; was: pattern rule
+thin32	300eceef	Kc0t	chance match: the public list names this hash reload_pumpshotgun_fast; was: game-file string
+thin32	33e4a8b8	l0yp3y	chance match: not an identifier the game would use; was: game-file string
+thin32	3af13203	h8gtt6	chance match: not an identifier the game would use; was: game-file string
+thin32	3d0b77d2	lqwszz5	chance match: the public list names this hash deploy_done; was: game-file string
+thin32	406668e6	hiknn	chance match: not an identifier the game would use; was: game-file string
+thin32	439b12e1	vkjcU	chance match: not an identifier the game would use; was: game-file string
+thin32	48e868b7	fffcZ	chance match: not an identifier the game would use; was: game-file string
+thin32	4acb5812	show_shell	unconfirmed: no second source, dropped on review; was: word pair from game-file strings
+thin32	4daff5d4	BrhrpJJ	chance match: the public list names this hash anim_end; was: game-file string
+thin32	4fcb7809	hecho_v32	chance match: not an identifier the game would use; was: word pair from game-file strings
+thin32	4fd7ae38	extracci_fallen	chance match: not an identifier the game would use; was: word pair from game-file strings
+thin32	53251e9d	esp_chance	chance match: the public list names this hash start_pump_done; was: word pair from game-file strings
+thin32	538b9514	xkZU21	chance match: not an identifier the game would use; was: game-file string
+thin32	5f145846	fvmonompyvhvfhheyfghgehogfcdece	chance match: the public list names this hash look_pitch; was: game-file string
+thin32	6133a907	D2C0c8	chance match: not an identifier the game would use; was: game-file string
+thin32	623ed046	p8el757r	chance match: not an identifier the game would use; was: game-file string
+thin32	62b8ca6a	YeU0Z	chance match: the public list names this hash smg_flamer_reload_fast_drum; was: game-file string
+thin32	655a87f0	shield_bro	chance match: not an identifier the game would use; was: word pair from game-file strings
+thin32	6564a656	SAe0	chance match: not an identifier the game would use; was: game-file string
+thin32	6744cf0c	bad_dieser	chance match: the public list names this hash reload_broomhandle; was: word pair from game-file strings
+thin32	6f305e9f	CIhk	chance match: the public list names this hash assisted_reload_exit; was: game-file string
+thin32	777a0854	AEUEw__	chance match: not an identifier the game would use; was: game-file string
+thin32	7d25f284	client_yxpp	chance match: the public list names this hash warbond_pose_helghast; was: word pair from game-file strings
+thin32	80b09a58	VXLg4t	chance match: the public list names this hash reload_shotgun_nacho; was: game-file string
+thin32	8fd4fb9f	tim	chance match: not an identifier the game would use; was: game-file string
+thin32	910a3f33	hqqqi9P	chance match: the public list names this hash reload_pistol_fast; was: game-file string
+thin32	9550aa04	XeAB	chance match: the public list names this hash cutscene_extraction_04; was: game-file string
+thin32	99949ac5	hq2ipvb	chance match: not an identifier the game would use; was: game-file string
+thin32	9a3c28b2	TCS_negro	chance match: not an identifier the game would use; was: word pair from game-file strings
+thin32	9a84c372	DzRv	chance match: not an identifier the game would use; was: game-file string
+thin32	9ab653da	m62yWa	chance match: not an identifier the game would use; was: game-file string
+thin32	9e231ed6	Pqo	chance match: the public list names this hash run_speed; was: game-file string
+thin32	a84cda67	tQ2Tf	chance match: not an identifier the game would use; was: game-file string
+thin32	aa0e8cc8	qgwezwmp	chance match: the public list names this hash optimal_scale; was: game-file string
+thin32	aed780a4	Qsy5f	chance match: the public list names this hash feed_right; was: game-file string
+thin32	b100ee04	arjv	chance match: the public list names this hash exit_done; was: game-file string
+thin32	b2d877b1	xLAQ	chance match: the public list names this hash locomotion_normal; was: game-file string
+thin32	b5c96c6e	cDQn	chance match: not an identifier the game would use; was: game-file string
+thin32	ba05274e	hUhaa	chance match: the public list names this hash spotting; was: game-file string
+thin32	c375525d	lhsum	chance match: the public list names this hash open_doors; was: game-file string
+thin32	c8d102ad	p1a7n	chance match: the public list names this hash debug_next; was: game-file string
+thin32	cdee8216	egxxj	chance match: not an identifier the game would use; was: game-file string
+thin32	ce47bc84	rrekf	chance match: the public list names this hash reload_triple_shotgun_onehand; was: game-file string
+thin32	dc20421d	pnH7	chance match: not an identifier the game would use; was: game-file string
+thin32	ddd27210	wn6w7f	chance match: the public list names this hash reload_mg_2; was: game-file string
+thin32	de0a2d05	O0zlF	chance match: not an identifier the game would use; was: game-file string
+thin32	e4eb7178	Diese_distancia	chance match: not an identifier the game would use; was: word pair from game-file strings
+thin32	efc47d59	non_dEE	chance match: the public list names this hash idle_limp_left; was: word pair from game-file strings
+thin32	f500e02c	AAx8	chance match: the public list names this hash crawl_attack; was: game-file string
+thin32	f52ad0d2	xppp_types	chance match: not an identifier the game would use; was: word pair from game-file strings
+thin32	fd5dfa15	VZJIl	chance match: not an identifier the game would use; was: game-file string
+thin32	fda9e7dc	Anim_End	unconfirmed: no second source, dropped on review; was: word pair from game-file strings
+thin32	ffa863b3	HbnfDD	chance match: the public list names this hash fire_empty; was: game-file string
+murmur64	6057cd4f5f2d60eb	packages/generated/armor_kits/yd8stx402	chance match: the hash is a helldiver avatar animation (crouch-walk clip in global_resources), not a package; was: pattern rule

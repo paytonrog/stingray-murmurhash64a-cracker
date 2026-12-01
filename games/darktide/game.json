@@ -1,0 +1,35 @@
+{
+  "id": "darktide",
+  "title": "Warhammer 40,000: Darktide",
+  "engine": "Stingray (Fatshark fork)",
+  "steam_app": 1361210,
+  "build": "26101089",
+  "install_default": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Warhammer 40,000 DARKTIDE",
+  "data_subdir": "bundle",
+  "executables": [],
+  "scan_install": false,
+  "string_dirs": [
+    "lua-source"
+  ],
+  "hashes": {
+    "resource_name": "MurmurHash64A, seed 0, of the path without extension (the same hash as Helldivers 2)",
+    "resource_type": "MurmurHash64A, seed 0, of the type name",
+    "thin32": "not measured for this game yet"
+  },
+  "path_roots": [
+    "wwise",
+    "content",
+    "scripts",
+    "units",
+    "dialogues",
+    "levels",
+    "base",
+    "fx",
+    "resource_packages",
+    "core",
+    "packages"
+  ],
+  "mirror_dirs": [],
+  "extract": "games/darktide/extract.py",
+  "resource_lister": "limn --dump-hashes (https://github.com/manshanko/limn): type and name hash of every file, from the bundles"
+}

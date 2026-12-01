@@ -1,0 +1,11 @@
+# Python 3.9 or newer (str.removeprefix and friends). The tests use only the standard library.
+#   pip install -r requirements.txt
+
+# games/hd2/build_snapshot.py (the snapshot step of games/hd2/extract.py): version info of the game executables
+pefile
+
+# games/hd2/datalib_decode.py: x86-64 disassembly for one optional naming step
+capstone>=5
+
+# optional: faster LZ4 in games/hd2/build_snapshot.py; without it a pure-Python decoder (games/hd2/nxa.py) is used
+lz4

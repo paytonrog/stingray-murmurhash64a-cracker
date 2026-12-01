@@ -1,0 +1,41 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  cpu:
+    # the CPU suite; the GPU tests need an NVIDIA GPU and never run here. work/ is not in the repo, so tests that need
+    # a game's work/ data skip themselves.
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Build the tools
+        run: |
+          # cpuprod needs cgo and gcc; build it only when the runner has gcc
+          if command -v gcc >/dev/null 2>&1; then
+            echo "gcc: $(command -v gcc)"
+            bash build.sh
+          else
+            echo "no gcc on this runner: building every tool but the cgo ones"
+            bash build.sh --no-cgo
+          fi
+      - name: Run the CPU suite
+        env:
+          STINGRAY_TEST_BIN: bin
+          STINGRAY_TEST_NETWORK: '1'
+          PYTHONIOENCODING: utf-8
+        run: python tests/run.py

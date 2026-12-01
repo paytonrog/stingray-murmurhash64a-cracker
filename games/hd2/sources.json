@@ -1,0 +1,26 @@
+{
+  "repos": {
+    "xypwn/filediver": {"host": "github", "pinned": "4ecdc30694b18ec7aa264c867affc420da4ed1ef", "branch": "master"},
+    "Boxofbiscuits97/HD2SDK-CommunityEdition": {"host": "github", "pinned": "4df125a5e6a34d03532a06b545f700ec5353a98f", "branch": "main"},
+    "HW12Dev/Helldivers2-Hashlist": {"host": "github", "pinned": "f8168f39e0c2c680d67379812bc8e5c4f29d2216", "branch": "main"}
+  },
+  "name_files": [
+    ["HW12Dev/Helldivers2-Hashlist", "hashlist.txt"],
+    ["xypwn/filediver", "hashes/hashes.txt"],
+    ["xypwn/filediver", "hashes/cracked.txt"],
+    ["xypwn/filediver", "hashes/thinhashes.txt"],
+    ["xypwn/filediver", "hashes/material_textures.txt"],
+    ["xypwn/filediver", "hashes/wwise_streams.txt"],
+    ["xypwn/filediver", "hashes/wwise_banks.txt"],
+    ["xypwn/filediver", "hashes/wwise_deps.txt"]
+  ],
+  "pair_files": [
+    ["Boxofbiscuits97/HD2SDK-CommunityEdition", "hashlists/friendlynames.txt"],
+    ["Boxofbiscuits97/HD2SDK-CommunityEdition", "hashlists/bonehash.txt"],
+    ["Boxofbiscuits97/HD2SDK-CommunityEdition", "hashlists/shadervariables.txt"],
+    ["Boxofbiscuits97/HD2SDK-CommunityEdition", "hashlists/texturetypes.txt"],
+    ["Boxofbiscuits97/HD2SDK-CommunityEdition", "hashlists/typehash.txt"]
+  ],
+  "dl_files": [["xypwn/filediver", "hashes/dl_type_names.txt"]],
+  "tree_files": [["xypwn/filediver", "datalibrary", ".go"]]
+}

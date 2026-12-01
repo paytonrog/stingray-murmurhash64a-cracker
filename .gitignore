@@ -1,0 +1,12 @@
+# build output
+bin/
+*.exe
+
+# your own working data: game extracts, targets, part files, hit files, state
+work/
+config.local.json
+
+# game binaries and raw dumps
+*.dll
+*.bin
+__pycache__/

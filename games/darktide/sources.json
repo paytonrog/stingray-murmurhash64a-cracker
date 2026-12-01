@@ -1,0 +1,22 @@
+{
+  "repos": {
+    "qasikfwn/bitsquid-blender-tools": {"host": "gitlab", "pinned": "c17100373f519f0b5353c855e5f0121c1d9f5970", "branch": "dev"}
+  },
+  "name_files": [
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_hashcat_dt.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_hashcat_dt_short.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_bones.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_bsi.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_material.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_other.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_shader.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_unpacker_filename.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_unpacker_material.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_unpacker_network_config.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_unpacker_other.txt"],
+    ["qasikfwn/bitsquid-blender-tools", "bitsquid/murmur/dictionaries/dictionary_unpacker_strings.txt"]
+  ],
+  "pair_files": [],
+  "dl_files": [],
+  "tree_files": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "hd2",
+  "title": "Helldivers 2",
+  "engine": "Stingray (Arrowhead fork)",
+  "steam_app": 553850,
+  "build": "26568081",
+  "install_default": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Helldivers 2",
+  "data_subdir": "data",
+  "executables": [
+    "bin/helldivers2.exe"
+  ],
+  "scan_install": true,
+  "string_dirs": [],
+  "hashes": {
+    "resource_name": "MurmurHash64A, seed 0, of the lowercase path without extension",
+    "resource_type": "MurmurHash64A, seed 0, of the type name (unit, texture, material, ...)",
+    "thin32": "top 32 bits of the 64-bit hash: node, bone, slot, state-machine event and localization ids",
+    "wwise": "FNV-1 32 of the lowercase event / state / switch name"
+  },
+  "path_roots": [
+    "content",
+    "packages"
+  ],
+  "mirror_dirs": [
+    [
+      "content/",
+      "content/effects/"
+    ]
+  ],
+  "extract": "games/hd2/extract.py",
+  "resource_lister": "games/hd2/tools/reslist (reads the archives directly)"
+}
