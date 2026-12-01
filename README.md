@@ -24,7 +24,7 @@ Windows programs.
 |---|---|---|
 | Build measured | 26568081 | 26101089 |
 | Files named | 69,819 of 81,683 (85.5%) | 240,910 of 297,942 (80.9%) |
-| Recovered here | 37,999 names + 10,719 thin32 | 106 names (the generic rules) |
+| Recovered here | 37,999 names + 15,290 thin32 | 106 names (the generic rules) |
 | File list from | the archives, read directly (`reslist`, built from `games/hd2/tools/`) | a hash dump made with [limn](https://github.com/manshanko/limn) |
 | Public lists | filediver, HD2SDK, Helldivers2-Hashlist | qasikfwn's Bitsquid Blender Tools dictionaries |
 | Rules | 11 modules (`games/hd2/rules/`) | the generic rules (`games/darktide/rules/generic.py`) |

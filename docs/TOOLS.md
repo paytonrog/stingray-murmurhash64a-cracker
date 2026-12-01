@@ -70,7 +70,9 @@ name); gputhin searches thin32 target `00000000` like any other.
 8-hex hash per line, all of them, named or not; written by `python games/hd2/extract.py --only bones` with
 `bin/unitbones.exe`). There are tens of thousands of them, so a 32-bit hit on one is often chance: namehash hits on
 `bone` targets go to the probable file (`work/<game>/context/thin32-probable.tsv`), never straight into the index,
-and every other search on them needs the chance check of `merge-thin --tried N` (see games/hd2/areas/bones.md).
+and every other search on them needs the chance check of `merge-thin --tried N` (see games/hd2/areas/bones.md). The
+same step writes `work/hd2/unit_bones.tsv` (unit, joint pairs); `games/hd2/rules/bones.py run` checks its candidates
+against each unit's own joints only, which keeps the chance small enough for the index (gpuloop runs it that way).
 
 **Fewer targets is faster for every tool**, and for gpusolve and gpumitm it is the main cost. Cut the targets file
 down to the family you are after (one folder's textures, one armor set's materials).

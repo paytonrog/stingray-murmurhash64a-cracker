@@ -124,6 +124,7 @@ PATTERNS = os.path.join(WORK, 'patterns')
 TARGETS = os.path.join(WORK, 'targets.tsv')
 WWISE_IDS = os.path.join(WORK, 'wwise_ids.tsv')   # Wwise ids, one per line (the game's extract); export_names reads it
 UNIT_BONE_HASHES = os.path.join(WORK, 'unit_bone_hashes.txt')   # hd2: every unit's bone/node thin32, one 8-hex per line
+UNIT_BONES = os.path.join(WORK, 'unit_bones.tsv')   # hd2: <unit name 16-hex> TAB <joint thin32 8-hex>, one line per unit and joint
 OLD_DATALIBS = os.path.join(WORK, 'old-datalibs')   # hd2, optional: data libraries of older builds
 
 BUILD = str(INFO.get('build', ''))

@@ -19,7 +19,9 @@ Per round:
      to hits/r<N>-gen-<module>.tsv.genout (kept when not empty). A gen-batch that exits 0 without writing a fresh
      batch file counts as a broken generator (the text stream runs instead); an old file is never hashed. hashprobe's
      stderr lines are logged with a timestamp and the module name. Streams cut
-     by --gen-min are listed at the end of the round and kept in state.json (`gen_capped`).
+     by --gen-min are listed at the end of the round and kept in state.json (`gen_capped`). A module that checks its
+     own candidates (a top-level per_unit_run function: hd2 rules/bones.py, thin32 names checked per unit) is run as
+     `<module>.py run --no-export` instead: it merges by itself and prints `new names: N` (own_run).
      GPU (main thread): pending incremental jobs, then every module's `big` product jobs, smallest first.
   4. merge the hits after each job (`mine_strings.merge_hits`, under its lock); the names files (names/*.tsv,
      filediver/) are exported once at the end of a round that merged anything
@@ -765,6 +767,8 @@ class Loop:
         out = os.path.join(OUT, 'hits', 'r%d-gen-%s.tsv' % (rnd, m))
         cap = min(self.a.gen_min * 60, self.left())
         t0 = time.time()
+        if module_has(os.path.join(RULES, m + '.py'), 'per_unit_run'):
+            return self.own_run(m, out, t0, cap, result)
         if module_has(os.path.join(RULES, m + '.py'), 'gen_batch'):
             # the module writes its stream as products (folders x names); namehash multiplies and hashes them.
             # Much faster than piping every candidate as a text line through hashprobe.
@@ -883,6 +887,36 @@ class Loop:
         if not err:
             rm([errp])
         self.gen_done(m, out, t0, cap, capped, result)
+
+    def own_run(self, m, out, t0, cap, result):
+        """A module that checks its own candidates (a top-level per_unit_run, e.g. hd2 rules/bones.py: thin32 names
+        checked per unit, not against the global targets): `python <m>.py run [--no-merge] --no-export` generates,
+        checks and merges by itself and prints `new names: N`. Its stdout is kept in <out>.runout."""
+        log_path = out + '.runout'
+        cmd = [sys.executable, os.path.join(RULES, m + '.py'), 'run', '--no-export'] + (
+            ['--no-merge'] if self.a.no_merge else [])
+        capped, new, rc, err = False, 0, None, ''
+        try:
+            with open(log_path, 'w', encoding='utf-8') as fo:
+                r = subprocess.run(cmd, cwd=ROOT, stdout=fo, stderr=subprocess.PIPE, timeout=max(cap, 1))
+            rc, err = r.returncode, (r.stderr or b'').decode('utf-8', 'replace').strip()
+        except subprocess.TimeoutExpired:
+            capped = True
+        text = open(log_path, encoding='utf-8', errors='replace').read() if os.path.exists(log_path) else ''
+        mt = re.findall(r'^new names: (\d+)', text, re.M)
+        if mt:
+            new = int(mt[-1])
+        with self.result_lock:
+            if capped:
+                result['capped'].append(m)
+            elif rc or not mt:
+                result['failed'].append(m)
+                log('  gen %s FAILED (run exit %s): %s' % (m, rc, (err.splitlines() or ['no "new names" line'])[-1][:300]))
+        if new:
+            self.exported = False
+        self.add(result, 'gen', new)
+        log('  gen %-11s run: %d new (%ds%s; log %s)' % (m, new, time.time() - t0, ', CAPPED' if capped else '',
+                                                        log_path))
 
     def gen_done(self, m, out, t0, cap, capped, result):
         new, hits = self.merge(out, 'rule: %s' % m)

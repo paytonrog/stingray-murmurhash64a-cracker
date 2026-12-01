@@ -13,7 +13,8 @@ Steps (each one is skipped with a note if its input is missing):
   bones      the node names that the snapshot's bones resources store next to their thin32, merged into the index
              as confirmed thin32 names; and every unit's bone/node hashes (bin/unitbones.exe on the install), which
              the targets step lists as kind `bone` (games/hd2/areas/bones.md)
-                                                    -> games/hd2/names/index.tsv, work/hd2/unit_bone_hashes.txt
+                                                    -> games/hd2/names/index.tsv, work/hd2/unit_bone_hashes.txt,
+                                                       work/hd2/unit_bones.tsv
   datalib    the data-library tables in games/hd2/data/datalib/<build>/*.gz, unpacked
                                                         -> work/hd2/datalib/
   decode     the data-library tables decoded to named JSON (games/hd2/datalib_decode.py)
@@ -231,7 +232,9 @@ UNITBONES = os.path.join(paths.BIN, 'unitbones.exe')
 
 def step_unit_bones():
     """work/hd2/unit_bone_hashes.txt: the distinct bone/node thin32 of every unit (bin/unitbones.exe, filediver's
-    unit.LoadInfo), one 8-hex hash per line; the targets step lists the unnamed ones as kind `bone`."""
+    unit.LoadInfo), one 8-hex hash per line; the targets step lists the unnamed ones as kind `bone`. And
+    work/hd2/unit_bones.tsv: the pairs themselves (<unit hex> TAB <joint hex>, in joint order) for rules/bones.py,
+    which checks its candidates against each unit's own joints."""
     data = os.path.join(paths.INSTALL, paths.INFO['data_subdir'])
     if not (paths.need(UNITBONES, 'unit bone hashes (./build.sh unitbones)')
             and paths.need(data, 'unit bone hashes (set "install" in config.local.json)')):
@@ -241,8 +244,10 @@ def step_unit_bones():
         print('  unit bones: unitbones failed (exit %d): %s' % (r.returncode, r.stderr.strip()[-300:]))
         return False
     import mine_strings
-    hs = {int(line.split('\t')[1], 16) for line in r.stdout.splitlines() if '\t' in line}
+    pairs = [line.split('\t') for line in r.stdout.splitlines() if '\t' in line]
+    hs = {int(p[1], 16) for p in pairs}
     mine_strings.atomic_write(paths.UNIT_BONE_HASHES, ''.join('%08x\n' % h for h in sorted(hs)))
+    mine_strings.atomic_write(paths.UNIT_BONES, ''.join('%s\t%s\n' % (u, j) for u, j in pairs))
     known = set(_thin_names(paths.CRACKED)) | set(_thin_names(paths.PUBLIC_NAMES))
     print('  unit bones: %s; %d distinct hashes, %d named, %d unnamed -> %s'
           % (r.stderr.strip(), len(hs), len(hs & known), len(hs - known), os.path.relpath(paths.UNIT_BONE_HASHES, paths.ROOT)))
